@@ -132,3 +132,23 @@ See the upstream SkillOpt-Sleep guide section
 output and the full design. (The original repo-relative design-doc path,
 `docs/superpowers/specs/...`, is not vendored into this repo — see this
 skill's README.md "What was and wasn't vendored" table.)
+
+## Executable check
+
+The consolidation admission gate is a real, stdlib-only CLI. It admits a
+candidate memory/skill edit only when the evidence hash matches the
+consolidated corpus, the held-out gate passed, and adoption is recorded;
+anything else fails closed with reasons.
+
+```bash
+python3 scripts/consolidate_gate.py --help
+python3 scripts/consolidate_gate.py \
+  --edit edit.json --corpus corpus.md --json
+python3 -m pytest tests/ -q --no-header
+```
+
+`edit.json` holds `{target, find, replace, evidence_sha256, heldout_pass,
+adopted}`; `--corpus` (or `--corpus-digest <sha256>`) supplies the expected
+evidence digest. The script prints one JSON decision object and exits 0 when a
+decision was produced (admitted or rejected), 2 when the inputs cannot be
+evaluated.
