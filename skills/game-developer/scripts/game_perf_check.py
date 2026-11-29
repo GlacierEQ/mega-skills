@@ -9,7 +9,7 @@ show up in engine profilers:
   * FindObjectOfType / GameObject.Find in hot paths
   * Instantiate/Destroy without object pooling
   * uncapped deltaTime          (Time.deltaTime used raw, no clamp)
-  * physics timestep mismatch   (Time.fixedDeltaTime vs Time.deltaTime mixing)
+  * physics timestep mismatch   (an uncapped Time.deltaTime alongside Time.fixedDeltaTime)
 
 The result is a deterministic JSON report; the exit code is 1 when at least one
 finding is reported so CI can gate on it, 0 when the project is clean, and 2
