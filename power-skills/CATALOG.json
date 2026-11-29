@@ -159,6 +159,19 @@
         "helix-pro-code",
         "clean-code"
       ]
+    },
+    {
+      "id": "apex-runtime",
+      "path": "dotfiles-skills:apex-runtime",
+      "name": "Apex Mastercraft Runtime",
+      "desc": "Sovereign mastercraft runtime state unifying exact algorithms (FFT, Simplex, Dinic, Monotone Chain Hull, DPLL SAT), symplectic physics, exact rational chemistry, bi-temporal memory, and reflexive AST habit gates",
+      "power": "sovereign-mastercraft-runtime: exact mathematics, physical/chemical ground truth, episodic memory, AST code invariants",
+      "purpose": "mastercraft-runtime",
+      "merge_with": [
+        "elite-pro-code-engineering",
+        "glaciereq-engineering-intelligence",
+        "apex-memory"
+      ]
     }
   ]
 }
