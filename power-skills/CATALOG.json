@@ -145,6 +145,20 @@
         "legal-hedge-lint",
         "apex-orchestration"
       ]
+    },
+    {
+      "id": "elite-pro-code-engineering",
+      "path": "dotfiles-skills:elite-pro-code-engineering",
+      "name": "Elite Pro-Code Engineering",
+      "desc": "Sequential pro-code humanized engineering workflow, unifying MCP connectors, tools, and 12-stage double-helix full-cycle execution",
+      "power": "full-cycle engineering: plan->execute->swarm->iterate->complete->test->fix->retest->improve->final_test->deploy->reward",
+      "purpose": "pro-code-mastercraft",
+      "merge_with": [
+        "glaciereq-engineering-intelligence",
+        "apex-autonomous-software-engineering",
+        "helix-pro-code",
+        "clean-code"
+      ]
     }
   ]
 }
