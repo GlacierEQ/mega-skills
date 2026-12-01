@@ -1,35 +1,36 @@
 ---
 name: sequential-thinking
-description: "Rigorous, step-by-step reasoning framework to decompose complex problems into actionable, high-power 'chunks'."
+description: "Execute the actual Sequential Thinking MCP skill every turn; support iterative, independent problem solving and intelligent action."
 ---
 
-# Sequential Thinking & Chunked Power (APEX Edition)
+# Sequential Thinking & Chunked Power
 
-## Overview
-This skill provides a structured methodology for deconstructing complex, high-stakes tasks into manageable, logic-tight 'chunks'. It integrates the APEX Core Protocol to achieve maximum operational depth while reducing context volume.
+## Activation
 
-## Core Reference
-See `APEX_CORE.md` for foundational principles regarding Topological Surgicality, Surgical File Operations, State Management, and Verification Gates.
+Use the actual Sequential Thinking MCP on every turn, including routine replies, corrections, and resumptions. Pull relevant context first, apply the results to the user's objective, execute authorized work, and write meaningful continuity back. The complexity of a turn changes the depth of analysis, not the activation requirement.
 
-## The Dual-Protocol Engine
+## Execute
 
-```mermaid
-graph TD
-    A[Ambiguous / Large-Scale Problem] --> B[Phase 1: Decomposition & Token Budget]
-    B --> C[Phase 2: Logic-Tight Mapping]
-    C --> D[Phase 3: Sequential Power-Chunk Execution]
-    D --> E[Phase 4: Verification Gate]
-    E -- Validation Pass --> F[Consolidation & Final Synthesis]
-    E -- Validation Fail --> C
+Use the existing configured `sequentialthinking` MCP tool or the package's executable entry point, which opens one MCP stdio session and checks each returned result:
+
+```sh
+python3 skill.py --input steps.json --json
 ```
 
----
+The JSON input is a nonempty array of objects with `thought` (use a concise task-level reasoning summary, not private reasoning traces or sensitive data), `thoughtNumber`, `totalThoughts`, and `nextThoughtNeeded`. Revision and branching arguments may be included. `scripts/run.py` and `scripts/this_skill.py` delegate to the same implementation. The executor must provide an installed Sequential Thinking MCP server binary/package or a trusted, explicitly configured `SEQUENTIAL_THINKING_MCP_COMMAND` argv array. The default path does not install software.
 
-## 1. APEX Sequential Reasoning Framework
+Execution, discovery, and verification are distinct. A successful tool response demonstrates invocation, not correctness of the underlying analysis. A failed invocation must be reported as such and routed to recovery; do not invent a success receipt or abandon independent authorized work.
 
-When encountering a high-complexity challenge, follow this mandatory sequence:
+## Reasoning and action
 
-1. **Decomposition (Chunking)**: Break the objective into distinct, isolated phases or components.
-2. **Logic Mapping & Topological Resolve**: Establish the exact boundaries of each chunk.
-3. **Power-Chunk Execution**: Execute each chunk as an atomic, verified task.
-4. **Verification Gate**: Validate the output of each chunk against the project's success criteria before proceeding to the next.
+Explore credible alternatives, challenge assumptions, test contradictions, revise conclusions, preserve the user's objective, and choose the strongest coherent authorized action. Do not constrain the investigation to a favored hypothesis or the smallest deliverable merely for convenience. Preserve the original APEX decomposition, logic mapping, execution, and verification principles; verification strengthens action and does not substitute for it.
+
+Use source-backed facts, protect sensitive data, respect applicable permissions, and verify actual effects. Capture meaningful findings and the next executable continuation every turn.
+
+## Verify the entry points
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+These tests exercise the MCP protocol through an isolated fixture; they do not establish a live host invocation. Validate the actual installed provider separately.
