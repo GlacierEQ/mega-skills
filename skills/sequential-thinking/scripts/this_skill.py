@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compatibility entrypoint forwarding to the actual MCP implementation."""
+"""Compatibility entry point that executes the actual MCP-backed skill."""
 from pathlib import Path
 import runpy
 
