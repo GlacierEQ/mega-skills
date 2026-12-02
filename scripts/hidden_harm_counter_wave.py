@@ -82,7 +82,8 @@ def load_matrix() -> dict[str, Any]:
 
 
 def _normalize(text: str) -> str:
-    return f" {re.sub(r'\s+', ' ', text.lower())} "
+    normalized = re.sub(r'\s+', ' ', text.lower())
+    return f" {normalized} "
 
 
 def select_specialists(work: str, tags: list[str] | None = None) -> list[str]:
