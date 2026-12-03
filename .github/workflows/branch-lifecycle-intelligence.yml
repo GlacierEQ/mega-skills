@@ -98,7 +98,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Inventory, classify, synthesize, and optionally clean
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           MODE: ${{ inputs.mode || (github.event_name == 'pull_request' && 'apply') || 'report' }}
           SCOPE: ${{ inputs.scope || 'auto' }}
