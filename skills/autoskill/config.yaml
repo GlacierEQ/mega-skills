@@ -40,7 +40,7 @@ screenpipe:
 # Inference is local; initial installation can download from Hugging Face.
 embeddings:
   model: sentence-transformers/all-MiniLM-L6-v2
-  local_files_only: false  # true requires a pre-existing local model/cache
+  local_files_only: true  # true requires a pre-existing local model/cache
 
 # Clustering thresholds.
 cluster:
