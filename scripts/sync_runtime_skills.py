@@ -126,6 +126,14 @@ def _load_layer_registry(filename: str) -> dict[str, dict]:
     return indexed
 
 
+def _entry_is_routable(entry: dict | None) -> bool:
+    """Fail closed on malformed paths before applying archive/maturity routing."""
+    if not isinstance(entry, dict) or entry.get("maturity") != "active":
+        return False
+    path_ref = entry.get("path")
+    return isinstance(path_ref, str) and "_arc" not in Path(path_ref).parts
+
+
 def _resolve_registered_entry(entry: dict | None, layer_root: Path, document_name: str):
     if not isinstance(entry, dict):
         return None
@@ -269,7 +277,7 @@ def sync_all() -> None:
         for entry in skill_entries.values():
             name = entry["id"]
             resolved = _resolve_registered_entry(entry, SKILLS_DIR, "SKILL.md")
-            routable = entry.get("maturity") == "active" and "_arc" not in Path(entry.get("path", "")).parts
+            routable = _entry_is_routable(entry)
             if not routable:
                 if resolved is not None:
                     source, _document = resolved
@@ -289,7 +297,7 @@ def sync_all() -> None:
                 continue
             name = entry.get("id")
             resolved = _resolve_registered_entry(entry, COMBOS_DIR, "COMBO.md")
-            routable = entry.get("maturity") == "active" and "_arc" not in Path(entry.get("path", "")).parts
+            routable = _entry_is_routable(entry)
             if not routable:
                 if isinstance(name, str) and resolved is not None:
                     _source, document = resolved
@@ -323,7 +331,7 @@ def sync_all() -> None:
         for entry in mega_entries.values():
             name = entry["id"]
             resolved = _resolve_registered_entry(entry, MEGAS_DIR, "MEGA.md")
-            routable = entry.get("maturity") == "active" and "_arc" not in Path(entry.get("path", "")).parts
+            routable = _entry_is_routable(entry)
             if not routable:
                 if resolved is not None:
                     _source, document = resolved
@@ -433,7 +441,7 @@ def sync_omp_skills(runtime_root: Path, *, selection=None, apply: bool = False) 
                     "target": str(target), "sha256": ""}
             if entry is None:
                 item["status"] = "missing_source"
-            elif entry.get("maturity") != "active" or "_arc" in Path(entry.get("path", "")).parts:
+            elif not _entry_is_routable(entry):
                 item["status"] = "not_ready"
             else:
                 resolved = _resolve_registered_entry(entry, root, document_name)
