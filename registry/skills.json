@@ -4748,28 +4748,6 @@
       ]
     },
     {
-      "id": "docx-official",
-      "display_name": "Docx Official",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/docx-official",
-      "entrypoint": "skills/docx-official/SKILL.md",
-      "purpose": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_docx_official.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
       "id": "dotenvx",
       "display_name": "Dotenvx",
       "ownership": "glaciereq",
@@ -11647,28 +11625,6 @@
       ]
     },
     {
-      "id": "pdf-official",
-      "display_name": "Pdf Official",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/pdf-official",
-      "entrypoint": "skills/pdf-official/SKILL.md",
-      "purpose": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_pdf_official.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
       "id": "pentest-checklist",
       "display_name": "Pentest Checklist",
       "ownership": "glaciereq",
@@ -12089,28 +12045,6 @@
       ],
       "local_validation": [
         "100% test assertions pass in tests/test_pptx.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "pptx-official",
-      "display_name": "Pptx Official",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/pptx-official",
-      "entrypoint": "skills/pptx-official/SKILL.md",
-      "purpose": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_pptx_official.py"
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
@@ -16333,28 +16267,6 @@
       ],
       "local_validation": [
         "100% test assertions pass in tests/test_xlsx.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "xlsx-official",
-      "display_name": "Xlsx Official",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/xlsx-official",
-      "entrypoint": "skills/xlsx-official/SKILL.md",
-      "purpose": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_xlsx_official.py"
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
@@ -29879,6 +29791,31 @@
         "autonomous external send authority",
         "Attio identity sovereignty",
         "DOCKETS case truth"
+      ]
+    },
+    {
+      "id": "hidden-harm-governance",
+      "display_name": "Hidden Harm Governance",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/hidden-harm-governance",
+      "entrypoint": "skills/hidden-harm-governance/SKILL.md",
+      "purpose": "Quality pitstop calibrator: convert false HARD-GATEs, approval theater, GATE DENIED, and soft caps into enrichment level-ups that continue. Reserved irreversible boundaries stay hard stops unless the Operator explicitly authorized that exact effect.",
+      "input_contract": [
+        "Skill text or proposed gate, optional operator authorization, semantic lock, and proposed boundary"
+      ],
+      "output_contract": [
+        "Deterministic gate polarity result with kind, quality dimension, transition, continuation decision, and reserved-boundary classification"
+      ],
+      "local_validation": [
+        "tests/test_gate_polarity.py (behavioral suite; this PR's full suite remains failing for independent reasons)"
+      ],
+      "does_not_own": [
+        "Autonomous external send authority",
+        "Legal filing authority",
+        "Production deployment authority",
+        "Irreversible evidence deletion or history rewrite"
       ]
     }
   ]
