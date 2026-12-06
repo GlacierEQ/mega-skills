@@ -16053,10 +16053,10 @@
       "id": "writing-skills",
       "display_name": "Writing Skills",
       "ownership": "glaciereq",
-      "maturity": "active",
+      "maturity": "candidate",
       "version": "0.1.0",
-      "path": "skills/writing-skills",
-      "entrypoint": "skills/writing-skills/SKILL.md",
+      "path": "skills/_arc/writing-skills",
+      "entrypoint": "skills/_arc/writing-skills/SKILL.md",
       "purpose": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
       "input_contract": [
         "Domain mandate and parameters"
@@ -16065,7 +16065,7 @@
         "Verified task execution receipt and output payload"
       ],
       "local_validation": [
-        "100% test assertions pass in tests/test_writing_skills.py"
+        "Archived instruction package with compatibility adapters only; no real execution implementation or current package test path is verified."
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
