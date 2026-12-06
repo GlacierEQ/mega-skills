@@ -5381,9 +5381,9 @@
       "id": "create-skill",
       "layer": "skill",
       "ready": false,
-      "state": "implementation_unverified",
+      "state": "archived_candidate",
       "declared_maturity": "candidate",
-      "instruction_ready": false,
+      "instruction_ready": true,
       "real_implementation_files": [],
       "generic_adapter_files": [],
       "scaffold_files": [],
@@ -5395,8 +5395,8 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": [
-        "Package is intentionally preserved under skills/_arc/create-skill; the former active path skills/create-skill no longer exists.",
-        "No current tests/test_create_skill.py file was found in the archived package; readiness is therefore downgraded to candidate/implementation_unverified until restored and tested."
+        "3 explicit implementation stub(s)",
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
@@ -15858,7 +15858,7 @@
       "id": "new-skill",
       "layer": "skill",
       "ready": false,
-      "state": "implementation_unverified",
+      "state": "archived_candidate",
       "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
@@ -15872,8 +15872,8 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": [
-        "The package was archived under skills/_arc/new-skill; the prior active path no longer exists.",
-        "Only SKILL.md and compatibility adapters were found; no package test path or real execution implementation was found."
+        "3 explicit implementation stub(s)",
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
@@ -21917,7 +21917,7 @@
         "skills/skill-design-principles/tests/test_skill_design_principles.py"
       ],
       "reasons": [
-        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
@@ -21940,7 +21940,7 @@
         "skills/skill-developer/tests/test_skill_developer.py"
       ],
       "reasons": [
-        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
@@ -25215,9 +25215,8 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": [
-        "Package is preserved under skills/_arc/workflow-skill-creator; the former active path skills/workflow-skill-creator does not exist.",
-        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified.",
-        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+        "3 explicit implementation stub(s)",
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
@@ -25355,9 +25354,8 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": [
-        "Package is preserved under skills/_arc/writing-skills; the former active path skills/writing-skills does not exist.",
-        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified.",
-        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+        "3 explicit implementation stub(s)",
+        "Package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates."
       ]
     },
     {
