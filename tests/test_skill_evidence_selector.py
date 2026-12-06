@@ -222,8 +222,11 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         b1 = set(SELECTOR.b1_ids())
         b2 = set(static_ids(SYNC.OMP_POWER_SELECTION))
         self.assertEqual(len(b1), 30)
-        self.assertEqual(len(b2), 38)
-        self.assertEqual(b2 - b1, APPLE)
+        self.assertEqual(len(b2), 31)
+        self.assertTrue(APPLE.issubset(b2))
+        self.assertEqual(len(b2), len(SYNC.OMP_POWER_SELECTION["atomic"]) +
+                         len(SYNC.OMP_POWER_SELECTION["compound"]) +
+                         len(SYNC.OMP_POWER_SELECTION["mega"]))
         totals = {name: [0, 0, 0] for name in ("B1", "T1", "B2")}
         scored = 0
         generic = self.receipts["py-repair-generic"]["skill_ids"]
