@@ -129,7 +129,7 @@ class RegistryPathRoutingTests(unittest.TestCase):
             contract = root / "skills" / "swift-SpeechAnalyzer-Framework-Expert" / "SKILL.md"
             contract.parent.mkdir(parents=True)
             contract.write_text("description: test\n", encoding="utf-8")
-            assay = {"state": "instruction_ready", "instruction_ready": True}
+            assay = {"state": "instruction_ready", "instruction_ready": True, "ready": True}
             packet = {
                 "kind": "atomic",
                 "contract_ref": "skills/swift-SpeechAnalyzer-Framework-Expert/SKILL.md",
