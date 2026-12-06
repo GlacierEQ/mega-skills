@@ -2,18 +2,18 @@
   "schema_version": 1,
   "policy": "No package may claim active/ready without observable readiness evidence.",
   "summary": {
-    "skills": 1392,
+    "skills": 1402,
     "combos": 43,
     "megas": 36,
     "ready_total": 1264,
-    "not_ready_total": 207,
+    "not_ready_total": 217,
     "skill_states": {
       "behavior_verified": 112,
       "instruction_ready": 1075,
       "implementation_unverified": 106,
       "archived_candidate": 6,
       "contract_incomplete": 3,
-      "classification_pending": 90
+      "classification_pending": 100
     },
     "combo_states": {
       "composition_ready": 41,
@@ -27071,6 +27071,176 @@
     },
     {
       "id": "swift-concurrency-migration",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-modern-architecture-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-performance-optimization-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-unit-testing-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swiftdata-core-data-migrations",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swiftui-programming-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "team-delivery",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "ui-styling",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "vue-expert-js",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "web-frameworks",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "wordpress-pro",
       "layer": "skill",
       "ready": false,
       "state": "classification_pending",
