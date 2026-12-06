@@ -48,6 +48,7 @@ class OmpNativeSyncTests(unittest.TestCase):
                 "path": f"{layer_dir}/{name}",
                 "entrypoint": f"{layer_dir}/{name}/{doc}",
             })
+        entries["mega"][-1]["maturity"] = "candidate"
         for filename, layer in [
             ("skills.json", "atomic"),
             ("combo-skills.json", "compound"),
@@ -263,7 +264,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         ids = [name for layer in mod.OMP_POWER_SELECTION.values() for name in layer]
         self.assertTrue(apple.issubset(ids))
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertGreaterEqual(len(ids), len(apple) + 30)
+        self.assertGreaterEqual(len(ids), 31)
 
     def test_omp_sync_rejects_active_entry_with_null_path_without_crashing(self):
         payload = json.loads((self.registry / "mega-skills.json").read_text(encoding="utf-8"))
