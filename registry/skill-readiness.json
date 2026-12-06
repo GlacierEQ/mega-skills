@@ -6936,27 +6936,6 @@
       "reasons": []
     },
     {
-      "id": "docx-official",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/docx-official/skill.py",
-        "skills/docx-official/scripts/run.py",
-        "skills/docx-official/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/docx-official/tests/test_docx_official.py"
-      ],
-      "reasons": []
-    },
-    {
       "id": "domain-modeling",
       "layer": "skill",
       "ready": true,
@@ -17138,27 +17117,6 @@
       "reasons": []
     },
     {
-      "id": "pdf-official",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/pdf-official/skill.py",
-        "skills/pdf-official/scripts/run.py",
-        "skills/pdf-official/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/pdf-official/tests/test_pdf_official.py"
-      ],
-      "reasons": []
-    },
-    {
       "id": "peer-review",
       "layer": "skill",
       "ready": true,
@@ -17830,27 +17788,6 @@
       "behavioral_tests": [],
       "structural_tests": [
         "skills/pptx/tests/test_pptx.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "pptx-official",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/pptx-official/skill.py",
-        "skills/pptx-official/scripts/run.py",
-        "skills/pptx-official/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/pptx-official/tests/test_pptx_official.py"
       ],
       "reasons": []
     },
@@ -25632,27 +25569,6 @@
       "behavioral_tests": [],
       "structural_tests": [
         "skills/xlsx/tests/test_xlsx.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "xlsx-official",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/xlsx-official/skill.py",
-        "skills/xlsx-official/scripts/run.py",
-        "skills/xlsx-official/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/xlsx-official/tests/test_xlsx_official.py"
       ],
       "reasons": []
     },
