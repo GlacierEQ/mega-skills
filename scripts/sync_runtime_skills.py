@@ -349,7 +349,7 @@ OMP_POWER_SELECTION = {
     "atomic": (
         "power-skill", "skill-connector-router", "casey-operator-execution-kernel",
         "genius-mastery", "codemaster", "capability-admission",
-        "strong-smart-routing-kernel", "apex-aspen-grove-bootup",
+        "strong-smart-routing-kernel",
         "unified-memory-connect", "agent-memory-systems", "apex-meta-skill-kernel",
         "systematic-debugging", "test-driven-development",
         "verification-before-completion", "spiral-promotion-gate",
@@ -363,12 +363,9 @@ OMP_POWER_SELECTION = {
     ),
     "compound": (
         "genius-epistemic-engineering", "apex-mesh-dispatch",
-        "strong-smart-execution-stack", "cross-cloud-memory-synthesis",
     ),
     "mega": (
-        "apex-genius-mastery", "apex-strong-smart-execution-engine",
-        "apex-dev-fork-orchestrator", "apex-orchestrator-mesh",
-        "far-away-party", "apex-self-healing-forge",
+        "apex-telecommunications", "glaciereq-macbook-air-expert",
     ),
 }
 
