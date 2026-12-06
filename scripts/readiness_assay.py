@@ -182,6 +182,12 @@ def inspect_skill(entry: dict[str, Any]) -> dict[str, Any]:
         state, ready = "instruction_ready", True
     else:
         state, ready = "contract_incomplete", False
+    # Archived packages are retained for provenance/discovery, not active routing.
+    # Pass 2 consumes this readiness result, so archive state must fail closed.
+    if "_arc" in Path(entry.get("path", "")).parts:
+        state, ready = "archived_candidate", False
+        reasons.append("package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates")
+
     return {
         "id": entry["id"], "layer":"skill", "ready":ready, "state":state,
         "declared_maturity":entry.get("maturity"), "instruction_ready":instruction_ok,
