@@ -13906,8 +13906,8 @@
       "ownership": "glaciereq",
       "maturity": "active",
       "version": "0.1.0",
-      "path": "skills/skill-developer",
-      "entrypoint": "skills/skill-developer/SKILL.md",
+      "path": "skills/_arc/skill-developer",
+      "entrypoint": "skills/_arc/skill-developer/SKILL.md",
       "purpose": "Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill activation, or implementing progressive disclosure. Covers skill structure, YAML frontmatter, trigger types (keywords, intent patterns, file paths, content patterns), enforcement levels (block, suggest, warn), hook mechanisms (UserPromptSubmit, Pre...",
       "input_contract": [
         "Domain mandate and parameters"
