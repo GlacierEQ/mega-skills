@@ -81,6 +81,35 @@ def unregistered_packages(layer_dir: Path, registered: set[str], manifest: str) 
     return sorted(unregistered)
 
 
+
+def _relative_path_within(candidate: str, parent: str) -> bool:
+    return candidate == parent or candidate.startswith(parent.rstrip("/") + "/")
+
+
+def copied_combo_skill_methods(layer_dir: Path, archived_dirs: set[str]) -> list[str]:
+    copied = []
+    for path in layer_dir.rglob("SKILL.md"):
+        if not path.is_file():
+            continue
+        relative = path.parent.relative_to(layer_dir).as_posix()
+        if any(_relative_path_within(relative, archived) for archived in archived_dirs):
+            continue
+        copied.append(relative)
+    return sorted(copied)
+
+
+def copied_mega_skill_methods(layer_dir: Path) -> list[str]:
+    copied = []
+    for path in layer_dir.rglob("SKILL.md"):
+        if not path.is_file():
+            continue
+        relative = path.parent.relative_to(layer_dir)
+        if "_template" in relative.parts:
+            continue
+        copied.append(relative.as_posix())
+    return sorted(copied)
+
+
 def expect_all_registered(layer_dir: Path, registered: set[str], manifest: str, registry_name: str) -> None:
     missing = unregistered_packages(layer_dir, registered, manifest)
     expect(not missing, f"{registry_name}: packages on disk but not registered: {', '.join(missing)}")
@@ -313,12 +342,16 @@ def validate_mega(data: dict, combo_ids: set[str]) -> None:
         layer_relative_path(ROOT / "combo-skills", entry.get("path", ""), entry.get("id", "archived combo"))
         for entry in load_registry("combo-skills.json").get("archived_entries", [])
     }
-    copied_combo_methods = [
-        path for path in (ROOT / "combo-skills").rglob("SKILL.md")
-        if path.parent.relative_to(ROOT / "combo-skills").as_posix() not in archived_combo_dirs
-    ]
-    expect(not copied_combo_methods, "combo layer contains copied SKILL.md methods outside explicit legacy archives")
-    expect(not list((ROOT / "mega-skills").glob("*/SKILL.md")), "mega layer contains copied SKILL.md methods")
+    copied_combo_methods = copied_combo_skill_methods(ROOT / "combo-skills", archived_combo_dirs)
+    expect(
+        not copied_combo_methods,
+        "combo layer contains copied SKILL.md methods outside explicit legacy archives: " + ", ".join(copied_combo_methods),
+    )
+    copied_mega_methods = copied_mega_skill_methods(ROOT / "mega-skills")
+    expect(
+        not copied_mega_methods,
+        "mega layer contains copied SKILL.md methods: " + ", ".join(copied_mega_methods),
+    )
     seen: set[str] = set()
     registered_mega_dirs: set[str] = set()
     for entry in entries:
