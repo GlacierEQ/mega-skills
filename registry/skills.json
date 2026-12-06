@@ -10939,10 +10939,10 @@
       "id": "new-skill",
       "display_name": "New Skill",
       "ownership": "glaciereq",
-      "maturity": "active",
+      "maturity": "candidate",
       "version": "0.1.0",
-      "path": "skills/new-skill",
-      "entrypoint": "skills/new-skill/SKILL.md",
+      "path": "skills/_arc/new-skill",
+      "entrypoint": "skills/_arc/new-skill/SKILL.md",
       "purpose": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
       "input_contract": [
         "Domain mandate and parameters"
@@ -10951,7 +10951,7 @@
         "Verified task execution receipt and output payload"
       ],
       "local_validation": [
-        "100% test assertions pass in tests/test_new_skill.py"
+        "Archived instruction package with compatibility adapters only; no executable skill behavior or package tests are currently verified."
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
