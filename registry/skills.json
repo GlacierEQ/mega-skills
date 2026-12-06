@@ -32170,6 +32170,256 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": null,
       "source_ref": "skills/swift-concurrency-migration/SKILL.md"
+    },
+    {
+      "id": "swift-modern-architecture-skill",
+      "display_name": "Swift Modern Architecture Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swift-modern-architecture-skill",
+      "entrypoint": "skills/swift-modern-architecture-skill/SKILL.md",
+      "purpose": "Use when designing new or intentionally modernized SwiftUI app architecture targeting Swift 6 with strict concurrency and iOS/iPadOS 18 or macOS 15, especially Observation ownership, dependency boundaries, SwiftData, structured concurrency, navigation state, and test seams. Do not use for arbitrary Swift questions, older deployment targets, UIKit-only work, or migrations where the existing Core Data, Combine, Dispatch, or XCTest design is not being reconsidered.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swift-modern-architecture-skill/SKILL.md"
+    },
+    {
+      "id": "swift-performance-optimization-skill",
+      "display_name": "Swift Performance Optimization Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swift-performance-optimization-skill",
+      "entrypoint": "skills/swift-performance-optimization-skill/SKILL.md",
+      "purpose": "Use when investigating measured Swift or Apple-platform regressions in CPU, memory, launch, scrolling, animation hitches, image processing, energy, networking, or concurrency, or when designing performance tests and Instruments experiments. Do not use for speculative micro-optimization, ordinary refactoring, or a functional bug without performance evidence.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swift-performance-optimization-skill/SKILL.md"
+    },
+    {
+      "id": "swift-unit-testing-skill",
+      "display_name": "Swift Unit Testing Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swift-unit-testing-skill",
+      "entrypoint": "skills/swift-unit-testing-skill/SKILL.md",
+      "purpose": "Design, write, migrate, and review Swift unit and integration tests using Swift Testing by default, with XCTest retained for UI automation, performance metrics, Objective-C interoperability, and legacy suites. Use for @Test, #expect, #require, parameterized tests, async tests, dependency injection, mocks/fakes, test plans, XCTest, XCUITest, TDD, flaky tests, and test architecture. Do not use UI-test polling or XCTest subclasses for ordinary new Swift unit tests, and do not introduce third-party snapshot frameworks unless the user requests one.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swift-unit-testing-skill/SKILL.md"
+    },
+    {
+      "id": "swiftdata-core-data-migrations",
+      "display_name": "Swiftdata Core Data Migrations",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swiftdata-core-data-migrations",
+      "entrypoint": "skills/swiftdata-core-data-migrations/SKILL.md",
+      "purpose": "Design, implement, diagnose, and test production schema migrations for SwiftData and Core Data, including VersionedSchema snapshots, SchemaMigrationPlan stages, lightweight and custom Core Data mappings, gradual adoption, CloudKit constraints, and forward-recovery planning. Use when a persistent model changes, an existing store must upgrade without data loss, a team is choosing between SwiftData and Core Data for migration requirements, or copied production stores need validation. Do not use for ordinary fetch/query code, transient in-memory model transformations, unrelated file-format migrations, or advice that assumes Core Data should be replaced merely because SwiftData exists.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swiftdata-core-data-migrations/SKILL.md"
+    },
+    {
+      "id": "swiftui-programming-skill",
+      "display_name": "Swiftui Programming Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swiftui-programming-skill",
+      "entrypoint": "skills/swiftui-programming-skill/SKILL.md",
+      "purpose": "Use when work involves SwiftUI view composition, state and Observation ownership, navigation, adaptive layout, toolbars, forms, SF Symbols, accessibility, previews, or SwiftUI-specific performance. Do not use for UIKit/AppKit-only work, general Swift language questions, or architecture and performance work that does not involve SwiftUI.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swiftui-programming-skill/SKILL.md"
+    },
+    {
+      "id": "team-delivery",
+      "display_name": "Team Delivery",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/team-delivery",
+      "entrypoint": "skills/team-delivery/SKILL.md",
+      "purpose": "Dispatch a named team, keep its board/merge-gate alive, and produce an E0 receipt (sha256-chained) when the team finishes. Use when executing a mission-team that must produce a deliverable.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/team-delivery/SKILL.md"
+    },
+    {
+      "id": "ui-styling",
+      "display_name": "Ui Styling",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/ui-styling",
+      "entrypoint": "skills/ui-styling/SKILL.md",
+      "purpose": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/ui-styling/SKILL.md"
+    },
+    {
+      "id": "vue-expert-js",
+      "display_name": "Vue Expert Js",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/vue-expert-js",
+      "entrypoint": "skills/vue-expert-js/SKILL.md",
+      "purpose": "Creates Vue 3 components, builds vanilla JS composables, configures Vite projects, and sets up routing and state management using JavaScript only — no TypeScript. Generates JSDoc-typed code with @typedef, @param, and @returns annotations for full type coverage without a TS compiler. Use when building Vue 3 applications with JavaScript only (no TypeScript), when projects require JSDoc-based type hints, when migrating from Vue 2 Options API to Composition API in JS, or when teams prefer vanilla JavaScript, .mjs modules, or need quick prototypes without TypeScript setup.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/vue-expert-js/SKILL.md"
+    },
+    {
+      "id": "web-frameworks",
+      "display_name": "Web Frameworks",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/web-frameworks",
+      "entrypoint": "skills/web-frameworks/SKILL.md",
+      "purpose": "Build modern full-stack web applications with Next.js (App Router, Server Components, RSC, PPR, SSR, SSG, ISR), Turborepo (monorepo management, task pipelines, remote caching, parallel execution), and RemixIcon (3100+ SVG icons in outlined/filled styles). Use when creating React applications, implementing server-side rendering, setting up monorepos with multiple packages, optimizing build performance and caching strategies, adding icon libraries, managing shared dependencies, or working with TypeScript full-stack projects.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/web-frameworks/SKILL.md"
+    },
+    {
+      "id": "wordpress-pro",
+      "display_name": "Wordpress Pro",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/wordpress-pro",
+      "entrypoint": "skills/wordpress-pro/SKILL.md",
+      "purpose": "Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures WooCommerce stores, implements WordPress REST API endpoints, applies security hardening (nonces, sanitization, escaping, capability checks), and optimizes performance through caching and query tuning. Use when building WordPress themes, writing plugins, customizing Gutenberg blocks, extending WooCommerce, working with ACF, using the WordPress REST API, applying hooks and filters, or improving WordPress performance and security.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/wordpress-pro/SKILL.md"
     }
   ]
 }
