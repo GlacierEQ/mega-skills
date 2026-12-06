@@ -6460,28 +6460,6 @@
       ]
     },
     {
-      "id": "gcp-cloud-run",
-      "display_name": "Gcp Cloud Run",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/gcp-cloud-run",
-      "entrypoint": "skills/gcp-cloud-run/SKILL.md",
-      "purpose": "Specialized skill for building production-ready serverless applications on GCP. Covers Cloud Run services (containerized), Cloud Run Functions (event-driven), cold start optimization, and event-driven architecture with Pub/Sub.",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_gcp_cloud_run.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
       "id": "gcp-composer-troubleshooting",
       "display_name": "Gcp Composer Troubleshooting",
       "ownership": "glaciereq",
@@ -6652,28 +6630,6 @@
       ],
       "local_validation": [
         "100% test assertions pass in tests/test_gcs_security_assessment.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "gemini-api-dev",
-      "display_name": "Gemini Api Dev",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/gemini-api-dev",
-      "entrypoint": "skills/gemini-api-dev/SKILL.md",
-      "purpose": "Use this skill when building applications with Gemini API hosted models, including Gemini and Gemma 4, working with multimodal content (text, images, audio, video), implementing function calling, using structured outputs, or needing current model specifications. Covers SDK usage (google-genai for Python, @google/genai for JavaScript/TypeScript, com.google.genai:google-genai for Java, google.golang.org/genai for Go), model selection, and API ca...",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_gemini_api_dev.py"
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
@@ -7078,28 +7034,6 @@
       ],
       "local_validation": [
         "100% test assertions pass in tests/test_gnomad_database.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "google-antigravity-sdk",
-      "display_name": "Google Antigravity Sdk",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/google-antigravity-sdk",
-      "entrypoint": "skills/google-antigravity-sdk/SKILL.md",
-      "purpose": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents.",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_google_antigravity_sdk.py"
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
@@ -10036,28 +9970,6 @@
       "does_not_own": [
         "Cross-layer mission orchestration",
         "Unverified external mutations"
-      ]
-    },
-    {
-      "id": "mega-pro-code-engineering",
-      "display_name": "Mega Pro Code Engineering",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/mega-pro-code-engineering",
-      "entrypoint": "skills/mega-pro-code-engineering/SKILL.md",
-      "purpose": "The Sovereign Master Code Engineering & Pro Genius Engine. Ties together Vercel Edge & AI Gateway, Supabase PGVector & Postgres RLS, APEX Durable Workflow Control Plane, Multi-Model Swarm Symphony, and Rosetta Polyglot Systems for production-grade, zero-stub engineering.",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_mega_pro_code_engineering.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
       ]
     },
     {
@@ -13719,50 +13631,6 @@
       ],
       "local_validation": [
         "100% test assertions pass in tests/test_segment_cdp.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "senior-architect",
-      "display_name": "Senior Architect",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/senior-architect",
-      "entrypoint": "skills/senior-architect/SKILL.md",
-      "purpose": "Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, GraphQL, Go, Python. Includes architecture diagram generation, system design patterns, tech stack decision frameworks, and dependency analysis. Use when designing system architecture, making technical decisions, creating architecture diagrams, evaluating trade-offs, or de...",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_senior_architect.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
-      "id": "senior-fullstack",
-      "display_name": "Senior Fullstack",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/senior-fullstack",
-      "entrypoint": "skills/senior-fullstack/SKILL.md",
-      "purpose": "Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffolding, code quality analysis, architecture patterns, and complete tech stack guidance. Use when building new projects, analyzing code quality, implementing design patterns, or setting up development workflows.",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_senior_fullstack.py"
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
@@ -22062,29 +21930,6 @@
       "path": "skills/golang-testing",
       "entrypoint": "skills/golang-testing/SKILL.md",
       "purpose": ">",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "Collected verbatim from affaan-m/ECC on 2026-10-23; SKILL.md present; local harness not yet generated"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ],
-      "source_repo": "https://github.com/affaan-m/ECC"
-    },
-    {
-      "id": "google-workspace-ops",
-      "display_name": "google-workspace-ops",
-      "ownership": "candidate",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/google-workspace-ops",
-      "entrypoint": "skills/google-workspace-ops/SKILL.md",
-      "purpose": "Google Workspace API操作、Sheets自動化、Gmail統合、およびドキュメント管理。",
       "input_contract": [
         "Domain mandate and parameters"
       ],
