@@ -30670,6 +30670,381 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": "MIT",
       "source_ref": "skills/psychiatry-compliance-checklist/SKILL.md"
+    },
+    {
+      "id": "psychiatry-emergency-procedure",
+      "display_name": "Psychiatry Emergency Procedure",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-emergency-procedure",
+      "entrypoint": "skills/psychiatry-emergency-procedure/SKILL.md",
+      "purpose": "Respond to emergencies in a mental health unit and community mental health team base calmly, in role and in the right order. TRIGGERS - Use when a psychiatrist needs a emergency response procedure for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-emergency-procedure/SKILL.md"
+    },
+    {
+      "id": "psychiatry-ethics-standards",
+      "display_name": "Psychiatry Ethics Standards",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-ethics-standards",
+      "entrypoint": "skills/psychiatry-ethics-standards/SKILL.md",
+      "purpose": "Apply the ethical codes and professional standards that govern a psychiatrist. TRIGGERS - Use when a psychiatrist needs a ethics & professional standards for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-ethics-standards/SKILL.md"
+    },
+    {
+      "id": "psychiatry-feedback-complaints",
+      "display_name": "Psychiatry Feedback Complaints",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-feedback-complaints",
+      "entrypoint": "skills/psychiatry-feedback-complaints/SKILL.md",
+      "purpose": "Collect feedback from people experiencing mental illness and psychological distress and handle complaints fairly and visibly. TRIGGERS - Use when a psychiatrist needs a feedback & complaints handling for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-feedback-complaints/SKILL.md"
+    },
+    {
+      "id": "psychiatry-follow-up-maintenance",
+      "display_name": "Psychiatry Follow Up Maintenance",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-follow-up-maintenance",
+      "entrypoint": "skills/psychiatry-follow-up-maintenance/SKILL.md",
+      "purpose": "Plan follow-up and maintenance so gains for people experiencing mental illness and psychological distress are checked and sustained. TRIGGERS - Use when a psychiatrist needs a follow-up & maintenance schedule for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-follow-up-maintenance/SKILL.md"
+    },
+    {
+      "id": "psychiatry-incident-report",
+      "display_name": "Psychiatry Incident Report",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-incident-report",
+      "entrypoint": "skills/psychiatry-incident-report/SKILL.md",
+      "purpose": "Respond to, record and learn from incidents involving people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a incident reporting & response for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-incident-report/SKILL.md"
+    },
+    {
+      "id": "psychiatry-intake-assessment",
+      "display_name": "Psychiatry Intake Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-intake-assessment",
+      "entrypoint": "skills/psychiatry-intake-assessment/SKILL.md",
+      "purpose": "Run a structured intake and initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a intake & initial assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-intake-assessment/SKILL.md"
+    },
+    {
+      "id": "psychiatry-new-client-onboarding",
+      "display_name": "Psychiatry New Client Onboarding",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-new-client-onboarding",
+      "entrypoint": "skills/psychiatry-new-client-onboarding/SKILL.md",
+      "purpose": "Onboard people experiencing mental illness and psychological distress smoothly into a psychiatrist's service in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a new client onboarding pack for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-new-client-onboarding/SKILL.md"
+    },
+    {
+      "id": "psychiatry-records-documentation",
+      "display_name": "Psychiatry Records Documentation",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-records-documentation",
+      "entrypoint": "skills/psychiatry-records-documentation/SKILL.md",
+      "purpose": "Create and maintain accurate, auditable records for work with people experiencing mental illness and psychological distress. TRIGGERS - Use when a psychiatrist needs a records & documentation for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-records-documentation/SKILL.md"
+    },
+    {
+      "id": "psychiatry-referral-coordination",
+      "display_name": "Psychiatry Referral Coordination",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-referral-coordination",
+      "entrypoint": "skills/psychiatry-referral-coordination/SKILL.md",
+      "purpose": "Refer people experiencing mental illness and psychological distress onward and coordinate with other professionals and services. TRIGGERS - Use when a psychiatrist needs a referral & coordination for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-referral-coordination/SKILL.md"
+    },
+    {
+      "id": "psychiatry-risk-assessment",
+      "display_name": "Psychiatry Risk Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-risk-assessment",
+      "entrypoint": "skills/psychiatry-risk-assessment/SKILL.md",
+      "purpose": "Identify, score and control the risks in work for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a risk assessment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-risk-assessment/SKILL.md"
+    },
+    {
+      "id": "psychiatry-safety-protocol",
+      "display_name": "Psychiatry Safety Protocol",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-safety-protocol",
+      "entrypoint": "skills/psychiatry-safety-protocol/SKILL.md",
+      "purpose": "Work safely in a mental health unit and community mental health team base: a practical safety protocol for a psychiatrist and people experiencing mental illness and psychological distress. TRIGGERS - Use when a psychiatrist needs a safety protocol for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-safety-protocol/SKILL.md"
+    },
+    {
+      "id": "psychiatry-scheduling-workload",
+      "display_name": "Psychiatry Scheduling Workload",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-scheduling-workload",
+      "entrypoint": "skills/psychiatry-scheduling-workload/SKILL.md",
+      "purpose": "Plan schedules, caseloads and turnaround times for a psychiatrist in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a scheduling & workload management for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-scheduling-workload/SKILL.md"
+    },
+    {
+      "id": "psychiatry-service-plan",
+      "display_name": "Psychiatry Service Plan",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-service-plan",
+      "entrypoint": "skills/psychiatry-service-plan/SKILL.md",
+      "purpose": "Design a realistic, measurable service plan for people experiencing mental illness and psychological distress as a psychiatrist. TRIGGERS - Use when a psychiatrist needs a service plan design for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-service-plan/SKILL.md"
+    },
+    {
+      "id": "psychiatry-session-delivery",
+      "display_name": "Psychiatry Session Delivery",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-session-delivery",
+      "entrypoint": "skills/psychiatry-session-delivery/SKILL.md",
+      "purpose": "Prepare for and deliver a professional session or appointment for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base. TRIGGERS - Use when a psychiatrist needs a session delivery guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-session-delivery/SKILL.md"
+    },
+    {
+      "id": "repomix",
+      "display_name": "Repomix",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/repomix",
+      "entrypoint": "skills/repomix/SKILL.md",
+      "purpose": "Package entire code repositories into single AI-friendly files using Repomix. Capabilities include pack codebases with customizable include/exclude patterns, generate multiple output formats (XML, Markdown, plain text), preserve file structure and context, optimize for AI consumption with token counting, filter by file types and directories, add custom headers and summaries. Use when packaging codebases for AI analysis, creating repository snapshots for LLM context, analyzing third-party libraries, preparing for security audits, generating documentation context, or evaluating unfamiliar codebases.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/repomix/SKILL.md"
     }
   ]
 }
