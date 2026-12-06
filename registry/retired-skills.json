@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "policy": "Retired registry entries are preserved here for provenance and must not be used for active routing. Supersession requires an existing canonical package and no live combo/mega references.",
+  "entries": [
+    {
+      "id": "docx-official",
+      "retired_at": "2026-12-06",
+      "retirement_reason": "The former package path is absent; the repository's 2026-11-26 hollow-adapter replacement commit identifies the canonical official skill package, which exists at the replacement path. No combo/mega registry references the old ID. Preserve original metadata here; do not route it as active.",
+      "superseded_by": "docx",
+      "source_commit": "2ad9c3233b68d44c3e7a470d36496cb6ec7fefb1",
+      "original_registry_entry": {
+        "id": "docx-official",
+        "display_name": "Docx Official",
+        "ownership": "glaciereq",
+        "maturity": "active",
+        "version": "0.1.0",
+        "path": "skills/docx-official",
+        "entrypoint": "skills/docx-official/SKILL.md",
+        "purpose": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
+        "input_contract": [
+          "Domain mandate and parameters"
+        ],
+        "output_contract": [
+          "Verified task execution receipt and output payload"
+        ],
+        "local_validation": [
+          "100% test assertions pass in tests/test_docx_official.py"
+        ],
+        "does_not_own": [
+          "Unbounded operations outside declared domain scope"
+        ]
+      },
+      "original_readiness_entry": {
+        "id": "docx-official",
+        "layer": "skill",
+        "ready": true,
+        "state": "instruction_ready",
+        "declared_maturity": "active",
+        "instruction_ready": true,
+        "real_implementation_files": [],
+        "generic_adapter_files": [
+          "skills/docx-official/skill.py",
+          "skills/docx-official/scripts/run.py",
+          "skills/docx-official/scripts/this_skill.py"
+        ],
+        "scaffold_files": [],
+        "stub_files": [],
+        "behavioral_tests": [],
+        "structural_tests": [
+          "skills/docx-official/tests/test_docx_official.py"
+        ],
+        "reasons": []
+      }
+    },
+    {
+      "id": "pdf-official",
+      "retired_at": "2026-12-06",
+      "retirement_reason": "The former package path is absent; the repository's 2026-11-26 hollow-adapter replacement commit identifies the canonical official skill package, which exists at the replacement path. No combo/mega registry references the old ID. Preserve original metadata here; do not route it as active.",
+      "superseded_by": "pdf",
+      "source_commit": "2ad9c3233b68d44c3e7a470d36496cb6ec7fefb1",
+      "original_registry_entry": {
+        "id": "pdf-official",
+        "display_name": "Pdf Official",
+        "ownership": "glaciereq",
+        "maturity": "active",
+        "version": "0.1.0",
+        "path": "skills/pdf-official",
+        "entrypoint": "skills/pdf-official/SKILL.md",
+        "purpose": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+        "input_contract": [
+          "Domain mandate and parameters"
+        ],
+        "output_contract": [
+          "Verified task execution receipt and output payload"
+        ],
+        "local_validation": [
+          "100% test assertions pass in tests/test_pdf_official.py"
+        ],
+        "does_not_own": [
+          "Unbounded operations outside declared domain scope"
+        ]
+      },
+      "original_readiness_entry": {
+        "id": "pdf-official",
+        "layer": "skill",
+        "ready": true,
+        "state": "instruction_ready",
+        "declared_maturity": "active",
+        "instruction_ready": true,
+        "real_implementation_files": [],
+        "generic_adapter_files": [
+          "skills/pdf-official/skill.py",
+          "skills/pdf-official/scripts/run.py",
+          "skills/pdf-official/scripts/this_skill.py"
+        ],
+        "scaffold_files": [],
+        "stub_files": [],
+        "behavioral_tests": [],
+        "structural_tests": [
+          "skills/pdf-official/tests/test_pdf_official.py"
+        ],
+        "reasons": []
+      }
+    },
+    {
+      "id": "pptx-official",
+      "retired_at": "2026-12-06",
+      "retirement_reason": "The former package path is absent; the repository's 2026-11-26 hollow-adapter replacement commit identifies the canonical official skill package, which exists at the replacement path. No combo/mega registry references the old ID. Preserve original metadata here; do not route it as active.",
+      "superseded_by": "pptx",
+      "source_commit": "2ad9c3233b68d44c3e7a470d36496cb6ec7fefb1",
+      "original_registry_entry": {
+        "id": "pptx-official",
+        "display_name": "Pptx Official",
+        "ownership": "glaciereq",
+        "maturity": "active",
+        "version": "0.1.0",
+        "path": "skills/pptx-official",
+        "entrypoint": "skills/pptx-official/SKILL.md",
+        "purpose": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
+        "input_contract": [
+          "Domain mandate and parameters"
+        ],
+        "output_contract": [
+          "Verified task execution receipt and output payload"
+        ],
+        "local_validation": [
+          "100% test assertions pass in tests/test_pptx_official.py"
+        ],
+        "does_not_own": [
+          "Unbounded operations outside declared domain scope"
+        ]
+      },
+      "original_readiness_entry": {
+        "id": "pptx-official",
+        "layer": "skill",
+        "ready": true,
+        "state": "instruction_ready",
+        "declared_maturity": "active",
+        "instruction_ready": true,
+        "real_implementation_files": [],
+        "generic_adapter_files": [
+          "skills/pptx-official/skill.py",
+          "skills/pptx-official/scripts/run.py",
+          "skills/pptx-official/scripts/this_skill.py"
+        ],
+        "scaffold_files": [],
+        "stub_files": [],
+        "behavioral_tests": [],
+        "structural_tests": [
+          "skills/pptx-official/tests/test_pptx_official.py"
+        ],
+        "reasons": []
+      }
+    },
+    {
+      "id": "xlsx-official",
+      "retired_at": "2026-12-06",
+      "retirement_reason": "The former package path is absent; the repository's 2026-11-26 hollow-adapter replacement commit identifies the canonical official skill package, which exists at the replacement path. No combo/mega registry references the old ID. Preserve original metadata here; do not route it as active.",
+      "superseded_by": "xlsx",
+      "source_commit": "2ad9c3233b68d44c3e7a470d36496cb6ec7fefb1",
+      "original_registry_entry": {
+        "id": "xlsx-official",
+        "display_name": "Xlsx Official",
+        "ownership": "glaciereq",
+        "maturity": "active",
+        "version": "0.1.0",
+        "path": "skills/xlsx-official",
+        "entrypoint": "skills/xlsx-official/SKILL.md",
+        "purpose": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas",
+        "input_contract": [
+          "Domain mandate and parameters"
+        ],
+        "output_contract": [
+          "Verified task execution receipt and output payload"
+        ],
+        "local_validation": [
+          "100% test assertions pass in tests/test_xlsx_official.py"
+        ],
+        "does_not_own": [
+          "Unbounded operations outside declared domain scope"
+        ]
+      },
+      "original_readiness_entry": {
+        "id": "xlsx-official",
+        "layer": "skill",
+        "ready": true,
+        "state": "instruction_ready",
+        "declared_maturity": "active",
+        "instruction_ready": true,
+        "real_implementation_files": [],
+        "generic_adapter_files": [
+          "skills/xlsx-official/skill.py",
+          "skills/xlsx-official/scripts/run.py",
+          "skills/xlsx-official/scripts/this_skill.py"
+        ],
+        "scaffold_files": [],
+        "stub_files": [],
+        "behavioral_tests": [],
+        "structural_tests": [
+          "skills/xlsx-official/tests/test_xlsx_official.py"
+        ],
+        "reasons": []
+      }
+    }
+  ]
+}
