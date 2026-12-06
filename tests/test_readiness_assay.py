@@ -53,8 +53,11 @@ class ReadinessAssayTests(unittest.TestCase):
         mock_path = ROOT / "tests" / "_mock_imported_candidate"
         mock_path.mkdir(parents=True, exist_ok=True)
         (mock_path / "SKILL.md").write_text(
-            "---\\nname: mock-imported-candidate\\ndescription: Use this for a structured test workflow.\\n---\\n"
-            + "# Imported candidate\\n\\nUse this actionable workflow to inspect inputs, validate outputs, and report results.\\n",
+            "---\nname: mock-imported-candidate\ndescription: Use this for a structured test workflow.\n---\n"
+            + "# Imported candidate\n\nUse this actionable workflow to inspect inputs, validate outputs, and report results.\n\n"
+            + "1. Inspect the supplied input and identify the expected output contract.\n"
+            + "2. Run the documented procedure with bounded inputs and explicit error handling.\n"
+            + "3. Validate the output against the contract and report any unresolved conditions.\n",
             encoding="utf-8",
         )
         self.addCleanup(lambda: shutil.rmtree(mock_path, ignore_errors=True))
@@ -74,21 +77,24 @@ class ReadinessAssayTests(unittest.TestCase):
         mock_path = ROOT / "tests" / "_mock_imported_candidate_verified"
         (mock_path / "tests").mkdir(parents=True, exist_ok=True)
         (mock_path / "SKILL.md").write_text(
-            "---\\nname: mock-imported-candidate-verified\\ndescription: Use this verified workflow.\\n---\\n"
-            + "# Verified candidate\\n\\nUse this workflow to run an implementation, check outputs, and validate the result.\\n",
+            "---\nname: mock-imported-candidate-verified\ndescription: Use this verified workflow.\n---\n"
+            + "# Verified candidate\n\nUse this workflow to run an implementation, check outputs, and validate the result.\n\n"
+            + "1. Inspect the input and identify the expected behavior.\n"
+            + "2. Run the implementation using the documented parameters and error handling.\n"
+            + "3. Check the returned values against the expected output and report any discrepancy.\n",
             encoding="utf-8",
         )
         (mock_path / "impl.py").write_text(
-            "def run_engine(data):\\n    result = dict(data)\\n    result['ok'] = True\\n    return result\\n"
-            + "# substantive implementation evidence\\n" * 8,
+            "def run_engine(data):\n    result = dict(data)\n    result['ok'] = True\n    return result\n"
+            + "# substantive implementation evidence\n" * 8,
             encoding="utf-8",
         )
         (mock_path / "tests" / "test_imported.py").write_text(
-            "from impl import run_engine\\n"
-            "def test_run_engine():\\n"
-            "    result = run_engine({'value': 7})\\n"
-            "    assert result['value'] == 7\\n"
-            "    assert result['ok'] is True\\n",
+            "from impl import run_engine\n"
+            "def test_run_engine():\n"
+            "    result = run_engine({'value': 7})\n"
+            "    assert result['value'] == 7\n"
+            "    assert result['ok'] is True\n",
             encoding="utf-8",
         )
         self.addCleanup(lambda: shutil.rmtree(mock_path, ignore_errors=True))
