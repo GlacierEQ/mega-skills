@@ -21900,9 +21900,9 @@
     {
       "id": "skill-design-principles",
       "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
       "generic_adapter_files": [
@@ -21916,14 +21916,16 @@
       "structural_tests": [
         "skills/skill-design-principles/tests/test_skill_design_principles.py"
       ],
-      "reasons": []
+      "reasons": [
+        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+      ]
     },
     {
       "id": "skill-developer",
       "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
       "generic_adapter_files": [
@@ -21937,7 +21939,9 @@
       "structural_tests": [
         "skills/skill-developer/tests/test_skill_developer.py"
       ],
-      "reasons": []
+      "reasons": [
+        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
+      ]
     },
     {
       "id": "skill-host-compat",
