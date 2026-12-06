@@ -2,8 +2,11 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+
+from scripts import validate_hierarchy as hierarchy
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,6 +14,17 @@ REGISTRY = ROOT / "registry"
 
 
 class HierarchyFoundationTests(unittest.TestCase):
+    def test_unregistered_dot_prefixed_package_is_not_exempted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "skills"
+            package = layer / ".orphan"
+            package.mkdir(parents=True)
+            (package / "SKILL.md").write_text("# unregistered package\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.unregistered_packages(layer, set(), "SKILL.md"),
+                [".orphan"],
+            )
+
     def test_validator_passes_for_the_expanded_graph(self):
         result = subprocess.run(
             [sys.executable, "scripts/validate_hierarchy.py"],
