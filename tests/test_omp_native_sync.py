@@ -29,7 +29,8 @@ class OmpNativeSyncTests(unittest.TestCase):
         packages = [
             ("atomic", self.skills, "power-skill", "SKILL.md"),
             ("compound", self.combos, "genius-epistemic-engineering", "COMBO.md"),
-            ("mega", self.megas, "apex-genius-mastery", "MEGA.md"),
+            ("mega", self.megas, "apex-telecommunications", "MEGA.md"),
+            ("mega", self.megas, "candidate-mega", "MEGA.md"),
         ]
         entries = {"atomic": [], "compound": [], "mega": []}
         for layer, base, name, doc in packages:
@@ -66,7 +67,7 @@ class OmpNativeSyncTests(unittest.TestCase):
             p = patch.object(mod, name, value)
             p.start()
             self.addCleanup(p.stop)
-        self.selection = {"atomic": ["power-skill"], "compound": ["genius-epistemic-engineering"], "mega": ["apex-genius-mastery"]}
+        self.selection = {"atomic": ["power-skill"], "compound": ["genius-epistemic-engineering"], "mega": ["apex-telecommunications"]}
 
     def run_sync(self, **kwargs):
         return mod.sync_omp_skills(self.target, selection=self.selection, **kwargs)
@@ -82,7 +83,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertEqual(result["counts"].get("created"), 3)
         self.assertTrue((self.target / "power-skill").is_symlink())
         self.assertEqual((self.target / "power-skill").resolve(), (self.skills / "power-skill").resolve())
-        for layer, name, doc in [("compound", "genius-epistemic-engineering", "COMBO.md"), ("mega", "apex-genius-mastery", "MEGA.md")]:
+        for layer, name, doc in [("compound", "genius-epistemic-engineering", "COMBO.md"), ("mega", "apex-telecommunications", "MEGA.md")]:
             adapter = self.target / name / "SKILL.md"
             self.assertTrue(adapter.is_file())
             self.assertIn(f"name: {name}", adapter.read_text())
@@ -98,10 +99,10 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertTrue(result["blocked_preflight"])
         self.assertEqual(result["counts"].get("created", 0), 0)
         self.assertFalse((self.target / "genius-epistemic-engineering").exists())
-        self.assertFalse((self.target / "apex-genius-mastery").exists())
+        self.assertFalse((self.target / "apex-telecommunications").exists())
 
     def test_conflict_cannot_cause_partial_install(self):
-        (self.target / "apex-genius-mastery").mkdir(parents=True)
+        (self.target / "apex-telecommunications").mkdir(parents=True)
         result = self.run_sync(apply=True)
         self.assertTrue(result["blocked_preflight"])
         self.assertFalse((self.target / "power-skill").exists())
@@ -123,7 +124,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertTrue(result["verification_failed"])
         self.assertFalse((self.target / "power-skill").exists())
         self.assertFalse((self.target / "genius-epistemic-engineering").exists())
-        self.assertFalse((self.target / "apex-genius-mastery").exists())
+        self.assertFalse((self.target / "apex-telecommunications").exists())
         self.assertEqual(neighbor.read_text(encoding="utf-8"), "Operator owned")
         self.assertGreaterEqual(result["counts"].get("rolled_back", 0), 1)
 
@@ -142,7 +143,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertTrue(result["verification_failed"])
         self.assertFalse((self.target / "power-skill").exists())
         self.assertFalse((self.target / "genius-epistemic-engineering").exists())
-        self.assertFalse((self.target / "apex-genius-mastery").exists())
+        self.assertFalse((self.target / "apex-telecommunications").exists())
 
     def test_source_changed_during_install_rolls_back_all_additions(self):
         original = Path.symlink_to
@@ -158,7 +159,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertTrue(result["verification_failed"])
         self.assertFalse((self.target / "power-skill").exists())
         self.assertFalse((self.target / "genius-epistemic-engineering").exists())
-        self.assertFalse((self.target / "apex-genius-mastery").exists())
+        self.assertFalse((self.target / "apex-telecommunications").exists())
 
     def test_corrupted_adapter_readback_rolls_back_owned_bytes(self):
         original = mod.render_adapter
@@ -176,7 +177,7 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertTrue(result["verification_failed"])
         self.assertFalse((self.target / "power-skill").exists())
         self.assertFalse((self.target / "genius-epistemic-engineering").exists())
-        self.assertFalse((self.target / "apex-genius-mastery").exists())
+        self.assertFalse((self.target / "apex-telecommunications").exists())
 
     def test_rollback_does_not_destroy_an_out_of_band_edit(self):
         original = mod.render_adapter
@@ -200,7 +201,7 @@ class OmpNativeSyncTests(unittest.TestCase):
 
     def test_idempotence_never_rewrites_identical_adapters(self):
         self.run_sync(apply=True)
-        path = self.target / "apex-genius-mastery" / "SKILL.md"
+        path = self.target / "apex-telecommunications" / "SKILL.md"
         original = path.stat().st_mtime_ns
         second = self.run_sync(apply=True)
         self.assertEqual(second["counts"].get("already_present"), 3)
@@ -264,13 +265,34 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertGreaterEqual(len(ids), len(apple) + 30)
 
+    def test_candidate_mega_is_excluded_and_blocks_apply(self):
+        selection = {"atomic": [], "compound": [], "mega": ["candidate-mega"]}
+        preview = mod.sync_omp_skills(self.target, selection=selection, apply=False)
+        self.assertEqual(preview["items"][0]["status"], "not_ready")
+        result = mod.sync_omp_skills(self.target, selection=selection, apply=True)
+        self.assertTrue(result["blocked_preflight"])
+        self.assertFalse((self.target / "candidate-mega").exists())
+
+    def test_default_power_coalition_only_uses_active_registry_entries(self):
+        root = Path(__file__).resolve().parents[1]
+        files = {"atomic": "skills.json", "compound": "combo-skills.json", "mega": "mega-skills.json"}
+        for layer, selected in mod.OMP_POWER_SELECTION.items():
+            data = json.loads((root / "registry" / files[layer]).read_text(encoding="utf-8"))
+            entries = {item["id"]: item for item in data["entries"]}
+            for name in selected:
+                self.assertIn(name, entries, f"{layer}:{name} must exist in its canonical registry")
+                self.assertEqual(entries[name].get("maturity"), "active",
+                                 f"{layer}:{name} is not active and must not enter default OMP coalition")
+
     def test_default_power_coalition_is_not_arbitrarily_skill_capped(self):
         ids = [x for layer in mod.OMP_POWER_SELECTION.values() for x in layer]
         self.assertGreaterEqual(len(ids), 20)
-        for name in ["power-skill", "genius-mastery", "strong-smart-routing-kernel", "systematic-debugging", "apex-genius-mastery", "far-away-party"]:
+        for name in ["power-skill", "genius-mastery", "strong-smart-routing-kernel", "systematic-debugging", "apex-telecommunications", "glaciereq-macbook-air-expert"]:
             self.assertIn(name, ids)
-        self.assertIn("apex-dev-fork-orchestrator", ids)
-        self.assertIn("apex-orchestrator-mesh", ids)
+        for name in ["apex-aspen-grove-bootup", "strong-smart-execution-stack", "cross-cloud-memory-synthesis",
+                     "apex-strong-smart-execution-engine", "apex-dev-fork-orchestrator",
+                     "apex-orchestrator-mesh", "far-away-party", "apex-self-healing-forge"]:
+            self.assertNotIn(name, ids)
         self.assertNotIn("apex-repository-continuity-steward", ids)
         self.assertEqual(len(ids), len(set(ids)))
 
