@@ -1,0 +1,2 @@
+STORAGES = {
+    "default": {
