@@ -49,13 +49,16 @@ class ReadinessAssayTests(unittest.TestCase):
         self.assertIn(harness,state["structural_tests"])
         self.assertNotIn(harness,state["behavioral_tests"])
         self.assertEqual(state["state"],"implementation_unverified")
-    def test_archived_candidate_cannot_be_reactivated_by_pass_two(self):
-        entry=next(e for e in json.loads((ROOT/"registry/skills.json").read_text())["entries"] if e["id"]=="workflow-skill-creator")
-        state=MOD.inspect_skill(entry)
-        self.assertTrue(state["instruction_ready"])
-        self.assertFalse(state["ready"])
-        self.assertEqual(state["state"],"archived_candidate")
-        self.assertTrue(any("skills/_arc" in reason for reason in state["reasons"]))
+    def test_archived_candidates_cannot_be_reactivated_by_pass_two(self):
+        entries=json.loads((ROOT/"registry/skills.json").read_text())["entries"]
+        for skill_id in ("workflow-skill-creator","writing-skills","skill-design-principles","skill-developer"):
+            with self.subTest(skill_id=skill_id):
+                entry=next(e for e in entries if e["id"]==skill_id)
+                state=MOD.inspect_skill(entry)
+                self.assertTrue(state["instruction_ready"])
+                self.assertFalse(state["ready"])
+                self.assertEqual(state["state"],"archived_candidate")
+                self.assertTrue(any("skills/_arc" in reason for reason in state["reasons"]))
 
     def test_inspection_file_lists_are_deterministically_sorted(self):
         entry=next(e for e in json.loads((ROOT/"registry/skills.json").read_text())["entries"] if e["id"]=="mega-xai-colossus-2")
