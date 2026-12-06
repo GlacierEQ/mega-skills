@@ -14,6 +14,34 @@ REGISTRY = ROOT / "registry"
 
 
 class HierarchyFoundationTests(unittest.TestCase):
+    def test_archived_combo_descendant_skill_is_excluded_but_current_copy_is_detected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "combo-skills"
+            archived = layer / "_arc" / "legacy"
+            current = layer / "current"
+            (archived / "nested").mkdir(parents=True)
+            current.mkdir(parents=True)
+            (archived / "nested" / "SKILL.md").write_text("# legacy\n", encoding="utf-8")
+            (current / "SKILL.md").write_text("# copied\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.copied_combo_skill_methods(layer, {"_arc/legacy"}),
+                ["current"],
+            )
+
+    def test_nested_mega_copied_skill_is_detected_recursively(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "mega-skills"
+            nested = layer / "group" / "package"
+            template = layer / "_template"
+            nested.mkdir(parents=True)
+            template.mkdir(parents=True)
+            (nested / "SKILL.md").write_text("# copied\n", encoding="utf-8")
+            (template / "SKILL.md").write_text("# template\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.copied_mega_skill_methods(layer),
+                ["group/package"],
+            )
+
     def test_unregistered_dot_prefixed_package_is_not_exempted(self):
         with tempfile.TemporaryDirectory() as directory:
             layer = Path(directory) / "skills"
