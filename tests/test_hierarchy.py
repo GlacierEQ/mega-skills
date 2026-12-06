@@ -21,6 +21,13 @@ class HierarchyFoundationTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_canonical_skill_id_can_preserve_source_directory_identity(self):
+        skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
+        entry = next(item for item in skills if item["id"] == "swift-speechanalyzer-framework-expert")
+        self.assertEqual(Path(entry["path"]).name, "swift-SpeechAnalyzer-Framework-Expert")
+        source = (ROOT / entry["entrypoint"]).read_text(encoding="utf-8")
+        self.assertIn("name: swift-speechanalyzer-framework-expert", source)
+
     def test_initial_atomic_skill_set_is_independent_and_complete(self):
         skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
         expected = {
