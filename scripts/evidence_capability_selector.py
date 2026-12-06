@@ -101,13 +101,35 @@ def _assay_source_ok(assay: dict[str, Any] | None) -> bool:
     return False
 
 
+def _path_within(base: Path, candidate: Path) -> bool:
+    try:
+        candidate.resolve().relative_to(base.resolve())
+    except ValueError:
+        return False
+    return True
+
+
 def _source_compatible(root: Path, packet: dict[str, Any], assay: dict[str, Any] | None) -> bool:
     if not _assay_source_ok(assay):
         return False
     ref = packet.get("contract_ref")
-    if (root / "skills").is_dir() and isinstance(ref, str) and ref:
-        return (root / ref).exists()
-    return True
+    if not isinstance(ref, str) or not ref:
+        return False
+    relative = Path(ref)
+    if relative.is_absolute() or ".." in relative.parts:
+        return False
+    # Metadata-only consumers without a checked-out skill tree retain their
+    # existing behavior. Once any layer is present, require a real contained
+    # contract path in the layer named by the packet.
+    layer_roots = {"atomic": "skills", "combo": "combo-skills", "mega": "mega-skills"}
+    if not any((root / name).is_dir() for name in layer_roots.values()):
+        return True
+    candidate = root / relative
+    layer_name = layer_roots.get(packet.get("kind"))
+    if layer_name is not None:
+        layer_root = root / layer_name
+        return layer_root.is_dir() and _path_within(layer_root, candidate) and candidate.is_file()
+    return _path_within(root, candidate) and candidate.is_file()
 
 
 def score_candidate(packet: dict[str, Any], assay: dict[str, Any] | None) -> dict[str, Any]:
