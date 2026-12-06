@@ -50,5 +50,30 @@ class RuntimeTargetSafetyTests(unittest.TestCase):
                     sync._load_layer_registry("skills.json")
 
 
+    def test_existing_atomic_runtime_symlink_does_not_fail_containment(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "runtime"
+            outside = Path(directory) / "canonical-source"
+            outside.mkdir()
+            root.mkdir()
+            (root / "safe-skill").symlink_to(outside, target_is_directory=True)
+            target = sync._runtime_target(root, "safe-skill")
+            self.assertEqual(target, root.resolve() / "safe-skill")
+            self.assertTrue(target.is_symlink())
+            self.assertEqual(target.resolve(), outside.resolve())
+
+    def test_create_symlink_is_idempotent_for_existing_canonical_link(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            runtime = root / "runtime"
+            source = root / "source"
+            source.mkdir()
+            runtime.mkdir()
+            target = runtime / "safe-skill"
+            target.symlink_to(source, target_is_directory=True)
+            self.assertEqual(sync.create_symlink(source, sync._runtime_target(runtime, "safe-skill")), "exists")
+            self.assertEqual(target.resolve(), source.resolve())
+
+
 if __name__ == "__main__":
     unittest.main()
