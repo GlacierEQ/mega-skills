@@ -185,6 +185,25 @@ def remove_generated_archived_adapter(runtime_root: Path, name: str, document: P
         return "preserved_conflict"
 
 
+def _validate_combo_registry_ids(active_entries: list, archived_entries: list) -> None:
+    """Reject invalid or ambiguous Combo IDs before any runtime is touched."""
+    seen: dict[str, str] = {}
+    for collection_name, collection in (("entries", active_entries), ("archived_entries", archived_entries)):
+        for entry in collection:
+            if not isinstance(entry, dict):
+                continue
+            skill_id = entry.get("id")
+            if not isinstance(skill_id, str) or not _ID_PATTERN.fullmatch(skill_id):
+                raise ValueError(f"registry/combo-skills.json: invalid {collection_name} skill ID: {skill_id!r}")
+            previous = seen.get(skill_id)
+            if previous is not None:
+                raise ValueError(
+                    f"registry/combo-skills.json: duplicate skill ID across {previous} and "
+                    f"{collection_name}: {skill_id}"
+                )
+            seen[skill_id] = collection_name
+
+
 def sync_all() -> None:
     skill_entries = _load_layer_registry("skills.json")
     combo_registry = json.loads((REGISTRY_DIR / "combo-skills.json").read_text(encoding="utf-8"))
@@ -193,13 +212,7 @@ def sync_all() -> None:
     mega_entries = _load_layer_registry("mega-skills.json")
     if not isinstance(active_combo_entries, list) or not isinstance(archived_combo_entries, list):
         raise ValueError("registry/combo-skills.json: entries and archived_entries must be lists")
-    for collection_name, collection in (("entries", active_combo_entries), ("archived_entries", archived_combo_entries)):
-        for entry in collection:
-            if not isinstance(entry, dict):
-                continue
-            skill_id = entry.get("id")
-            if not isinstance(skill_id, str) or not _ID_PATTERN.fullmatch(skill_id):
-                raise ValueError(f"registry/combo-skills.json: invalid {collection_name} skill ID: {skill_id!r}")
+    _validate_combo_registry_ids(active_combo_entries, archived_combo_entries)
 
     print(f"Canonical Source: {ROOT}")
     for runtime_name, runtime_root in RUNTIMES.items():
