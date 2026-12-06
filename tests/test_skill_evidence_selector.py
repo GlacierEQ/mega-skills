@@ -517,7 +517,23 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
             self.assertEqual(evidence["selector"]["baseline_id"], "B1")
             self.assertEqual(evidence["selector"]["skill_ids"], SELECTOR.b1_ids())
             self.assertEqual(evidence["selector"]["coalition"], SELECTOR.b1_coalition())
-            self.assertEqual(evidence["counts"].get("planned"), 30)
+            self.assertEqual(evidence["selected"], 30)
+            self.assertEqual(evidence["counts"].get("planned"), 21)
+            self.assertEqual(evidence["counts"].get("not_ready"), 9)
+            self.assertEqual(
+                [item["name"] for item in evidence["items"] if item["status"] == "not_ready"],
+                [
+                    "apex-aspen-grove-bootup",
+                    "strong-smart-execution-stack",
+                    "cross-cloud-memory-synthesis",
+                    "apex-genius-mastery",
+                    "apex-strong-smart-execution-engine",
+                    "apex-dev-fork-orchestrator",
+                    "apex-orchestrator-mesh",
+                    "far-away-party",
+                    "apex-self-healing-forge",
+                ],
+            )
             self.assertFalse(evidence_dir.exists())
             with self.assertRaises(SystemExit), redirect_stderr(io.StringIO()):
                 SYNC.main(["--select", "evidence", "--task-json", str(FIXTURE_PATH), "--task-id", "evidence-insufficient"])
