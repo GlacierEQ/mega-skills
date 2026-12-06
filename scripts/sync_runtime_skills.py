@@ -421,14 +421,14 @@ def sync_omp_skills(runtime_root: Path, *, selection=None, apply: bool = False) 
                     item["status"] = "rolled_back"
                 else:
                     item["status"] = "rollback_conflict"
-            return {"runtime": "omp", "apply": False, "apply_requested": True,
+            return {"runtime": "omp", "apply": False, "apply_requested": True, "selected": len(results),
                     "blocked_preflight": False, "verification_failed": True,
                     "profile_skills_dir": str(runtime_root),
                     "problems": problems,
                     "counts": dict(sorted(Counter(i["status"] for i in results).items())),
                     "items": results}
 
-    return {"runtime": "omp", "apply": apply, "profile_skills_dir": str(runtime_root),
+    return {"runtime": "omp", "apply": apply, "profile_skills_dir": str(runtime_root), "selected": len(results),
             "counts": dict(sorted(Counter(item["status"] for item in results).items())),
             "items": results}
 
