@@ -253,7 +253,9 @@ def validate_mega(data: dict, combo_ids: set[str]) -> None:
     expect(data.get("layer") == "mega-skills", "mega-skills.json: invalid layer")
     entries = data.get("entries", [])
     expect(entries, "mega-skills.json: at least one Mega Skill is required")
-    expect(not list((ROOT / "combo-skills").glob("*/SKILL.md")), "combo layer contains copied SKILL.md methods")
+    archived_combo_dirs = {Path(entry.get("path", "")).name for entry in load_registry("combo-skills.json").get("archived_entries", [])}
+    copied_combo_methods = [path for path in (ROOT / "combo-skills").glob("*/SKILL.md") if path.parent.name not in archived_combo_dirs]
+    expect(not copied_combo_methods, "combo layer contains copied SKILL.md methods outside explicit legacy archives")
     expect(not list((ROOT / "mega-skills").glob("*/SKILL.md")), "mega layer contains copied SKILL.md methods")
     seen: set[str] = set()
     for entry in entries:
