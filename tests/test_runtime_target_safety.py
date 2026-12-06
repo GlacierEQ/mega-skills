@@ -75,5 +75,21 @@ class RuntimeTargetSafetyTests(unittest.TestCase):
             self.assertEqual(target.resolve(), source.resolve())
 
 
+    def test_combo_registry_rejects_duplicate_id_across_active_and_archived(self):
+        active = [{"id": "same-skill"}]
+        archived = [{"id": "same-skill"}]
+        with self.assertRaisesRegex(ValueError, "duplicate skill ID"):
+            sync._validate_combo_registry_ids(active, archived)
+
+    def test_combo_registry_rejects_duplicate_id_within_active_entries(self):
+        active = [{"id": "same-skill"}, {"id": "same-skill"}]
+        with self.assertRaisesRegex(ValueError, "duplicate skill ID"):
+            sync._validate_combo_registry_ids(active, [])
+
+    def test_combo_registry_rejects_invalid_archived_id(self):
+        with self.assertRaisesRegex(ValueError, "invalid archived_entries skill ID"):
+            sync._validate_combo_registry_ids([], [{"id": "../outside"}])
+
+
 if __name__ == "__main__":
     unittest.main()
