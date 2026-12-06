@@ -5380,23 +5380,24 @@
     {
       "id": "create-skill",
       "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
+      "ready": false,
+      "state": "implementation_unverified",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
       "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/create-skill/skill.py",
-        "skills/create-skill/scripts/run.py",
-        "skills/create-skill/scripts/this_skill.py"
-      ],
+      "generic_adapter_files": [],
       "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/create-skill/tests/test_create_skill.py"
+      "stub_files": [
+        "skills/_arc/create-skill/skill.py",
+        "skills/_arc/create-skill/scripts/run.py",
+        "skills/_arc/create-skill/scripts/this_skill.py"
       ],
-      "reasons": []
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is intentionally preserved under skills/_arc/create-skill; the former active path skills/create-skill no longer exists.",
+        "No current tests/test_create_skill.py file was found in the archived package; readiness is therefore downgraded to candidate/implementation_unverified until restored and tested."
+      ]
     },
     {
       "id": "create-workflow",
