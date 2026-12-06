@@ -2,16 +2,16 @@
   "schema_version": 1,
   "policy": "No package may claim active/ready without observable readiness evidence.",
   "summary": {
-    "skills": 1402,
+    "skills": 1407,
     "combos": 43,
     "megas": 36,
     "ready_total": 1264,
-    "not_ready_total": 217,
+    "not_ready_total": 222,
     "skill_states": {
       "behavior_verified": 112,
       "instruction_ready": 1075,
       "implementation_unverified": 106,
-      "archived_candidate": 6,
+      "archived_candidate": 11,
       "contract_incomplete": 3,
       "classification_pending": 100
     },
@@ -692,6 +692,23 @@
         "skills/ai-autonomous-repair/tests/test_ai_autonomous_repair.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "ai-avatar-critique",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "ai-deal-finder",
@@ -1602,6 +1619,23 @@
         "skills/app-builder/tests/test_app_builder.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "app-intents-widgets",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "app-store-optimization",
@@ -2648,6 +2682,23 @@
       "reasons": []
     },
     {
+      "id": "better-auth",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "bgpt-paper-search",
       "layer": "skill",
       "ready": true,
@@ -3515,6 +3566,23 @@
       ],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "career-opportunities",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "carrier-relationship-management",
@@ -4427,6 +4495,23 @@
         "skills/code-review-checklist/tests/test_code_review_checklist.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "code-reviewer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "code-tour",
@@ -5486,6 +5571,23 @@
       "reasons": []
     },
     {
+      "id": "cross-platform-app-development-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "crosspost",
       "layer": "skill",
       "ready": true,
@@ -6346,6 +6448,23 @@
       "reasons": []
     },
     {
+      "id": "dermatology-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "design",
       "layer": "skill",
       "ready": true,
@@ -6479,6 +6598,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "devops-engineer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "dhdna-profiler",
@@ -6714,6 +6850,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "django-storages-s3",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "django-tdd",
@@ -7134,6 +7287,23 @@
         "skills/effect/tests/test_effect.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "elite-kanban-team",
+      "layer": "skill",
+      "ready": false,
+      "state": "instruction_ready",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "SKILL.md exists but no package-local executable or test files were found. Its frontmatter says status: active while the registry declares candidate; preserve this contradiction until an owning review resolves it."
+      ]
     },
     {
       "id": "email-ops",
@@ -8020,6 +8190,23 @@
       "reasons": []
     },
     {
+      "id": "fine-tuning-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "finishing-a-development-branch",
       "layer": "skill",
       "ready": true,
@@ -8188,6 +8375,23 @@
       "reasons": []
     },
     {
+      "id": "firebase-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "firebase-firestore",
       "layer": "skill",
       "ready": true,
@@ -8293,6 +8497,23 @@
         "skills/flagships/tests/test_flagships.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "flask-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "fleet-git-harmonizer-core",
@@ -8986,6 +9207,25 @@
       "reasons": []
     },
     {
+      "id": "fullstack-guardian",
+      "layer": "skill",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc; archived packages are retained for provenance and discovery, not active routing.",
+        "No executable source or behavioral-test files are present in the archived package root; reference Markdown files do not establish executable capability.",
+        "Source SKILL.md blob SHA-1: 53f94d9a2bf745a545655a1de24eb7cf09145493."
+      ]
+    },
+    {
       "id": "game-animation-frames",
       "layer": "skill",
       "ready": true,
@@ -9110,6 +9350,23 @@
         "skills/game-design/tests/test_game_design.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "game-developer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "game-development",
@@ -10597,6 +10854,23 @@
       "reasons": []
     },
     {
+      "id": "hollow-audit",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "holographic-case-mesh",
       "layer": "skill",
       "ready": true,
@@ -11371,6 +11645,40 @@
       "reasons": []
     },
     {
+      "id": "ios-accessibility-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "ios-animation-graphics-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "ios-icon-gen",
       "layer": "skill",
       "ready": true,
@@ -11384,6 +11692,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "iphone-duo-design",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "iso-standards-readiness",
@@ -12780,6 +13105,23 @@
       "reasons": []
     },
     {
+      "id": "loop-library",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "loop-me",
       "layer": "skill",
       "ready": true,
@@ -13407,6 +13749,23 @@
       "structural_tests": [],
       "reasons": [
         "implementation exists without behavioral verification"
+      ]
+    },
+    {
+      "id": "media-processing",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
       ]
     },
     {
@@ -14843,6 +15202,23 @@
       "reasons": []
     },
     {
+      "id": "memory-leak-diagnosis-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "memory-unified",
       "layer": "skill",
       "ready": true,
@@ -15218,6 +15594,23 @@
       "reasons": []
     },
     {
+      "id": "ml-pipeline",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "mle-workflow",
       "layer": "skill",
       "ready": true,
@@ -15273,6 +15666,23 @@
         "skills/mobile-games/tests/test_mobile_games.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "mobile-release",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "modal",
@@ -15375,6 +15785,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "monitoring-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "monolith",
@@ -16126,6 +16553,23 @@
       "reasons": []
     },
     {
+      "id": "nuxt-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "nuxt4-patterns",
       "layer": "skill",
       "ready": true,
@@ -16157,6 +16601,57 @@
       "structural_tests": [],
       "reasons": [
         "implementation exists without behavioral verification"
+      ]
+    },
+    {
+      "id": "occupational-therapy-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "occupational-therapy-new-client-onboarding",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "occupational-therapy-safety-protocol",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
       ]
     },
     {
@@ -18519,6 +19014,295 @@
       "reasons": []
     },
     {
+      "id": "psychiatry-assessment-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-client-explanation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-compliance-checklist",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-emergency-procedure",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-ethics-standards",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-feedback-complaints",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-follow-up-maintenance",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-incident-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-new-client-onboarding",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-records-documentation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-referral-coordination",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-risk-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-safety-protocol",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-scheduling-workload",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-service-plan",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-session-delivery",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "pubchem-database",
       "layer": "skill",
       "ready": true,
@@ -20269,6 +21053,23 @@
       "reasons": []
     },
     {
+      "id": "repomix",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "report",
       "layer": "skill",
       "ready": true,
@@ -20615,6 +21416,23 @@
       "reasons": []
     },
     {
+      "id": "resume-optimizer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "retro",
       "layer": "skill",
       "ready": true,
@@ -20808,6 +21626,23 @@
         "skills/runtime-cache/tests/test_runtime_cache.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "rust-engineer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "rust-patterns",
@@ -21468,6 +22303,25 @@
       "reasons": []
     },
     {
+      "id": "secure-code-guardian",
+      "layer": "skill",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc; archived packages are retained for provenance and discovery, not active routing.",
+        "No executable source or behavioral-test files are present in the archived package root; reference Markdown files do not establish executable capability.",
+        "Source SKILL.md blob SHA-1: 6ca7da1aa29f9fe452d120c0d36fd80808e93b63."
+      ]
+    },
+    {
       "id": "security-bounty-hunter",
       "layer": "skill",
       "ready": true,
@@ -21540,6 +22394,25 @@
         "skills/segment-cdp/tests/test_segment_cdp.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "self-improving-agent",
+      "layer": "skill",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc; archived packages are retained for provenance and discovery, not active routing.",
+        "No executable source or behavioral-test files are present in the archived package root; reference Markdown files do not establish executable capability.",
+        "Source SKILL.md blob SHA-1: 443de6d4f3f1ddcc3cb4451dc3ae8ccea8820303."
+      ]
     },
     {
       "id": "seo",
@@ -21639,6 +22512,23 @@
         "skills/server-management/tests/test_server_management.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "session-handoff",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "setup-matt-pocock-skills",
@@ -21751,6 +22641,23 @@
       "reasons": []
     },
     {
+      "id": "shopify",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "shopify-apps",
       "layer": "skill",
       "ready": true,
@@ -21791,6 +22698,25 @@
         "skills/shopify-development/tests/test_shopify_development.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "shopify-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc; archived packages are retained for provenance and discovery, not active routing.",
+        "No executable source or behavioral-test files are present in the archived package root; reference Markdown files do not establish executable capability.",
+        "Source SKILL.md blob SHA-1: 004f4a7bcf2be95b6917d7ebc5da034cba60bcc2."
+      ]
     },
     {
       "id": "signup-flow-cro",
@@ -21989,6 +22915,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "skillopt-sleep",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "skills",
@@ -22252,6 +23195,635 @@
       "reasons": []
     },
     {
+      "id": "spec-miner",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-assessment-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-case-conference-notes",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-client-explanation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-compliance-checklist",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-cost-estimate-quotes",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-emergency-procedure",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-ethics-standards",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-feedback-complaints",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-follow-up-maintenance",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-formal-report-writing",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-handover-briefing",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-incident-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-mentoring-training",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-metrics-review",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-new-client-onboarding",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-professional-development",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-progress-review",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-quality-audit",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-records-documentation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-referral-coordination",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-risk-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-safety-protocol",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-scheduling-workload",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-service-plan",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-session-delivery",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-supplies-procurement",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-tools-equipment-checklist",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "special-educational-needs-troubleshooting-guide",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-client-explanation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-emergency-procedure",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-incident-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-new-client-onboarding",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-referral-coordination",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "speech-therapy-safety-protocol",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "spiral-promotion-gate",
       "layer": "skill",
       "ready": true,
@@ -22350,6 +23922,23 @@
         "skills/sql-injection-testing/tests/test_sql_injection_testing.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "sql-pro",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "sqlmap-database-pentesting",
@@ -22780,6 +24369,57 @@
       "reasons": []
     },
     {
+      "id": "swift-concurrency-migration",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-modern-architecture-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-performance-optimization-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "swift-protocol-di-testing",
       "layer": "skill",
       "ready": true,
@@ -22795,6 +24435,57 @@
       "reasons": []
     },
     {
+      "id": "swift-speechanalyzer-framework-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swift-unit-testing-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "swiftdata-core-data-migrations",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "swiftui-patterns",
       "layer": "skill",
       "ready": true,
@@ -22808,6 +24499,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "swiftui-programming-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "sympy",
@@ -23102,6 +24810,23 @@
       "reasons": []
     },
     {
+      "id": "team-delivery",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "telecommunications-execution-core",
       "layer": "skill",
       "ready": true,
@@ -23351,6 +25076,25 @@
         "skills/test-fixing/tests/test_test_fixing.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "test-master",
+      "layer": "skill",
+      "ready": false,
+      "state": "archived_candidate",
+      "declared_maturity": "candidate",
+      "instruction_ready": true,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc; archived packages are retained for provenance and discovery, not active routing.",
+        "No executable source or behavioral-test files are present in the archived package root; reference Markdown files do not establish executable capability.",
+        "Source SKILL.md blob SHA-1: 96f63aad9ecdc5404febb4ad68152a2c63390ff9."
+      ]
     },
     {
       "id": "test-runner",
@@ -23904,6 +25648,23 @@
       "behavioral_tests": [],
       "structural_tests": [],
       "reasons": []
+    },
+    {
+      "id": "ui-styling",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "ui-to-vue",
@@ -24804,6 +26565,23 @@
       "reasons": []
     },
     {
+      "id": "vue-expert-js",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
       "id": "vue-patterns",
       "layer": "skill",
       "ready": true,
@@ -24930,6 +26708,23 @@
         "skills/web-design-guidelines/tests/test_web_design_guidelines.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "web-frameworks",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "web-games",
@@ -25126,6 +26921,23 @@
         "skills/wordpress-penetration-testing/tests/test_wordpress_penetration_testing.py"
       ],
       "reasons": []
+    },
+    {
+      "id": "wordpress-pro",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
     },
     {
       "id": "work-packet",
@@ -25538,1723 +27350,6 @@
         "skills/zoominfo/tests/test_zoominfo.py"
       ],
       "reasons": []
-    },
-    {
-      "id": "elite-kanban-team",
-      "layer": "skill",
-      "ready": false,
-      "state": "instruction_ready",
-      "declared_maturity": "candidate",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "SKILL.md exists but no package-local executable or test files were found. Its frontmatter says status: active while the registry declares candidate; preserve this contradiction until an owning review resolves it."
-      ]
-    },
-    {
-      "id": "ai-avatar-critique",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "app-intents-widgets",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "better-auth",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "career-opportunities",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "code-reviewer",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "cross-platform-app-development-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "dermatology-intake-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "devops-engineer",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "django-storages-s3",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "fine-tuning-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "firebase-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "flask-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "game-developer",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "hollow-audit",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "ios-accessibility-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "ios-animation-graphics-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "iphone-duo-design",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "loop-library",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "media-processing",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "memory-leak-diagnosis-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "ml-pipeline",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "mobile-release",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "monitoring-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "nuxt-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "occupational-therapy-intake-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "occupational-therapy-new-client-onboarding",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "occupational-therapy-safety-protocol",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-assessment-report",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-client-explanation",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-compliance-checklist",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-emergency-procedure",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-ethics-standards",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-feedback-complaints",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-follow-up-maintenance",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-incident-report",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-intake-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-new-client-onboarding",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-records-documentation",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-referral-coordination",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-risk-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-safety-protocol",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-scheduling-workload",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-service-plan",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "psychiatry-session-delivery",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "repomix",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "resume-optimizer",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "rust-engineer",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "session-handoff",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "shopify",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "skillopt-sleep",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "spec-miner",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-assessment-report",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-case-conference-notes",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-client-explanation",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-compliance-checklist",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-cost-estimate-quotes",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-emergency-procedure",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-ethics-standards",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-feedback-complaints",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-follow-up-maintenance",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-formal-report-writing",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-handover-briefing",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-incident-report",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-intake-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-mentoring-training",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-metrics-review",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-new-client-onboarding",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-professional-development",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-progress-review",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-quality-audit",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-records-documentation",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-referral-coordination",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-risk-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-safety-protocol",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-scheduling-workload",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-service-plan",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-session-delivery",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-supplies-procurement",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-tools-equipment-checklist",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "special-educational-needs-troubleshooting-guide",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-client-explanation",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-emergency-procedure",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-incident-report",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-intake-assessment",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-new-client-onboarding",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-referral-coordination",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "speech-therapy-safety-protocol",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "sql-pro",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swift-speechanalyzer-framework-expert",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swift-concurrency-migration",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swift-modern-architecture-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swift-performance-optimization-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swift-unit-testing-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swiftdata-core-data-migrations",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "swiftui-programming-skill",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "team-delivery",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "ui-styling",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "vue-expert-js",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "web-frameworks",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
-    },
-    {
-      "id": "wordpress-pro",
-      "layer": "skill",
-      "ready": false,
-      "state": "classification_pending",
-      "declared_maturity": "candidate",
-      "instruction_ready": false,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": [
-        "Awaiting source-level readiness assay; registration alone is not execution evidence"
-      ]
     }
   ],
   "combos": [
