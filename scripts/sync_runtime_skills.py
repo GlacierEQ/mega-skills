@@ -377,50 +377,6 @@ def sync_omp_skills(runtime_root: Path, *, selection=None, apply: bool = False) 
                                 item["status"] = "install_error"
                                 item["error"] = type(exc).__name__
             results.append(item)
-                item["status"] = "invalid_source"
-            else:
-                item["sha256"] = hashlib.sha256(document.read_bytes()).hexdigest()
-                present = target.is_symlink() or target.exists()
-                if present:
-                    if adapter_kind is None:
-                        identical = target.is_symlink() and target.resolve() == source.resolve()
-                    else:
-                        rendered = render_adapter(document, name, adapter_kind)
-                        link = target / document_name
-                        wrapper = target / "SKILL.md"
-                        identical = (
-                            target.is_dir() and not target.is_symlink()
-                            and link.is_symlink() and link.resolve() == document.resolve()
-                            and wrapper.is_file() and wrapper.read_text(encoding="utf-8") == rendered
-                        )
-                    item["status"] = "already_present" if identical else "conflict"
-                elif not apply:
-                    item["status"] = "planned"
-                else:
-                    try:
-                        runtime_root.mkdir(parents=True, exist_ok=True)
-                        if adapter_kind is None:
-                            target.symlink_to(source, target_is_directory=True)
-                        else:
-                            # mkdir is exclusive: never silently replace a concurrent target.
-                            target.mkdir()
-                            try:
-                                (target / document_name).symlink_to(document)
-                                adapter_text = render_adapter(document, name, adapter_kind)
-                                (target / "SKILL.md").write_text(adapter_text, encoding="utf-8")
-                                item["adapter_sha256"] = hashlib.sha256(
-                                    adapter_text.encode("utf-8")).hexdigest()
-                            except Exception:
-                                # Roll back only the entries this invocation created.
-                                for child in target.iterdir():
-                                    child.unlink()
-                                target.rmdir()
-                                raise
-                        item["status"] = "created"
-                    except (OSError, UnicodeError) as exc:
-                        item["status"] = "install_error"
-                        item["error"] = type(exc).__name__
-            results.append(item)
 
     if apply:
         # Verify installed bytes and paths against the preflight baseline.
