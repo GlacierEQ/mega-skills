@@ -31420,6 +31420,381 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": "MIT",
       "source_ref": "skills/special-educational-needs-follow-up-maintenance/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-formal-report-writing",
+      "display_name": "Special Educational Needs Formal Report Writing",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-formal-report-writing",
+      "entrypoint": "skills/special-educational-needs-formal-report-writing/SKILL.md",
+      "purpose": "Write formal reports as a SEN coordinator and specialist teacher that stand up to scrutiny from any reader. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a formal report writing for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-formal-report-writing/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-handover-briefing",
+      "display_name": "Special Educational Needs Handover Briefing",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-handover-briefing",
+      "entrypoint": "skills/special-educational-needs-handover-briefing/SKILL.md",
+      "purpose": "Hand over children and young people with special educational needs, and their families or active work to another professional without losing critical detail. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a handover briefing for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-handover-briefing/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-incident-report",
+      "display_name": "Special Educational Needs Incident Report",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-incident-report",
+      "entrypoint": "skills/special-educational-needs-incident-report/SKILL.md",
+      "purpose": "Respond to, record and learn from incidents involving children and young people with special educational needs, and their families in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a incident reporting & response for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-incident-report/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-intake-assessment",
+      "display_name": "Special Educational Needs Intake Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-intake-assessment",
+      "entrypoint": "skills/special-educational-needs-intake-assessment/SKILL.md",
+      "purpose": "Run a structured intake and initial assessment for children and young people with special educational needs, and their families in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a intake & initial assessment for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-intake-assessment/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-mentoring-training",
+      "display_name": "Special Educational Needs Mentoring Training",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-mentoring-training",
+      "entrypoint": "skills/special-educational-needs-mentoring-training/SKILL.md",
+      "purpose": "Train and mentor junior colleagues toward competent, safe SEN coordinator and specialist teacher practice. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a mentoring & training junior staff for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-mentoring-training/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-metrics-review",
+      "display_name": "Special Educational Needs Metrics Review",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-metrics-review",
+      "entrypoint": "skills/special-educational-needs-metrics-review/SKILL.md",
+      "purpose": "Track, interpret and act on the outcome metrics that matter for a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a metrics & outcomes review for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-metrics-review/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-new-client-onboarding",
+      "display_name": "Special Educational Needs New Client Onboarding",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-new-client-onboarding",
+      "entrypoint": "skills/special-educational-needs-new-client-onboarding/SKILL.md",
+      "purpose": "Onboard children and young people with special educational needs, and their families smoothly into a SEN coordinator and specialist teacher's service in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a new client onboarding pack for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-new-client-onboarding/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-professional-development",
+      "display_name": "Special Educational Needs Professional Development",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-professional-development",
+      "entrypoint": "skills/special-educational-needs-professional-development/SKILL.md",
+      "purpose": "Plan and evidence continuing professional development for a practising SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a continuing professional development plan for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-professional-development/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-progress-review",
+      "display_name": "Special Educational Needs Progress Review",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-progress-review",
+      "entrypoint": "skills/special-educational-needs-progress-review/SKILL.md",
+      "purpose": "Review progress for children and young people with special educational needs, and their families against their plan and adjust it with evidence. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a progress review & adjustment for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-progress-review/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-quality-audit",
+      "display_name": "Special Educational Needs Quality Audit",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-quality-audit",
+      "entrypoint": "skills/special-educational-needs-quality-audit/SKILL.md",
+      "purpose": "Audit the quality of SEN coordinator and specialist teacher work in mainstream and specialist school settings and drive measurable improvement. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a quality audit for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-quality-audit/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-records-documentation",
+      "display_name": "Special Educational Needs Records Documentation",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-records-documentation",
+      "entrypoint": "skills/special-educational-needs-records-documentation/SKILL.md",
+      "purpose": "Create and maintain accurate, auditable records for work with children and young people with special educational needs, and their families. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a records & documentation for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-records-documentation/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-referral-coordination",
+      "display_name": "Special Educational Needs Referral Coordination",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-referral-coordination",
+      "entrypoint": "skills/special-educational-needs-referral-coordination/SKILL.md",
+      "purpose": "Refer children and young people with special educational needs, and their families onward and coordinate with other professionals and services. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a referral & coordination for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-referral-coordination/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-risk-assessment",
+      "display_name": "Special Educational Needs Risk Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-risk-assessment",
+      "entrypoint": "skills/special-educational-needs-risk-assessment/SKILL.md",
+      "purpose": "Identify, score and control the risks in work for children and young people with special educational needs, and their families in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a risk assessment for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-risk-assessment/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-safety-protocol",
+      "display_name": "Special Educational Needs Safety Protocol",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-safety-protocol",
+      "entrypoint": "skills/special-educational-needs-safety-protocol/SKILL.md",
+      "purpose": "Work safely in mainstream and specialist school settings: a practical safety protocol for a SEN coordinator and specialist teacher and children and young people with special educational needs, and their families. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a safety protocol for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-safety-protocol/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-scheduling-workload",
+      "display_name": "Special Educational Needs Scheduling Workload",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-scheduling-workload",
+      "entrypoint": "skills/special-educational-needs-scheduling-workload/SKILL.md",
+      "purpose": "Plan schedules, caseloads and turnaround times for a SEN coordinator and specialist teacher in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a scheduling & workload management for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-scheduling-workload/SKILL.md"
     }
   ]
 }
