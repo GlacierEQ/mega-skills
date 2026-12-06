@@ -265,6 +265,15 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertGreaterEqual(len(ids), len(apple) + 30)
 
+    def test_omp_sync_rejects_active_entry_with_null_path_without_crashing(self):
+        payload = json.loads((self.registry / "mega-skills.json").read_text(encoding="utf-8"))
+        payload["entries"][0]["path"] = None
+        (self.registry / "mega-skills.json").write_text(json.dumps(payload), encoding="utf-8")
+        selection = {"atomic": [], "compound": [], "mega": ["apex-telecommunications"]}
+        result = mod.sync_omp_skills(self.target, selection=selection, apply=False)
+        self.assertEqual(result["items"][0]["status"], "not_ready")
+        self.assertFalse(self.target.exists())
+
     def test_candidate_mega_is_excluded_and_blocks_apply(self):
         selection = {"atomic": [], "compound": [], "mega": ["candidate-mega"]}
         preview = mod.sync_omp_skills(self.target, selection=selection, apply=False)
