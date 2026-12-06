@@ -144,11 +144,11 @@ class EvidenceSelectorTest(unittest.TestCase):
         self.assertTrue(exact["selected"][0]["operator_exact_override"])
         report = SELECTOR.compare_tasks(
             self.root,
-            [{"id": "kanban", "query": "elite kanban", "forbidden_ids": ["elite-kanban-team"]}],
+            [{"id": "kanban", "query": "elite-kanban-team"}],
             limit=5,
             runtime=RUNTIME,
         )
-        self.assertIn("elite-kanban-team", report["tasks"][0]["lexical_forbidden"])
+        self.assertIn("elite-kanban-team", report["tasks"][0]["evidence_forbidden"])
 
     def test_exact_id_override_is_flagged_not_hidden(self):
         evidence = SELECTOR.select_evidence_aware(self.root, "diagnosing-bugs", limit=5, runtime=RUNTIME)
