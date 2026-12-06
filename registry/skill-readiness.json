@@ -9245,27 +9245,6 @@
       "reasons": []
     },
     {
-      "id": "gcp-cloud-run",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/gcp-cloud-run/skill.py",
-        "skills/gcp-cloud-run/scripts/run.py",
-        "skills/gcp-cloud-run/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/gcp-cloud-run/tests/test_gcp_cloud_run.py"
-      ],
-      "reasons": []
-    },
-    {
       "id": "gcp-composer-troubleshooting",
       "layer": "skill",
       "ready": true,
@@ -9430,27 +9409,6 @@
       "behavioral_tests": [],
       "structural_tests": [
         "skills/gcs-security-assessment/tests/test_gcs_security_assessment.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "gemini-api-dev",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/gemini-api-dev/skill.py",
-        "skills/gemini-api-dev/scripts/run.py",
-        "skills/gemini-api-dev/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/gemini-api-dev/tests/test_gemini_api_dev.py"
       ],
       "reasons": []
     },
@@ -10133,42 +10091,6 @@
     },
     {
       "id": "golang-testing",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [],
-      "reasons": []
-    },
-    {
-      "id": "google-antigravity-sdk",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/google-antigravity-sdk/skill.py",
-        "skills/google-antigravity-sdk/scripts/run.py",
-        "skills/google-antigravity-sdk/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/google-antigravity-sdk/tests/test_google_antigravity_sdk.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "google-workspace-ops",
       "layer": "skill",
       "ready": true,
       "state": "instruction_ready",
@@ -14585,27 +14507,6 @@
       "behavioral_tests": [],
       "structural_tests": [
         "skills/mega-primordial-mesh/tests/test_mega_primordial_mesh.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "mega-pro-code-engineering",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/mega-pro-code-engineering/skill.py",
-        "skills/mega-pro-code-engineering/scripts/run.py",
-        "skills/mega-pro-code-engineering/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/mega-pro-code-engineering/tests/test_mega_pro_code_engineering.py"
       ],
       "reasons": []
     },
@@ -21634,48 +21535,6 @@
       "behavioral_tests": [],
       "structural_tests": [
         "skills/segment-cdp/tests/test_segment_cdp.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "senior-architect",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/senior-architect/skill.py",
-        "skills/senior-architect/scripts/run.py",
-        "skills/senior-architect/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/senior-architect/tests/test_senior_architect.py"
-      ],
-      "reasons": []
-    },
-    {
-      "id": "senior-fullstack",
-      "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
-      "instruction_ready": true,
-      "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/senior-fullstack/skill.py",
-        "skills/senior-fullstack/scripts/run.py",
-        "skills/senior-fullstack/scripts/this_skill.py"
-      ],
-      "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/senior-fullstack/tests/test_senior_fullstack.py"
       ],
       "reasons": []
     },
