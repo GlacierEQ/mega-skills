@@ -150,6 +150,41 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         self.assertIn("not_proven", json.loads((ROOT / "ops/receipts/evidence-aware-skill-selector-omp.json").read_text()))
         self.assertGreater(self.registry.resolve("mega-gcp-data-engineering", "atomic").cost_bytes, 100_000)
 
+    def test_registry_rejects_outer_packages_borrowing_nested_contracts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            outer = root / "skills" / "outer"
+            nested = outer / "nested"
+            nested.mkdir(parents=True)
+            nested_contract = nested / "SKILL.md"
+            nested_contract.write_text("# nested contract\n", encoding="utf-8")
+            (outer / "SKILL.md").symlink_to(nested_contract)
+
+            registry = {
+                "entries": [
+                    {
+                        "id": "outer-nested-path",
+                        "path": "skills/outer",
+                        "entrypoint": "skills/outer/nested/SKILL.md",
+                    },
+                    {
+                        "id": "outer-symlink",
+                        "path": "skills/outer",
+                        "entrypoint": "skills/outer/SKILL.md",
+                    },
+                    {
+                        "id": "inner",
+                        "path": "skills/outer/nested",
+                        "entrypoint": "skills/outer/nested/SKILL.md",
+                    },
+                ]
+            }
+            (root / "registry" / "skills.json").write_text(json.dumps(registry), encoding="utf-8")
+
+            loaded = SELECTOR.load_registry(root)
+            self.assertEqual({record.id for record in loaded.records}, {"inner"})
+
     def test_duplicate_task_id_is_not_reported_as_missing(self):
         task = {
             "id": "same-id",
