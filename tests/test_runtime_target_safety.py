@@ -187,5 +187,34 @@ class RuntimeTargetSafetyTests(unittest.TestCase):
             self.assertEqual((runtime / "modified-atomic").resolve(), foreign.resolve())
 
 
+    def test_sync_all_skips_active_rows_with_null_paths_across_layers(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            registry = root / "registry"
+            registry.mkdir()
+            (registry / "skills.json").write_text(
+                json.dumps({"entries": [{"id": "null-atomic", "maturity": "active", "path": None}]}),
+                encoding="utf-8",
+            )
+            (registry / "combo-skills.json").write_text(
+                json.dumps({"entries": [{"id": "null-combo", "maturity": "active", "path": None}],
+                            "archived_entries": []}),
+                encoding="utf-8",
+            )
+            (registry / "mega-skills.json").write_text(
+                json.dumps({"entries": [{"id": "null-mega", "maturity": "active", "path": None}]}),
+                encoding="utf-8",
+            )
+            runtime = root / "runtime"
+            with patch.object(sync, "ROOT", root), patch.object(sync, "REGISTRY_DIR", registry), \
+                 patch.object(sync, "SKILLS_DIR", root / "skills"), \
+                 patch.object(sync, "COMBOS_DIR", root / "combo-skills"), \
+                 patch.object(sync, "MEGAS_DIR", root / "mega-skills"), \
+                 patch.object(sync, "RUNTIMES", {"test": runtime}):
+                sync.sync_all()
+            self.assertFalse((runtime / "null-atomic").exists())
+            self.assertFalse((runtime / "null-combo").exists())
+            self.assertFalse((runtime / "null-mega").exists())
+
 if __name__ == "__main__":
     unittest.main()
