@@ -88,10 +88,10 @@ def index_readiness(document: dict[str, Any]) -> dict[tuple[str, str], dict[str,
 
 
 def _assay_source_ok(assay: dict[str, Any] | None) -> bool:
-    if not assay:
+    if not assay or not bool(assay.get("ready")):
         return False
     state = assay.get("state")
-    ready = bool(assay.get("ready"))
+    ready = True
     if state == "behavior_verified":
         return bool(assay.get("real_implementation_files")) and bool(assay.get("behavioral_tests"))
     if state == "instruction_ready":
@@ -153,7 +153,7 @@ def score_candidate(packet: dict[str, Any], assay: dict[str, Any] | None) -> dic
         score += 10
     if maturity_conflict:
         score -= 25
-    would_exclude = state in HARD_EXCLUDE_STATES or assay is None
+    would_exclude = state in HARD_EXCLUDE_STATES or assay is None or not ready
     would_floor = score < ACTIVATION_FLOOR
     hard_excluded = (not exact) and would_exclude
     below_floor = (not exact) and would_floor
@@ -278,7 +278,7 @@ def compare_tasks(
     runtime = runtime or _load_capability_runtime()
     document = readiness if readiness is not None else load_readiness(root)
     index = index_readiness(document)
-    forbidden_states = HARD_EXCLUDE_STATES | {"implementation_unverified"}
+    forbidden_states = HARD_EXCLUDE_STATES | {"implementation_unverified", "archived_candidate"}
     per_task = []
     for task in tasks:
         query = task["query"]
@@ -297,7 +297,7 @@ def compare_tasks(
                     bad.append(identifier)
                     continue
                 assay = index.get(("skill", identifier)) or index.get(("combo", identifier)) or index.get(("mega", identifier))
-                if assay and assay.get("state") in forbidden_states:
+                if assay and (assay.get("state") in forbidden_states or not bool(assay.get("ready"))):
                     bad.append(identifier)
             return bad
 
