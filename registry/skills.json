@@ -15987,10 +15987,10 @@
       "id": "workflow-skill-creator",
       "display_name": "Workflow Skill Creator",
       "ownership": "glaciereq",
-      "maturity": "active",
+      "maturity": "candidate",
       "version": "0.1.0",
-      "path": "skills/workflow-skill-creator",
-      "entrypoint": "skills/workflow-skill-creator/SKILL.md",
+      "path": "skills/_arc/workflow-skill-creator",
+      "entrypoint": "skills/_arc/workflow-skill-creator/SKILL.md",
       "purpose": "Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or when they say \"make this a skill\", \"create a skill from what we just did\", \"package this workflow\" or similar. Do not use for creating skills from scratch without an existing workflow (use a generic skill-creator for that).",
       "input_contract": [
         "Domain mandate and parameters"
@@ -15999,7 +15999,7 @@
         "Verified task execution receipt and output payload"
       ],
       "local_validation": [
-        "100% test assertions pass in tests/test_workflow_skill_creator.py"
+        "Archived instruction package with compatibility adapters only; no real execution implementation or current package test path is verified."
       ],
       "does_not_own": [
         "Unbounded operations outside declared domain scope"
