@@ -13884,8 +13884,8 @@
       "ownership": "glaciereq",
       "maturity": "active",
       "version": "0.1.0",
-      "path": "skills/skill-design-principles",
-      "entrypoint": "skills/skill-design-principles/SKILL.md",
+      "path": "skills/_arc/skill-design-principles",
+      "entrypoint": "skills/_arc/skill-design-principles/SKILL.md",
       "purpose": "Concise, high-signal principles for writing and editing skills well. Use whenever authoring or editing a skill.",
       "input_contract": [
         "Domain mandate and parameters"
