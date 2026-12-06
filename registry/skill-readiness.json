@@ -15857,23 +15857,24 @@
     {
       "id": "new-skill",
       "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
+      "ready": false,
+      "state": "implementation_unverified",
+      "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/new-skill/skill.py",
-        "skills/new-skill/scripts/run.py",
-        "skills/new-skill/scripts/this_skill.py"
-      ],
+      "generic_adapter_files": [],
       "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/new-skill/tests/test_new_skill.py"
+      "stub_files": [
+        "skills/_arc/new-skill/skill.py",
+        "skills/_arc/new-skill/scripts/run.py",
+        "skills/_arc/new-skill/scripts/this_skill.py"
       ],
-      "reasons": []
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "The package was archived under skills/_arc/new-skill; the prior active path no longer exists.",
+        "Only SKILL.md and compatibility adapters were found; no package test path or real execution implementation was found."
+      ]
     },
     {
       "id": "nextflow",
