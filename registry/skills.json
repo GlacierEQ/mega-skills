@@ -31045,6 +31045,381 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": null,
       "source_ref": "skills/repomix/SKILL.md"
+    },
+    {
+      "id": "resume-optimizer",
+      "display_name": "Resume Optimizer",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.3.1",
+      "path": "skills/resume-optimizer",
+      "entrypoint": "skills/resume-optimizer/SKILL.md",
+      "purpose": "Tailor a resume to a specific job opening so it passes applicant tracking systems (ATS) and reads well to recruiters. Use when a user uploads a resume (PDF, DOCX, TXT or pasted text) and provides a job posting link or job description, and asks to polish, tailor, optimise or make the resume \"AI ready\" / \"ATS ready\" for that role or for online submission.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/resume-optimizer/SKILL.md"
+    },
+    {
+      "id": "rust-engineer",
+      "display_name": "Rust Engineer",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/rust-engineer",
+      "entrypoint": "skills/rust-engineer/SKILL.md",
+      "purpose": "Writes, reviews, and debugs idiomatic Rust code with memory safety and zero-cost abstractions. Implements ownership patterns, manages lifetimes, designs trait hierarchies, builds async applications with tokio, and structures error handling with Result/Option. Use when building Rust applications, solving ownership or borrowing issues, designing trait-based APIs, implementing async/await concurrency, creating FFI bindings, or optimizing for performance and memory safety. Invoke for Rust, Cargo, ownership, borrowing, lifetimes, async Rust, tokio, zero-cost abstractions, memory safety, systems programming.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/rust-engineer/SKILL.md"
+    },
+    {
+      "id": "session-handoff",
+      "display_name": "Session Handoff",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/session-handoff",
+      "entrypoint": "skills/session-handoff/SKILL.md",
+      "purpose": "Write a handoff document so a fresh session or another agent can pick up exactly where this one left off: goal, current state, decisions, next steps and the skills to load, referencing existing files instead of copying them, with secrets redacted before saving. Use whenever the user is ending a session, switching machines, running low on context, or asks for a handoff, a handoff doc, a 'pick up where we left off' summary, or to compact the conversation for next time. Saves to a location the user picks on first run (OS temp, home folder or per-project .handoff/) and can auto-load the latest handoff at the next session start.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/session-handoff/SKILL.md"
+    },
+    {
+      "id": "shopify",
+      "display_name": "Shopify",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/shopify",
+      "entrypoint": "skills/shopify/SKILL.md",
+      "purpose": "Build Shopify applications, extensions, and themes using GraphQL/REST APIs, Shopify CLI, Polaris UI components, and Liquid templating. Capabilities include app development with OAuth authentication, checkout UI extensions for customizing checkout flow, admin UI extensions for dashboard integration, POS extensions for retail, theme development with Liquid, webhook management, billing API integration, product/order/customer management. Use when building Shopify apps, implementing checkout customizations, creating admin interfaces, developing themes, integrating payment processing, managing store data via APIs, or extending Shopify functionality.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/shopify/SKILL.md"
+    },
+    {
+      "id": "skillopt-sleep",
+      "display_name": "Skillopt Sleep",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/skillopt-sleep",
+      "entrypoint": "skills/skillopt-sleep/SKILL.md",
+      "purpose": "Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you learned', 'run the sleep cycle', or wants to schedule offline self-optimization. Drives the skillopt_sleep engine: harvest past sessions → mine recurring tasks → replay offline → consolidate validated CLAUDE.md and SKILL.md behind a held-out gate.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/skillopt-sleep/SKILL.md"
+    },
+    {
+      "id": "spec-miner",
+      "display_name": "Spec Miner",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/spec-miner",
+      "entrypoint": "skills/spec-miner/SKILL.md",
+      "purpose": "Reverse-engineering specialist that extracts specifications from existing codebases. Use when working with legacy or undocumented systems, inherited projects, or old codebases with no documentation. Invoke to map code dependencies, generate API documentation from source, identify undocumented business logic, figure out what code does, or create architecture documentation from implementation. Trigger phrases: reverse engineer, old codebase, no docs, no documentation, figure out how this works, inherited project, legacy analysis, code archaeology, undocumented features.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/spec-miner/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-assessment-report",
+      "display_name": "Special Educational Needs Assessment Report",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-assessment-report",
+      "entrypoint": "skills/special-educational-needs-assessment-report/SKILL.md",
+      "purpose": "Assess children and young people with special educational needs, and their families and write a defensible findings report as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a assessment & findings report for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-assessment-report/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-case-conference-notes",
+      "display_name": "Special Educational Needs Case Conference Notes",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-case-conference-notes",
+      "entrypoint": "skills/special-educational-needs-case-conference-notes/SKILL.md",
+      "purpose": "Prepare for, contribute to and record case conferences and multi-professional meetings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a case conference & meeting notes for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-case-conference-notes/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-client-explanation",
+      "display_name": "Special Educational Needs Client Explanation",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-client-explanation",
+      "entrypoint": "skills/special-educational-needs-client-explanation/SKILL.md",
+      "purpose": "Explain complex SEN coordinator and specialist teacher matters to children and young people with special educational needs, and their families in plain, honest language. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a client explanation & communication guide for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-client-explanation/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-compliance-checklist",
+      "display_name": "Special Educational Needs Compliance Checklist",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-compliance-checklist",
+      "entrypoint": "skills/special-educational-needs-compliance-checklist/SKILL.md",
+      "purpose": "Check work in mainstream and specialist school settings against the laws, standards and codes that govern a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a compliance & standards checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-compliance-checklist/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-cost-estimate-quotes",
+      "display_name": "Special Educational Needs Cost Estimate Quotes",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-cost-estimate-quotes",
+      "entrypoint": "skills/special-educational-needs-cost-estimate-quotes/SKILL.md",
+      "purpose": "Build transparent, defensible cost estimates and quotes as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a cost estimates & quotes for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-cost-estimate-quotes/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-emergency-procedure",
+      "display_name": "Special Educational Needs Emergency Procedure",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-emergency-procedure",
+      "entrypoint": "skills/special-educational-needs-emergency-procedure/SKILL.md",
+      "purpose": "Respond to emergencies in mainstream and specialist school settings calmly, in role and in the right order. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a emergency response procedure for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-emergency-procedure/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-ethics-standards",
+      "display_name": "Special Educational Needs Ethics Standards",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-ethics-standards",
+      "entrypoint": "skills/special-educational-needs-ethics-standards/SKILL.md",
+      "purpose": "Apply the ethical codes and professional standards that govern a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a ethics & professional standards for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-ethics-standards/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-feedback-complaints",
+      "display_name": "Special Educational Needs Feedback Complaints",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-feedback-complaints",
+      "entrypoint": "skills/special-educational-needs-feedback-complaints/SKILL.md",
+      "purpose": "Collect feedback from children and young people with special educational needs, and their families and handle complaints fairly and visibly. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a feedback & complaints handling for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-feedback-complaints/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-follow-up-maintenance",
+      "display_name": "Special Educational Needs Follow Up Maintenance",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-follow-up-maintenance",
+      "entrypoint": "skills/special-educational-needs-follow-up-maintenance/SKILL.md",
+      "purpose": "Plan follow-up and maintenance so gains for children and young people with special educational needs, and their families are checked and sustained. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a follow-up & maintenance schedule for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-follow-up-maintenance/SKILL.md"
     }
   ]
 }
