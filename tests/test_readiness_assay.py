@@ -49,6 +49,62 @@ class ReadinessAssayTests(unittest.TestCase):
         self.assertIn(harness,state["structural_tests"])
         self.assertNotIn(harness,state["behavioral_tests"])
         self.assertEqual(state["state"],"implementation_unverified")
+    def test_imported_candidate_requires_implementation_and_behavioral_tests(self):
+        mock_path = ROOT / "tests" / "_mock_imported_candidate"
+        mock_path.mkdir(parents=True, exist_ok=True)
+        (mock_path / "SKILL.md").write_text(
+            "---\\nname: mock-imported-candidate\\ndescription: Use this for a structured test workflow.\\n---\\n"
+            + "# Imported candidate\\n\\nUse this actionable workflow to inspect inputs, validate outputs, and report results.\\n",
+            encoding="utf-8",
+        )
+        self.addCleanup(lambda: shutil.rmtree(mock_path, ignore_errors=True))
+        entry = {
+            "id": "mock-imported-candidate",
+            "path": "tests/_mock_imported_candidate",
+            "maturity": "candidate",
+            "activation_policy": "implementation_and_behavioral_evidence_required",
+        }
+        state = MOD.inspect_skill(entry)
+        self.assertTrue(state["instruction_ready"])
+        self.assertFalse(state["ready"])
+        self.assertEqual(state["state"], "implementation_unverified")
+        self.assertTrue(any("implementation and behavioral tests" in reason for reason in state["reasons"]))
+
+    def test_imported_candidate_can_promote_with_behavioral_evidence(self):
+        mock_path = ROOT / "tests" / "_mock_imported_candidate_verified"
+        (mock_path / "tests").mkdir(parents=True, exist_ok=True)
+        (mock_path / "SKILL.md").write_text(
+            "---\\nname: mock-imported-candidate-verified\\ndescription: Use this verified workflow.\\n---\\n"
+            + "# Verified candidate\\n\\nUse this workflow to run an implementation, check outputs, and validate the result.\\n",
+            encoding="utf-8",
+        )
+        (mock_path / "impl.py").write_text(
+            "def run_engine(data):\\n    result = dict(data)\\n    result['ok'] = True\\n    return result\\n"
+            + "# substantive implementation evidence\\n" * 8,
+            encoding="utf-8",
+        )
+        (mock_path / "tests" / "test_imported.py").write_text(
+            "from impl import run_engine\\n"
+            "def test_run_engine():\\n"
+            "    result = run_engine({'value': 7})\\n"
+            "    assert result['value'] == 7\\n"
+            "    assert result['ok'] is True\\n",
+            encoding="utf-8",
+        )
+        self.addCleanup(lambda: shutil.rmtree(mock_path, ignore_errors=True))
+        entry = {
+            "id": "mock-imported-candidate-verified",
+            "path": "tests/_mock_imported_candidate_verified",
+            "maturity": "candidate",
+            "activation_policy": "implementation_and_behavioral_evidence_required",
+        }
+        state = MOD.inspect_skill(entry)
+        self.assertTrue(state["instruction_ready"])
+        self.assertTrue(state["real_implementation_files"])
+        self.assertTrue(state["behavioral_tests"])
+        self.assertTrue(state["ready"])
+        self.assertEqual(state["state"], "behavior_verified")
+
     def test_archived_candidates_cannot_be_reactivated_by_pass_two(self):
         entries=json.loads((ROOT/"registry/skills.json").read_text())["entries"]
         for skill_id in ("create-skill","new-skill","workflow-skill-creator","writing-skills","skill-design-principles","skill-developer"):
