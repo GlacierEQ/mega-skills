@@ -50,10 +50,19 @@ class RegistryPathRoutingTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             frontmatter = "---\nname: demo\ndescription: test package\n---\n"
-            for relative in ("skills/_arc/demo", "skills/demo"):
+            for relative, name in (("skills/_arc/demo", "demo"), ("skills/demo", "demo"), ("skills/alpha", "alpha")):
                 package = root / relative
                 package.mkdir(parents=True)
-                (package / "SKILL.md").write_text(frontmatter, encoding="utf-8")
+                (package / "SKILL.md").write_text(
+                    frontmatter.replace("name: demo", f"name: {name}"), encoding="utf-8"
+                )
+            alpha_entry = {
+                **skill_entry(),
+                "id": "alpha",
+                "display_name": "Alpha",
+                "path": "skills/alpha",
+                "entrypoint": "skills/alpha/SKILL.md",
+            }
             with patch.object(validate_hierarchy, "ROOT", root), patch.object(
                 validate_hierarchy, "REGISTRY", root / "registry"
             ):
@@ -61,7 +70,7 @@ class RegistryPathRoutingTests(unittest.TestCase):
                     validate_hierarchy.validate_skills({
                         "schema_version": 1,
                         "layer": "skills",
-                        "entries": [skill_entry()],
+                        "entries": [skill_entry(), alpha_entry],
                     })
 
     def test_archived_combo_duplicate_directory_is_rejected(self):
@@ -142,6 +151,7 @@ class RegistryPathRoutingTests(unittest.TestCase):
             )
             (registry_dir / "skills.json").write_text(json.dumps({"entries": [{
                 "id": "swift-speechanalyzer-framework-expert",
+                "maturity": "active",
                 "path": "skills/swift-SpeechAnalyzer-Framework-Expert",
                 "entrypoint": "skills/swift-SpeechAnalyzer-Framework-Expert/SKILL.md",
             }]}), encoding="utf-8")
@@ -168,6 +178,41 @@ class RegistryPathRoutingTests(unittest.TestCase):
             self.assertEqual(item["status"], "planned")
             self.assertEqual(Path(item["source"]), package)
 
+    def test_omp_preview_blocks_candidate_registry_entry(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry_dir = root / "registry"
+            registry_dir.mkdir()
+            package = root / "skills" / "_arc" / "candidate-skill"
+            package.mkdir(parents=True)
+            (package / "SKILL.md").write_text(
+                "---\nname: candidate-skill\ndescription: Candidate only.\n---\n",
+                encoding="utf-8",
+            )
+            (registry_dir / "skills.json").write_text(json.dumps({"entries": [{
+                "id": "candidate-skill",
+                "maturity": "candidate",
+                "path": "skills/_arc/candidate-skill",
+                "entrypoint": "skills/_arc/candidate-skill/SKILL.md",
+            }]}), encoding="utf-8")
+            (registry_dir / "combo-skills.json").write_text(json.dumps({"entries": [], "archived_entries": []}), encoding="utf-8")
+            (registry_dir / "mega-skills.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+            with patch.multiple(
+                sync_runtime_skills,
+                ROOT=root,
+                REGISTRY_DIR=registry_dir,
+                SKILLS_DIR=root / "skills",
+                COMBOS_DIR=root / "combo-skills",
+                MEGAS_DIR=root / "mega-skills",
+            ):
+                result = sync_runtime_skills.sync_omp_skills(
+                    root / "runtime",
+                    selection={"atomic": ("candidate-skill",), "compound": (), "mega": ()},
+                    apply=False,
+                )
+            self.assertEqual(result["items"][0]["status"], "not_ready")
+            self.assertFalse((root / "runtime" / "candidate-skill").exists())
+
     def test_legacy_sync_skips_archived_and_removes_only_exact_generated_adapter(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -182,6 +227,7 @@ class RegistryPathRoutingTests(unittest.TestCase):
                 (directory / "COMBO.md").write_text(f"# {directory.name}\n", encoding="utf-8")
             entries = [{
                 "id": "active-combo",
+                "maturity": "active",
                 "path": "combo-skills/active-combo",
                 "entrypoint": "combo-skills/active-combo/COMBO.md",
             }]
@@ -189,6 +235,24 @@ class RegistryPathRoutingTests(unittest.TestCase):
                 archived_entry("genius-engineer"),
                 archived_entry("modified-legacy"),
             ]
+            candidate_skill = root / "skills" / "_arc" / "candidate-skill"
+            candidate_skill.mkdir(parents=True)
+            (candidate_skill / "SKILL.md").write_text(
+                "---\nname: candidate-skill\ndescription: candidate only\n---\n", encoding="utf-8"
+            )
+            candidate_mega = root / "mega-skills" / "candidate-mega"
+            candidate_mega.mkdir(parents=True)
+            (candidate_mega / "MEGA.md").write_text("# Candidate Mega\n", encoding="utf-8")
+            (registry_dir / "skills.json").write_text(json.dumps({"entries": [{
+                "id": "candidate-skill", "maturity": "candidate",
+                "path": "skills/_arc/candidate-skill",
+                "entrypoint": "skills/_arc/candidate-skill/SKILL.md",
+            }]}), encoding="utf-8")
+            (registry_dir / "mega-skills.json").write_text(json.dumps({"entries": [{
+                "id": "candidate-mega", "maturity": "candidate",
+                "path": "mega-skills/candidate-mega",
+                "entrypoint": "mega-skills/candidate-mega/MEGA.md",
+            }]}), encoding="utf-8")
             (registry_dir / "combo-skills.json").write_text(
                 json.dumps({"entries": entries, "archived_entries": archived_entries}),
                 encoding="utf-8",
@@ -207,8 +271,8 @@ class RegistryPathRoutingTests(unittest.TestCase):
             (user_target / "SKILL.md").write_text("user-modified adapter\n", encoding="utf-8")
             (user_target / "operator-notes.txt").write_text("preserve this\n", encoding="utf-8")
 
-            (root / "skills").mkdir()
-            (root / "mega-skills").mkdir()
+            (root / "skills").mkdir(exist_ok=True)
+            (root / "mega-skills").mkdir(exist_ok=True)
             with patch.multiple(
                 sync_runtime_skills,
                 ROOT=root,
@@ -222,6 +286,8 @@ class RegistryPathRoutingTests(unittest.TestCase):
 
             self.assertTrue((runtime / "active-combo" / "SKILL.md").is_file())
             self.assertFalse(generated.exists())
+            self.assertFalse((runtime / "candidate-skill").exists())
+            self.assertFalse((runtime / "candidate-mega").exists())
             self.assertTrue((user_target / "operator-notes.txt").is_file())
             self.assertEqual((user_target / "SKILL.md").read_text(encoding="utf-8"), "user-modified adapter\n")
 
