@@ -32420,6 +32420,136 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": "MIT",
       "source_ref": "skills/wordpress-pro/SKILL.md"
+    },
+    {
+      "id": "fullstack-guardian",
+      "display_name": "Fullstack Guardian",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.1.1",
+      "path": "skills/_arc/fullstack-guardian",
+      "entrypoint": "skills/_arc/fullstack-guardian/SKILL.md",
+      "purpose": "Builds security-focused full-stack web applications by implementing integrated frontend and backend components with layered security at every level. Covers the complete stack from database to UI, enforcing auth, input validation, output encoding, and parameterized queries across all layers. Use when implementing features across frontend and backend, building REST APIs with corresponding UI, connecting frontend components to backend endpoints, creating end-to-end data flows from database to UI, or implementing CRUD operations with UI forms. Distinct from frontend-only, backend-only, or API-only skills in that it simultaneously addresses all three perspectives—Frontend, Backend, and Security—within a single implementation workflow. Invoke for full-stack feature work, web app development, authenticated API routes with views, microservices, real-time features, monorepo architecture, or technology selection decisions.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/_arc/fullstack-guardian/SKILL.md",
+      "source_blob_sha1": "53f94d9a2bf745a545655a1de24eb7cf09145493"
+    },
+    {
+      "id": "secure-code-guardian",
+      "display_name": "Secure Code Guardian",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.1.0",
+      "path": "skills/_arc/secure-code-guardian",
+      "entrypoint": "skills/_arc/secure-code-guardian/SKILL.md",
+      "purpose": "Use when implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities — including custom security implementations such as hashing passwords with bcrypt/argon2, sanitizing SQL queries with parameterized statements, configuring CORS/CSP headers, validating input with Zod, and setting up JWT tokens. Invoke for authentication, authorization, input validation, encryption, OWASP Top 10 prevention, secure session management, and security hardening. For pre-built OAuth/SSO integrations or standalone security audits, consider a more specialized skill.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/_arc/secure-code-guardian/SKILL.md",
+      "source_blob_sha1": "6ca7da1aa29f9fe452d120c0d36fd80808e93b63"
+    },
+    {
+      "id": "self-improving-agent",
+      "display_name": "Self-Improving Agent",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/_arc/self-improving-agent",
+      "entrypoint": "skills/_arc/self-improving-agent/SKILL.md",
+      "purpose": "Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth keeping, promotes proven ones into CLAUDE.md or .claude/rules/, records a correction as a lesson that persists across sessions, prunes stale or duplicate entries, and turns a recurring fix into a reusable skill. Use whenever the user asks what you have learned or saved about the project, which memories should become permanent rules, to remember a lesson or stop repeating a mistake, or to clean up, audit or check memory health.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/_arc/self-improving-agent/SKILL.md",
+      "source_blob_sha1": "443de6d4f3f1ddcc3cb4451dc3ae8ccea8820303"
+    },
+    {
+      "id": "shopify-expert",
+      "display_name": "Shopify Expert",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.1.0",
+      "path": "skills/_arc/shopify-expert",
+      "entrypoint": "skills/_arc/shopify-expert/SKILL.md",
+      "purpose": "Builds and debugs Shopify themes (.liquid files, theme.json, sections), develops custom Shopify apps (shopify.app.toml, OAuth, webhooks), and implements Storefront API integrations for headless storefronts. Use when building or customizing Shopify themes, creating Hydrogen or custom React storefronts, developing Shopify apps, implementing checkout UI extensions or Shopify Functions, optimizing performance, or integrating third-party services. Invoke for Liquid templating, Storefront API, app development, checkout customization, Shopify Plus features, App Bridge, Polaris, or Shopify CLI workflows.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/_arc/shopify-expert/SKILL.md",
+      "source_blob_sha1": "004f4a7bcf2be95b6917d7ebc5da034cba60bcc2"
+    },
+    {
+      "id": "test-master",
+      "display_name": "Test Master",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.1.1",
+      "path": "skills/_arc/test-master",
+      "entrypoint": "skills/_arc/test-master/SKILL.md",
+      "purpose": "Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test plans and defect reports across functional, performance, and security testing disciplines. Use when writing unit tests, integration tests, or E2E tests; creating test strategies or automation frameworks; analyzing coverage gaps; performance testing with k6 or Artillery; security testing with OWASP methods; debugging flaky tests; or working on QA, regression, test automation, quality gates, shift-left testing, or test maintenance.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/_arc/test-master/SKILL.md",
+      "source_blob_sha1": "96f63aad9ecdc5404febb4ad68152a2c63390ff9"
     }
   ]
 }
