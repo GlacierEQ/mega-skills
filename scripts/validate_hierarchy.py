@@ -74,7 +74,7 @@ def unregistered_packages(layer_dir: Path, registered: set[str], manifest: str) 
             continue
         relative = path.parent.relative_to(layer_dir).as_posix()
         parts = Path(relative).parts
-        if not parts or "_template" in parts or any(part.startswith(".") for part in parts):
+        if not parts or "_template" in parts:
             continue
         if relative not in registered:
             unregistered.append(relative)
