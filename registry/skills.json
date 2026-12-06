@@ -30295,6 +30295,381 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": null,
       "source_ref": "skills/ios-accessibility-skill/SKILL.md"
+    },
+    {
+      "id": "ios-animation-graphics-skill",
+      "display_name": "Ios Animation Graphics Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/ios-animation-graphics-skill",
+      "entrypoint": "skills/ios-animation-graphics-skill/SKILL.md",
+      "purpose": "Design, implement, debug, and review accessible Apple-platform animation and graphics with SwiftUI animation, Canvas, TimelineView, matched geometry, phase/keyframe animators, Core Animation, and Lottie. Use for motion design, custom drawing, transitions, particles, animated symbols, UIKit/AppKit bridging, Reduce Motion, and animation performance. Prefer native SwiftUI for app UI; use Core Animation or Lottie only when their capabilities are needed. Do not use this skill for SpriteKit/Metal game engines, video rendering, or image editing unless animation integration is the specific task.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/ios-animation-graphics-skill/SKILL.md"
+    },
+    {
+      "id": "iphone-duo-design",
+      "display_name": "Iphone Duo Design",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/iphone-duo-design",
+      "entrypoint": "skills/iphone-duo-design/SKILL.md",
+      "purpose": "Use when designing, adapting, implementing, or auditing an iOS app for iPhone Duo, including resizing, folding, vertical bars, reserved regions, state continuity, multiple scenes, camera behavior, and accessibility. Produce evidence-based readiness findings with SDK gates and fallbacks. Do not use for generic iPhone work without Duo or adaptive-layout requirements, Android foldables, Microsoft Surface Duo, Google Duo, or claims of Apple certification.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/iphone-duo-design/SKILL.md"
+    },
+    {
+      "id": "loop-library",
+      "display_name": "Loop Library",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/loop-library",
+      "entrypoint": "skills/loop-library/SKILL.md",
+      "purpose": "Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. Use when a user asks to analyze a codebase for potential loops, mine coding-thread history for work done more than once, turn repeated engineering work into a loop, find or recommend a published loop, create a recurring agent workflow or automation cadence, turn an outcome into a bounded copy-ready loop, or review an existing loop for weak checks, unsafe authority, unbounded repetition, stale state, or unclear stopping behavior.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/loop-library/SKILL.md"
+    },
+    {
+      "id": "media-processing",
+      "display_name": "Media Processing",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/media-processing",
+      "entrypoint": "skills/media-processing/SKILL.md",
+      "purpose": "Process multimedia files with FFmpeg (video/audio encoding, conversion, streaming, filtering, hardware acceleration) and ImageMagick (image manipulation, format conversion, batch processing, effects, composition). Use when converting media formats, encoding videos with specific codecs (H.264, H.265, VP9), resizing/cropping images, extracting audio from video, applying filters and effects, optimizing file sizes, creating streaming manifests (HLS/DASH), generating thumbnails, batch processing images, creating composite images, or implementing media processing pipelines. Supports 100+ formats, hardware acceleration (NVENC, QSV), and complex filtergraphs.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/media-processing/SKILL.md"
+    },
+    {
+      "id": "memory-leak-diagnosis-skill",
+      "display_name": "Memory Leak Diagnosis Skill",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/memory-leak-diagnosis-skill",
+      "entrypoint": "skills/memory-leak-diagnosis-skill/SKILL.md",
+      "purpose": "Diagnose, explain, and fix Swift and Apple-platform memory leaks, unexpected object retention, deinit failures, heap growth, retain cycles, runaway caches, task and AsyncSequence lifetimes, timer/delegate/closure ownership, jetsam, and ARC issues using Xcode Memory Graph and Instruments Allocations, Leaks, and VM tools. Use when objects do not deallocate, memory rises across repeated workflows, or weak/unowned and capture-list choices are unclear. Do not enable Zombies for leak measurement, call every temporary retention a leak, or use unowned without a proven lifetime invariant.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/memory-leak-diagnosis-skill/SKILL.md"
+    },
+    {
+      "id": "ml-pipeline",
+      "display_name": "Ml Pipeline",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/ml-pipeline",
+      "entrypoint": "skills/ml-pipeline/SKILL.md",
+      "purpose": "Designs and implements production-grade ML pipeline infrastructure: configures experiment tracking with MLflow or Weights & Biases, creates Kubeflow or Airflow DAGs for training orchestration, builds feature store schemas with Feast, deploys model registries, and automates retraining and validation workflows. Use when building ML pipelines, orchestrating training workflows, automating model lifecycle, implementing feature stores, managing experiment tracking systems, setting up DVC for data versioning, tuning hyperparameters, or configuring MLOps tooling like Kubeflow, Airflow, MLflow, or Prefect.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/ml-pipeline/SKILL.md"
+    },
+    {
+      "id": "mobile-release",
+      "display_name": "Mobile Release",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/mobile-release",
+      "entrypoint": "skills/mobile-release/SKILL.md",
+      "purpose": "Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest, required reason API, missing usage description, target API level, 16 KB page size, exported activity, SMS or call log permission, Data safety), a readiness check before submitting an iOS, Android, Flutter or React Native release, or whether to pause, halt or widen a phased or staged rollout from crash rate, ANR rate or Play's bad behavior thresholds. Checks the project with stdlib scripts.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/mobile-release/SKILL.md"
+    },
+    {
+      "id": "monitoring-expert",
+      "display_name": "Monitoring Expert",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/monitoring-expert",
+      "entrypoint": "skills/monitoring-expert/SKILL.md",
+      "purpose": "Configures monitoring systems, implements structured logging pipelines, creates Prometheus/Grafana dashboards, defines alerting rules, and instruments distributed tracing. Implements Prometheus/Grafana stacks, conducts load testing, performs application profiling, and plans infrastructure capacity. Use when setting up application monitoring, adding observability to services, debugging production issues with logs/metrics/traces, running load tests with k6 or Artillery, profiling CPU/memory bottlenecks, or forecasting capacity needs.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/monitoring-expert/SKILL.md"
+    },
+    {
+      "id": "nuxt-expert",
+      "display_name": "Nuxt Expert",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/nuxt-expert",
+      "entrypoint": "skills/nuxt-expert/SKILL.md",
+      "purpose": "Builds, upgrades and reviews Nuxt 4 full-stack applications: the app/ directory layout, SSR-safe data fetching with useFetch, useAsyncData and $fetch, Nitro server routes with nuxt/server handlers, runtime config and server-only secrets, hybrid rendering with route rules (SSR, SSG, SWR, ISR), server components and islands, lazy hydration, nuxt-security and nuxt-auth-utils, deployment presets for Node, Vercel, Netlify and Cloudflare, and tests with @nuxt/test-utils and Vitest. Use when working in a project with nuxt.config.ts or a nuxt dependency, when adding pages, server API routes, auth, caching or deployment to a Nuxt app, when migrating Nuxt 3 to 4 or preparing for Nuxt 5, or when diagnosing hydration mismatches, double fetching or NUXT_E error codes. Not for plain Vue SPAs without Nuxt or for Next.js projects.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/nuxt-expert/SKILL.md"
+    },
+    {
+      "id": "occupational-therapy-intake-assessment",
+      "display_name": "Occupational Therapy Intake Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/occupational-therapy-intake-assessment",
+      "entrypoint": "skills/occupational-therapy-intake-assessment/SKILL.md",
+      "purpose": "Run a structured intake and initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a intake & initial assessment for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/occupational-therapy-intake-assessment/SKILL.md"
+    },
+    {
+      "id": "occupational-therapy-new-client-onboarding",
+      "display_name": "Occupational Therapy New Client Onboarding",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/occupational-therapy-new-client-onboarding",
+      "entrypoint": "skills/occupational-therapy-new-client-onboarding/SKILL.md",
+      "purpose": "Onboard people whose illness or disability affects daily activities smoothly into a occupational therapist's service in hospital wards, rehabilitation units and homes. TRIGGERS - Use when a occupational therapist needs a new client onboarding pack for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/occupational-therapy-new-client-onboarding/SKILL.md"
+    },
+    {
+      "id": "occupational-therapy-safety-protocol",
+      "display_name": "Occupational Therapy Safety Protocol",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/occupational-therapy-safety-protocol",
+      "entrypoint": "skills/occupational-therapy-safety-protocol/SKILL.md",
+      "purpose": "Work safely in hospital wards, rehabilitation units and homes: a practical safety protocol for a occupational therapist and people whose illness or disability affects daily activities. TRIGGERS - Use when a occupational therapist needs a safety protocol for people whose illness or disability affects daily activities in hospital wards, rehabilitation units and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/occupational-therapy-safety-protocol/SKILL.md"
+    },
+    {
+      "id": "psychiatry-assessment-report",
+      "display_name": "Psychiatry Assessment Report",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-assessment-report",
+      "entrypoint": "skills/psychiatry-assessment-report/SKILL.md",
+      "purpose": "Assess people experiencing mental illness and psychological distress and write a defensible findings report as a psychiatrist. TRIGGERS - Use when a psychiatrist needs a assessment & findings report for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-assessment-report/SKILL.md"
+    },
+    {
+      "id": "psychiatry-client-explanation",
+      "display_name": "Psychiatry Client Explanation",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-client-explanation",
+      "entrypoint": "skills/psychiatry-client-explanation/SKILL.md",
+      "purpose": "Explain complex psychiatrist matters to people experiencing mental illness and psychological distress in plain, honest language. TRIGGERS - Use when a psychiatrist needs a client explanation & communication guide for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-client-explanation/SKILL.md"
+    },
+    {
+      "id": "psychiatry-compliance-checklist",
+      "display_name": "Psychiatry Compliance Checklist",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/psychiatry-compliance-checklist",
+      "entrypoint": "skills/psychiatry-compliance-checklist/SKILL.md",
+      "purpose": "Check work in a mental health unit and community mental health team base against the laws, standards and codes that govern a psychiatrist. TRIGGERS - Use when a psychiatrist needs a compliance & standards checklist for people experiencing mental illness and psychological distress in a mental health unit and community mental health team base.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/psychiatry-compliance-checklist/SKILL.md"
     }
   ]
 }
