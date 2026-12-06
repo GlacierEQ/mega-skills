@@ -2,18 +2,18 @@
   "schema_version": 1,
   "policy": "No package may claim active/ready without observable readiness evidence.",
   "summary": {
-    "skills": 1332,
+    "skills": 1347,
     "combos": 43,
     "megas": 36,
     "ready_total": 1264,
-    "not_ready_total": 147,
+    "not_ready_total": 162,
     "skill_states": {
       "behavior_verified": 112,
       "instruction_ready": 1075,
       "implementation_unverified": 106,
       "archived_candidate": 6,
       "contract_incomplete": 3,
-      "classification_pending": 30
+      "classification_pending": 45
     },
     "combo_states": {
       "composition_ready": 41,
@@ -26051,6 +26051,261 @@
     },
     {
       "id": "psychiatry-compliance-checklist",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-emergency-procedure",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-ethics-standards",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-feedback-complaints",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-follow-up-maintenance",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-incident-report",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-new-client-onboarding",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-records-documentation",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-referral-coordination",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-risk-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-safety-protocol",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-scheduling-workload",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-service-plan",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "psychiatry-session-delivery",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "repomix",
       "layer": "skill",
       "ready": false,
       "state": "classification_pending",
