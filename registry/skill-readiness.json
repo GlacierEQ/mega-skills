@@ -2,16 +2,18 @@
   "schema_version": 1,
   "policy": "No package may claim active/ready without observable readiness evidence.",
   "summary": {
-    "skills": 1310,
+    "skills": 1317,
     "combos": 43,
     "megas": 36,
-    "ready_total": 1200,
-    "not_ready_total": 109,
+    "ready_total": 1264,
+    "not_ready_total": 132,
     "skill_states": {
-      "behavior_verified": 110,
-      "contract_incomplete": 3,
+      "behavior_verified": 112,
+      "instruction_ready": 1075,
       "implementation_unverified": 106,
-      "instruction_ready": 1090
+      "archived_candidate": 6,
+      "contract_incomplete": 3,
+      "classification_pending": 15
     },
     "combo_states": {
       "composition_ready": 41,
@@ -25552,6 +25554,261 @@
       "structural_tests": [],
       "reasons": [
         "SKILL.md exists but no package-local executable or test files were found. Its frontmatter says status: active while the registry declares candidate; preserve this contradiction until an owning review resolves it."
+      ]
+    },
+    {
+      "id": "ai-avatar-critique",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "app-intents-widgets",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "better-auth",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "career-opportunities",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "code-reviewer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "cross-platform-app-development-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "dermatology-intake-assessment",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "devops-engineer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "django-storages-s3",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "fine-tuning-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "firebase-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "flask-expert",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "game-developer",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "hollow-audit",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
+      ]
+    },
+    {
+      "id": "ios-accessibility-skill",
+      "layer": "skill",
+      "ready": false,
+      "state": "classification_pending",
+      "declared_maturity": "candidate",
+      "instruction_ready": false,
+      "real_implementation_files": [],
+      "generic_adapter_files": [],
+      "scaffold_files": [],
+      "stub_files": [],
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Awaiting source-level readiness assay; registration alone is not execution evidence"
       ]
     }
   ],
