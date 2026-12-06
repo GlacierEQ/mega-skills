@@ -11,6 +11,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -73,7 +74,7 @@ def render_adapter(document: Path, name: str, kind: str) -> str:
 
 
 def install_contract_package(source: Path, runtime_root: Path, name: str, document_name: str, kind: str) -> None:
-    target = runtime_root / name
+    target = _runtime_target(runtime_root, name)
     reset_target_dir(target)
     document = source / document_name
     try:
@@ -91,16 +92,38 @@ def _path_within(base: Path, candidate: Path) -> bool:
     return True
 
 
+
+
+_ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+def _runtime_target(runtime_root: Path, name: str) -> Path:
+    """Resolve a canonical package ID beneath the runtime root, never outside it."""
+    if not isinstance(name, str) or not _ID_PATTERN.fullmatch(name):
+        raise ValueError(f"rejected runtime skill ID: {name!r}")
+    root = Path(runtime_root).expanduser().resolve()
+    target = root / name
+    if not _path_within(root, target):
+        raise ValueError(f"runtime target escapes its root: {name!r}")
+    return target
+
+
 def _load_layer_registry(filename: str) -> dict[str, dict]:
     path = REGISTRY_DIR / filename
     data = json.loads(path.read_text(encoding="utf-8"))
     entries = data.get("entries") if isinstance(data, dict) else None
     if not isinstance(entries, list):
         raise ValueError(f"registry/{filename}: entries must be a list")
-    return {
-        entry["id"]: entry for entry in entries
-        if isinstance(entry, dict) and isinstance(entry.get("id"), str)
-    }
+    indexed: dict[str, dict] = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        skill_id = entry.get("id")
+        if not isinstance(skill_id, str) or not _ID_PATTERN.fullmatch(skill_id):
+            raise ValueError(f"registry/{filename}: invalid canonical skill ID: {skill_id!r}")
+        if skill_id in indexed:
+            raise ValueError(f"registry/{filename}: duplicate skill ID: {skill_id}")
+        indexed[skill_id] = entry
+    return indexed
 
 
 def _resolve_registered_entry(entry: dict | None, layer_root: Path, document_name: str):
@@ -170,6 +193,13 @@ def sync_all() -> None:
     mega_entries = _load_layer_registry("mega-skills.json")
     if not isinstance(active_combo_entries, list) or not isinstance(archived_combo_entries, list):
         raise ValueError("registry/combo-skills.json: entries and archived_entries must be lists")
+    for collection_name, collection in (("entries", active_combo_entries), ("archived_entries", archived_combo_entries)):
+        for entry in collection:
+            if not isinstance(entry, dict):
+                continue
+            skill_id = entry.get("id")
+            if not isinstance(skill_id, str) or not _ID_PATTERN.fullmatch(skill_id):
+                raise ValueError(f"registry/combo-skills.json: invalid {collection_name} skill ID: {skill_id!r}")
 
     print(f"Canonical Source: {ROOT}")
     for runtime_name, runtime_root in RUNTIMES.items():
@@ -186,7 +216,7 @@ def sync_all() -> None:
                 print(f"Skipping invalid or missing active Atomic Skill: {name}")
                 continue
             source, _document = resolved
-            create_symlink(source, runtime_root / name)
+            create_symlink(source, _runtime_target(runtime_root, name))
 
         # Combo Skills: only active registry entries are routable.
         for entry in active_combo_entries:
