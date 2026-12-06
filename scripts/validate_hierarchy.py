@@ -219,7 +219,23 @@ def validate_combos(data: dict, skill_ids: set[str], external: set[str]) -> set[
         expect(nonempty_strings(compounding.get("inherits")) and bool(compounding.get("adds")) and bool(compounding.get("compound_artifact")) and nonempty_strings(compounding.get("next_layer_ready_when")), f"{entry['id']}: compounding contract is incomplete")
         combo_ids.add(entry["id"])
     expect(combo_ids, "combo-skills.json: at least one Combo Skill is required")
-    expect_all_registered(ROOT / "combo-skills", combo_ids, "COMBO.md", "combo-skills.json")
+    registered_combo_dirs = {Path(entry["path"]).name for entry in data.get("entries", [])}
+    archived_combo_dirs: set[str] = set()
+    archived_ids: set[str] = set()
+    for archived in data.get("archived_entries", []):
+        archive_id = archived.get("id")
+        expect(isinstance(archive_id, str) and ID_PATTERN.fullmatch(archive_id), "combo-skills.json: invalid archived combo ID")
+        expect(archive_id not in combo_ids and archive_id not in archived_ids, f"combo-skills.json: archived combo ID collides: {archive_id}")
+        expect(archived.get("status") == "non_routable_legacy", f"{archive_id}: archived combo must be explicitly non-routable")
+        path = archived.get("path", "")
+        entrypoint = archived.get("entrypoint", "")
+        expect(path.startswith("combo-skills/") and (ROOT / path).is_dir(), f"{archive_id}: archived combo directory is missing")
+        expect(entrypoint == f"{path}/COMBO.md" and (ROOT / entrypoint).is_file(), f"{archive_id}: archived COMBO.md is missing")
+        expect(bool(archived.get("archive_reason")) and bool(archived.get("original_source_refs")), f"{archive_id}: archive provenance is incomplete")
+        archived_ids.add(archive_id)
+        archived_combo_dirs.add(Path(path).name)
+    expect(not (registered_combo_dirs & archived_combo_dirs), "combo-skills.json: a combo directory cannot be both active and archived")
+    expect_all_registered(ROOT / "combo-skills", registered_combo_dirs | archived_combo_dirs, "COMBO.md", "combo-skills.json")
     return combo_ids
 
 
