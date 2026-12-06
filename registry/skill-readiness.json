@@ -25335,23 +25335,24 @@
     {
       "id": "writing-skills",
       "layer": "skill",
-      "ready": true,
-      "state": "instruction_ready",
-      "declared_maturity": "active",
+      "ready": false,
+      "state": "implementation_unverified",
+      "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
-      "generic_adapter_files": [
-        "skills/writing-skills/skill.py",
-        "skills/writing-skills/scripts/run.py",
-        "skills/writing-skills/scripts/this_skill.py"
-      ],
+      "generic_adapter_files": [],
       "scaffold_files": [],
-      "stub_files": [],
-      "behavioral_tests": [],
-      "structural_tests": [
-        "skills/writing-skills/tests/test_writing_skills.py"
+      "stub_files": [
+        "skills/_arc/writing-skills/skill.py",
+        "skills/_arc/writing-skills/scripts/run.py",
+        "skills/_arc/writing-skills/scripts/this_skill.py"
       ],
-      "reasons": []
+      "behavioral_tests": [],
+      "structural_tests": [],
+      "reasons": [
+        "Package is preserved under skills/_arc/writing-skills; the former active path skills/writing-skills does not exist.",
+        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified."
+      ]
     },
     {
       "id": "x-api",
