@@ -29577,9 +29577,7 @@
         "teamagent handoff artifacts with l2_proof + sha256 chain"
       ],
       "local_validation": [
-        "pipeline-lint.py exit 0 (DAG + timeout + headroom gate)",
-        "kanban-throughput.py reports parallel_saved > 0",
-        "team-delivery verify gates green (l2_proof:true + sha256 chain)"
+        "Instruction-only candidate; no package-local executable or test files were found, and the prior root-script assertions have not been verified."
       ],
       "does_not_own": [
         "unverified work, full-context transcripts, parallel heavy builds"
