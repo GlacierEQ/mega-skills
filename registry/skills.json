@@ -29853,6 +29853,33 @@
       "does_not_own": [
         "unverified work, full-context transcripts, parallel heavy builds"
       ]
+    },
+    {
+      "id": "telecommunications-execution-core",
+      "display_name": "Telecommunications Execution Core",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/telecommunications-execution-core",
+      "entrypoint": "skills/telecommunications-execution-core/SKILL.md",
+      "purpose": "Validate and normalize APEX telecommunications missions and provider receipts across voice, SMS, SIP, PSTN, WebRTC and voicemail. Enforces source freshness, authority, idempotency inputs, provider-native receipt evidence, independent transport/contact/mission/ack state, and false-success prevention. Use when executing or verifying a telecom action.",
+      "input_contract": [
+        "mission_id, action_id, idempotency_key, source_freshness_at, authorized, destination.value, destination.allowlisted, channel; optional provider receipt JSON"
+      ],
+      "output_contract": [
+        "telecommunications-execution-receipt.json with preflight, normalized independent state dimensions, false-success findings, provider-evidence completeness, conservative outcome, and SHA-256 digest"
+      ],
+      "local_validation": [
+        "skills/telecommunications-execution-core/tests/test_telecommunications_execution_core.py (8 unit tests declared; execution not performed in this change)"
+      ],
+      "does_not_own": [
+        "PSTN/SIP carrier implementation",
+        "Pipecat/LiveKit/Fonoster internals",
+        "legal filing authority",
+        "autonomous external send authority",
+        "Attio identity sovereignty",
+        "DOCKETS case truth"
+      ]
     }
   ]
 }
