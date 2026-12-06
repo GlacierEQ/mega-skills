@@ -102,7 +102,7 @@ def _runtime_target(runtime_root: Path, name: str) -> Path:
         raise ValueError(f"rejected runtime skill ID: {name!r}")
     root = Path(runtime_root).expanduser().resolve()
     target = root / name
-    if not _path_within(root, target):
+    if not _path_within(root, target.parent):
         raise ValueError(f"runtime target escapes its root: {name!r}")
     return target
 
