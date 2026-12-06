@@ -163,9 +163,11 @@ def remove_generated_archived_adapter(runtime_root: Path, name: str, document: P
 
 
 def sync_all() -> None:
+    skill_entries = _load_layer_registry("skills.json")
     combo_registry = json.loads((REGISTRY_DIR / "combo-skills.json").read_text(encoding="utf-8"))
     active_combo_entries = combo_registry.get("entries") if isinstance(combo_registry, dict) else None
     archived_combo_entries = combo_registry.get("archived_entries", []) if isinstance(combo_registry, dict) else None
+    mega_entries = _load_layer_registry("mega-skills.json")
     if not isinstance(active_combo_entries, list) or not isinstance(archived_combo_entries, list):
         raise ValueError("registry/combo-skills.json: entries and archived_entries must be lists")
 
@@ -174,17 +176,25 @@ def sync_all() -> None:
         runtime_root.mkdir(parents=True, exist_ok=True)
         print(f"Syncing runtime: {runtime_name} -> {runtime_root}")
 
-        # Atomic Skills
-        if SKILLS_DIR.exists():
-            for source in sorted(SKILLS_DIR.iterdir()):
-                if source.is_dir() and not source.name.startswith((".", "_")):
-                    create_symlink(source, runtime_root / source.name)
+        # Only readiness-promoted, registry-backed Atomic Skills are routable.
+        for entry in skill_entries.values():
+            name = entry["id"]
+            if entry.get("maturity") != "active" or "_arc" in Path(entry.get("path", "")).parts:
+                continue
+            resolved = _resolve_registered_entry(entry, SKILLS_DIR, "SKILL.md")
+            if resolved is None:
+                print(f"Skipping invalid or missing active Atomic Skill: {name}")
+                continue
+            source, _document = resolved
+            create_symlink(source, runtime_root / name)
 
         # Combo Skills: only active registry entries are routable.
         for entry in active_combo_entries:
             if not isinstance(entry, dict):
                 continue
             name = entry.get("id")
+            if entry.get("maturity") != "active" or "_arc" in Path(entry.get("path", "")).parts:
+                continue
             resolved = _resolve_registered_entry(entry, COMBOS_DIR, "COMBO.md")
             if not isinstance(name, str) or resolved is None:
                 print(f"Skipping invalid or missing registered Combo Skill: {name}")
@@ -205,11 +215,17 @@ def sync_all() -> None:
             if status != "absent":
                 print(f"Archived Combo Skill {name}: {status}")
 
-        # Mega Skills
-        if MEGAS_DIR.exists():
-            for source in sorted(MEGAS_DIR.iterdir()):
-                if source.is_dir() and not source.name.startswith((".", "_")) and (source / "MEGA.md").is_file():
-                    install_contract_package(source, runtime_root, source.name, "MEGA.md", "Mega Skill")
+        # Mega Skills: use canonical paths and readiness-promoted entries only.
+        for entry in mega_entries.values():
+            name = entry["id"]
+            if entry.get("maturity") != "active" or "_arc" in Path(entry.get("path", "")).parts:
+                continue
+            resolved = _resolve_registered_entry(entry, MEGAS_DIR, "MEGA.md")
+            if resolved is None:
+                print(f"Skipping invalid or missing active Mega Skill: {name}")
+                continue
+            source, _document = resolved
+            install_contract_package(source, runtime_root, name, "MEGA.md", "Mega Skill")
 
 
 
@@ -301,14 +317,66 @@ def sync_omp_skills(runtime_root: Path, *, selection=None, apply: bool = False) 
     results = []
     for layer, (root, document_name, adapter_kind, _registry_name) in layers.items():
         for name in chosen.get(layer, ()):
-            resolved = _resolve_registered_entry(registry_entries[layer].get(name), root, document_name)
-            source, document = resolved if resolved is not None else (None, None)
+            entry = registry_entries[layer].get(name)
             target = runtime_root / name
-            item = {"layer": layer, "name": name, "source": str(source) if source is not None else "",
+            item = {"layer": layer, "name": name, "source": "",
                     "target": str(target), "sha256": ""}
-            if resolved is None:
+            if entry is None:
                 item["status"] = "missing_source"
-            elif adapter_kind is None and not has_native_omp_description(document):
+            elif entry.get("maturity") != "active" or "_arc" in Path(entry.get("path", "")).parts:
+                item["status"] = "not_ready"
+            else:
+                resolved = _resolve_registered_entry(entry, root, document_name)
+                source, document = resolved if resolved is not None else (None, None)
+                if resolved is None:
+                    item["status"] = "missing_source"
+                else:
+                    item["source"] = str(source)
+                    if adapter_kind is None and not has_native_omp_description(document):
+                        item["status"] = "invalid_source"
+                    else:
+                        item["sha256"] = hashlib.sha256(document.read_bytes()).hexdigest()
+                        present = target.is_symlink() or target.exists()
+                        if present:
+                            if adapter_kind is None:
+                                identical = target.is_symlink() and target.resolve() == source.resolve()
+                            else:
+                                rendered = render_adapter(document, name, adapter_kind)
+                                link = target / document_name
+                                wrapper = target / "SKILL.md"
+                                identical = (
+                                    target.is_dir() and not target.is_symlink()
+                                    and link.is_symlink() and link.resolve() == document.resolve()
+                                    and wrapper.is_file() and wrapper.read_text(encoding="utf-8") == rendered
+                                )
+                            item["status"] = "already_present" if identical else "conflict"
+                        elif not apply:
+                            item["status"] = "planned"
+                        else:
+                            try:
+                                runtime_root.mkdir(parents=True, exist_ok=True)
+                                if adapter_kind is None:
+                                    target.symlink_to(source, target_is_directory=True)
+                                else:
+                                    # mkdir is exclusive: never silently replace a concurrent target.
+                                    target.mkdir()
+                                    try:
+                                        (target / document_name).symlink_to(document)
+                                        adapter_text = render_adapter(document, name, adapter_kind)
+                                        (target / "SKILL.md").write_text(adapter_text, encoding="utf-8")
+                                        item["adapter_sha256"] = hashlib.sha256(
+                                            adapter_text.encode("utf-8")).hexdigest()
+                                    except Exception:
+                                        # Roll back only the entries this invocation created.
+                                        for child in target.iterdir():
+                                            child.unlink()
+                                        target.rmdir()
+                                        raise
+                                item["status"] = "created"
+                            except (OSError, UnicodeError) as exc:
+                                item["status"] = "install_error"
+                                item["error"] = type(exc).__name__
+            results.append(item)
                 item["status"] = "invalid_source"
             else:
                 item["sha256"] = hashlib.sha256(document.read_bytes()).hexdigest()
