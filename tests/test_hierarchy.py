@@ -21,6 +21,22 @@ class HierarchyFoundationTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_canonical_skill_id_can_preserve_source_directory_identity(self):
+        skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
+        entry = next(item for item in skills if item["id"] == "swift-speechanalyzer-framework-expert")
+        self.assertEqual(Path(entry["path"]).name, "swift-SpeechAnalyzer-Framework-Expert")
+        source = (ROOT / entry["entrypoint"]).read_text(encoding="utf-8")
+        self.assertIn("name: swift-speechanalyzer-framework-expert", source)
+
+    def test_private_genius_engineer_combo_is_preserved_but_not_routable(self):
+        data = json.loads((REGISTRY / "combo-skills.json").read_text(encoding="utf-8"))
+        self.assertNotIn("genius-engineer", {entry["id"] for entry in data["entries"]})
+        archived = next(entry for entry in data["archived_entries"] if entry["id"] == "genius-engineer")
+        self.assertEqual(archived["status"], "non_routable_legacy")
+        self.assertTrue((ROOT / archived["entrypoint"]).is_file())
+        self.assertIn("elite-code-quality", archived["required_members"])
+        self.assertIsNone(archived["installed_version_ids"])
+
     def test_initial_atomic_skill_set_is_independent_and_complete(self):
         skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
         expected = {

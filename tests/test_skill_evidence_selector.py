@@ -116,7 +116,18 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         source = (
             ROOT / "scripts" / "sync_runtime_skills.py"
         )
-        git = __import__("subprocess").check_output(
+        subprocess = __import__("subprocess")
+        available = subprocess.run(
+            ["git", "cat-file", "-e", f"{SELECTOR.B1_FROZEN_GIT_REV}^{{commit}}"],
+            cwd=ROOT,
+            capture_output=True,
+        )
+        if available.returncode:
+            self.skipTest(
+                "frozen PR #51 commit is not present in this shallow checkout; "
+                "full-history checkouts continue to verify the frozen coalition"
+            )
+        git = subprocess.check_output(
             ["git", "show", f"{SELECTOR.B1_FROZEN_GIT_REV}:scripts/sync_runtime_skills.py"],
             cwd=ROOT,
             text=True,

@@ -121,8 +121,10 @@ def test_non_python_target_fails_cleanly():
     assert "not a Python settings module" in payload["error"]
 
 
-def test_syntax_error_is_reported_not_raised():
-    broken = FIXTURES / "broken_settings.py"
+def test_syntax_error_is_reported_not_raised(tmp_path):
+    broken_source = (FIXTURES / "broken_settings.py.txt").read_text(encoding="utf-8")
+    broken = tmp_path / "broken_settings.py"
+    broken.write_text(broken_source, encoding="utf-8")
     result = run_cli(str(broken), "--json")
     assert result.returncode != 0
     payload = json.loads(result.stdout)

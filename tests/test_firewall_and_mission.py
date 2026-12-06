@@ -36,7 +36,10 @@ class FirewallAndMissionTests(unittest.TestCase):
             guard(policy, "network_send")
 
     def test_layer_copy_files_are_absent(self):
-        self.assertEqual(list((ROOT / "combo-skills").glob("*/SKILL.md")), [])
+        combo_registry = json.loads((ROOT / "registry" / "combo-skills.json").read_text(encoding="utf-8"))
+        archived_dirs = {Path(entry["path"]).name for entry in combo_registry.get("archived_entries", [])}
+        copied = [path for path in (ROOT / "combo-skills").glob("*/SKILL.md") if path.parent.name not in archived_dirs]
+        self.assertEqual(copied, [])
         self.assertEqual(list((ROOT / "mega-skills").glob("*/SKILL.md")), [])
 
     def test_runtime_sync_installs_adapter_outside_source_layer(self):

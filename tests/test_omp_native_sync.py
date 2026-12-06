@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import importlib.util
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -18,15 +19,50 @@ class OmpNativeSyncTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         root = Path(self.temp.name)
-        self.skills = root / "canonical" / "skills"
-        self.combos = root / "canonical" / "combo-skills"
-        self.megas = root / "canonical" / "mega-skills"
+        self.canonical = root / "canonical"
+        self.skills = self.canonical / "skills"
+        self.combos = self.canonical / "combo-skills"
+        self.megas = self.canonical / "mega-skills"
+        self.registry = self.canonical / "registry"
+        self.registry.mkdir(parents=True)
         self.target = root / "omp-profile" / "skills"
-        for base, name, doc in [(self.skills, "power-skill", "SKILL.md"), (self.combos, "genius-epistemic-engineering", "COMBO.md"), (self.megas, "apex-genius-mastery", "MEGA.md")]:
-            d = base / name
-            d.mkdir(parents=True)
-            (d / doc).write_text((f"---\nname: {name}\ndescription: Mission-specific skill execution\n---\n\n" if doc == "SKILL.md" else "") + f"# {name} authoritative source\n", encoding="utf-8")
-        for name, value in [("SKILLS_DIR", self.skills), ("COMBOS_DIR", self.combos), ("MEGAS_DIR", self.megas)]:
+        packages = [
+            ("atomic", self.skills, "power-skill", "SKILL.md"),
+            ("compound", self.combos, "genius-epistemic-engineering", "COMBO.md"),
+            ("mega", self.megas, "apex-genius-mastery", "MEGA.md"),
+        ]
+        entries = {"atomic": [], "compound": [], "mega": []}
+        for layer, base, name, doc in packages:
+            directory = base / name
+            directory.mkdir(parents=True)
+            (directory / doc).write_text(
+                (f"---\nname: {name}\ndescription: Mission-specific skill execution\n---\n\n"
+                 if doc == "SKILL.md" else "") + f"# {name} authoritative source\n",
+                encoding="utf-8",
+            )
+            layer_dir = {"atomic": "skills", "compound": "combo-skills", "mega": "mega-skills"}[layer]
+            entries[layer].append({
+                "id": name,
+                "maturity": "active",
+                "path": f"{layer_dir}/{name}",
+                "entrypoint": f"{layer_dir}/{name}/{doc}",
+            })
+        for filename, layer in [
+            ("skills.json", "atomic"),
+            ("combo-skills.json", "compound"),
+            ("mega-skills.json", "mega"),
+        ]:
+            payload = {"entries": entries[layer]}
+            if layer == "compound":
+                payload["archived_entries"] = []
+            (self.registry / filename).write_text(json.dumps(payload), encoding="utf-8")
+        for name, value in [
+            ("ROOT", self.canonical),
+            ("REGISTRY_DIR", self.registry),
+            ("SKILLS_DIR", self.skills),
+            ("COMBOS_DIR", self.combos),
+            ("MEGAS_DIR", self.megas),
+        ]:
             p = patch.object(mod, name, value)
             p.start()
             self.addCleanup(p.stop)

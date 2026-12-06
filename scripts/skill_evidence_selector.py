@@ -362,14 +362,14 @@ def _within(root: Path, candidate: Path) -> bool:
 
 
 def load_registry(root: Path) -> Registry:
-    """Index canonical ids. Directory names come from the id, never from a raw path."""
+    """Index canonical IDs using the registry's explicit, containment-checked source paths."""
     root = Path(root)
     records: list[SkillRecord] = []
     for layer, relative, directory_name, document_name in _LAYER_SOURCES:
-        path = root / relative
-        if not path.is_file():
+        registry_path = root / relative
+        if not registry_path.is_file():
             continue
-        document = json.loads(path.read_text(encoding="utf-8"))
+        document = json.loads(registry_path.read_text(encoding="utf-8"))
         entries = document.get("entries") if isinstance(document, dict) else None
         if not isinstance(entries, list):
             continue
@@ -378,16 +378,26 @@ def load_registry(root: Path) -> Registry:
             if not isinstance(entry, dict):
                 continue
             skill_id = entry.get("id")
+            source_ref = entry.get("path")
+            contract_ref = entry.get("entrypoint")
             if not isinstance(skill_id, str) or not _SLUG.fullmatch(skill_id):
                 continue
-            source = layer_root / skill_id
-            contract = source / document_name
-            if not contract.is_file() or not _within(layer_root, source):
+            if not isinstance(source_ref, str) or not isinstance(contract_ref, str):
+                continue
+            source = root / source_ref
+            contract = root / contract_ref
+            if (
+                not source.is_dir()
+                or not contract.is_file()
+                or not _within(layer_root, source)
+                or not _within(source, contract)
+                or contract.name != document_name
+            ):
                 continue
             records.append(SkillRecord(
                 id=skill_id,
                 layer=layer,
-                contract_ref=f"{directory_name}/{skill_id}/{document_name}",
+                contract_ref=Path(contract_ref).as_posix(),
                 contract_path=contract,
             ))
     return Registry(records)
