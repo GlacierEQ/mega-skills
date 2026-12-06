@@ -391,6 +391,8 @@ def load_registry(root: Path) -> Registry:
                 or not contract.is_file()
                 or not _within(layer_root, source)
                 or not _within(source, contract)
+                or contract.parent.resolve() != source.resolve()
+                or contract.resolve().parent != source.resolve()
                 or contract.name != document_name
             ):
                 continue
