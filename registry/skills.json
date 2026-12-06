@@ -29586,32 +29586,6 @@
       ]
     },
     {
-      "id": "elite-kanban-team",
-      "display_name": "Elite Kanban Team",
-      "ownership": "glaciereq",
-      "maturity": "candidate",
-      "version": "1.0.0",
-      "path": "skills/elite-kanban-team",
-      "entrypoint": "skills/elite-kanban-team/SKILL.md",
-      "purpose": "Operate top-level kanban teams with zero bad habits: anti-pattern contract, two-phase dispatch, 6-stage lifecycle, merge/receipt gates, headroom gate, metrics. Run when building or running a kanban team at power.",
-      "input_contract": [
-        "mission mandate and parameters",
-        "team composition (owner, scope)"
-      ],
-      "output_contract": [
-        "verified task execution receipt and output payload",
-        "teamagent handoff artifacts with l2_proof + sha256 chain"
-      ],
-      "local_validation": [
-        "pipeline-lint.py exit 0 (DAG + timeout + headroom gate)",
-        "kanban-throughput.py reports parallel_saved > 0",
-        "team-delivery verify gates green (l2_proof:true + sha256 chain)"
-      ],
-      "does_not_own": [
-        "unverified work, full-context transcripts, parallel heavy builds"
-      ]
-    },
-    {
       "id": "telecommunications-execution-core",
       "display_name": "Telecommunications Execution Core",
       "ownership": "glaciereq",
@@ -29661,6 +29635,292 @@
         "Legal filing authority",
         "Production deployment authority",
         "Irreversible evidence deletion or history rewrite"
+      ]
+    },
+    {
+      "id": "adverse-outcome-remedy-router",
+      "display_name": "Adverse Outcome Remedy Router",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/adverse-outcome-remedy-router",
+      "entrypoint": "skills/adverse-outcome-remedy-router/SKILL.md",
+      "purpose": "Turn grants, partial grants, denials, silence and ambiguous responses into separately justified lawful next actions.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "correspondence-identity-gate",
+      "display_name": "Correspondence Identity Gate",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/correspondence-identity-gate",
+      "entrypoint": "skills/correspondence-identity-gate/SKILL.md",
+      "purpose": "Resolve first-party sender, beneficiary, authority and inherited historical thread before any external correspondence.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "hidden-harm-counter-wave",
+      "display_name": "Hidden Harm Counter Wave",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/hidden-harm-counter-wave",
+      "entrypoint": "skills/hidden-harm-counter-wave/SKILL.md",
+      "purpose": "Always-on Operator counter-wave: compose domain hidden-harm specialists on every material transition, then recursively scan for harms that hide other harms. Use on GitHub, context/memory, connectors/MCP, casebuild, AGY, Aspen Grove, and all other GlacierEQ work. Not bureaucracy — prevents technically-valid actions from silently weakening the mission.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "skills/hidden-harm-counter-wave/tests/test_hidden_harm_counter_wave.py (declared; execution not established by registry repair)"
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "jurisdiction-authority-citation-check",
+      "display_name": "Jurisdiction Authority Citation Check",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/jurisdiction-authority-citation-check",
+      "entrypoint": "skills/jurisdiction-authority-citation-check/SKILL.md",
+      "purpose": "Verify controlling jurisdiction, actual procedure, legal authority, current rules, deadlines and exceptions before a legal email cites them.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "library-quality-audit",
+      "display_name": "Library Quality Audit",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/library-quality-audit",
+      "entrypoint": "skills/library-quality-audit/SKILL.md",
+      "purpose": "Reject any capability claim that lacks an admitted, bound, non-stale source. Use as the final gate before a device-capability claim is published or acted on, and whenever a claim set is about to be accepted as evidence.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "skills/library-quality-audit/tests/test_library_quality_audit.py (declared; execution not established by registry repair)"
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "linear-frontier-deduplicator",
+      "display_name": "Linear Frontier Deduplicator",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/linear-frontier-deduplicator",
+      "entrypoint": "skills/linear-frontier-deduplicator/SKILL.md",
+      "purpose": "Reconcile live provider truth against the existing Linear work graph and prohibit replay of already verified external effects.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "link-admission",
+      "display_name": "Link Admission",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/link-admission",
+      "entrypoint": "skills/link-admission/SKILL.md",
+      "purpose": "Admit candidate external sources for a named domain, recording authority and relevance. Use at the start of any route that depends on external documentation, registries, or vendor guidance before the sources are bound or cited.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "skills/link-admission/tests/test_link_admission.py (declared; execution not established by registry repair)"
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "machine-binding",
+      "display_name": "Machine Binding",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/machine-binding",
+      "entrypoint": "skills/machine-binding/SKILL.md",
+      "purpose": "Bind each admitted external source to a specific observed property of the target machine so generic guidance becomes evidence about that host. Use after link admission and before any source is cited as support for a device-specific claim.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "skills/machine-binding/tests/test_machine_binding.py (declared; execution not established by registry repair)"
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "precision-provider-email",
+      "display_name": "Precision Provider Email",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/precision-provider-email",
+      "entrypoint": "skills/precision-provider-email/SKILL.md",
+      "purpose": "Draft forceful concise professional provider emails with evidence-grounded requests, specific rules and strong decision/response pathways.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "pro-mastermind-quality-processors",
+      "display_name": "Pro Mastermind Quality Processors",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/pro-mastermind-quality-processors",
+      "entrypoint": "skills/pro-mastermind-quality-processors/SKILL.md",
+      "purpose": "Reconnect Pro-Mastermind with Mastermind control, Kanban squads, and pitstop calibrators as cruising quality processors. Use when restoring unplugged Mastermind power or sending processors through the estate.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "provider-thread-forensics",
+      "display_name": "Provider Thread Forensics",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/provider-thread-forensics",
+      "entrypoint": "skills/provider-thread-forensics/SKILL.md",
+      "purpose": "Audit provider-native email threads to distinguish drafts, sent messages, actual acknowledgments and binding decisions.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "receipt-provenance-continuation",
+      "display_name": "Receipt Provenance Continuation",
+      "ownership": "glaciereq",
+      "maturity": "candidate",
+      "version": "0.1.0",
+      "path": "skills/receipt-provenance-continuation",
+      "entrypoint": "skills/receipt-provenance-continuation/SKILL.md",
+      "purpose": "Verify provider-native effects, update exact Linear execution cursor and resume safely across sessions without replay.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "No local test path declared in the existing readiness record."
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
+      ]
+    },
+    {
+      "id": "staleness-assess",
+      "display_name": "Staleness Assess",
+      "ownership": "glaciereq",
+      "maturity": "active",
+      "version": "0.1.0",
+      "path": "skills/staleness-assess",
+      "entrypoint": "skills/staleness-assess/SKILL.md",
+      "purpose": "Record version and resolution-date currency for bound external sources so a moving target cannot silently become a contradiction. Use after machine binding and before any bound source is cited in a durable artifact.",
+      "input_contract": [
+        "Domain mandate and parameters"
+      ],
+      "output_contract": [
+        "Verified task execution receipt and output payload"
+      ],
+      "local_validation": [
+        "skills/staleness-assess/tests/test_staleness_assess.py (declared; execution not established by registry repair)"
+      ],
+      "does_not_own": [
+        "Unbounded operations outside declared domain scope"
       ]
     }
   ]
