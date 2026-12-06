@@ -86,7 +86,9 @@ def validate_skills(data: dict) -> set[str]:
         expect(skill_frontmatter_name(text) == entry["id"], f"{entry['id']}: registry and SKILL.md name differ")
         resolved.add(entry["id"])
     expect(len(resolved) >= 2, "skills.json: the initial graph needs more than one atomic Skill")
-    expect_all_registered(ROOT / "skills", resolved, "SKILL.md", "skills.json")
+    registered_dirs = {Path(entry["path"]).name for entry in data.get("entries", [])}
+    expect(len(registered_dirs) == len(resolved), "skills.json: multiple IDs map to the same package directory")
+    expect_all_registered(ROOT / "skills", registered_dirs, "SKILL.md", "skills.json")
     readiness_path = REGISTRY / "skill-readiness.json"
     if readiness_path.is_file():
         readiness = json.loads(readiness_path.read_text(encoding="utf-8"))
