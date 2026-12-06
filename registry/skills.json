@@ -31795,6 +31795,381 @@
       "activation_policy": "implementation_and_behavioral_evidence_required",
       "source_license": "MIT",
       "source_ref": "skills/special-educational-needs-scheduling-workload/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-service-plan",
+      "display_name": "Special Educational Needs Service Plan",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-service-plan",
+      "entrypoint": "skills/special-educational-needs-service-plan/SKILL.md",
+      "purpose": "Design a realistic, measurable service plan for children and young people with special educational needs, and their families as a SEN coordinator and specialist teacher. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a service plan design for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-service-plan/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-session-delivery",
+      "display_name": "Special Educational Needs Session Delivery",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-session-delivery",
+      "entrypoint": "skills/special-educational-needs-session-delivery/SKILL.md",
+      "purpose": "Prepare for and deliver a professional session or appointment for children and young people with special educational needs, and their families in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a session delivery guide for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-session-delivery/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-supplies-procurement",
+      "display_name": "Special Educational Needs Supplies Procurement",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-supplies-procurement",
+      "entrypoint": "skills/special-educational-needs-supplies-procurement/SKILL.md",
+      "purpose": "Specify, source and manage the supplies and materials used in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a supplies & procurement for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-supplies-procurement/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-tools-equipment-checklist",
+      "display_name": "Special Educational Needs Tools Equipment Checklist",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-tools-equipment-checklist",
+      "entrypoint": "skills/special-educational-needs-tools-equipment-checklist/SKILL.md",
+      "purpose": "Select, check and maintain the tools and equipment a SEN coordinator and specialist teacher relies on. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a tools & equipment checklist for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-tools-equipment-checklist/SKILL.md"
+    },
+    {
+      "id": "special-educational-needs-troubleshooting-guide",
+      "display_name": "Special Educational Needs Troubleshooting Guide",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/special-educational-needs-troubleshooting-guide",
+      "entrypoint": "skills/special-educational-needs-troubleshooting-guide/SKILL.md",
+      "purpose": "Diagnose and resolve common problems a SEN coordinator and specialist teacher meets in mainstream and specialist school settings. TRIGGERS - Use when a SEN coordinator and specialist teacher needs a troubleshooting & problem solving for children and young people with special educational needs, and their families in mainstream and specialist school settings.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/special-educational-needs-troubleshooting-guide/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-client-explanation",
+      "display_name": "Speech Therapy Client Explanation",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-client-explanation",
+      "entrypoint": "skills/speech-therapy-client-explanation/SKILL.md",
+      "purpose": "Explain complex speech and language therapist matters to children and adults with communication or swallowing difficulties in plain, honest language. TRIGGERS - Use when a speech and language therapist needs a client explanation & communication guide for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-client-explanation/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-emergency-procedure",
+      "display_name": "Speech Therapy Emergency Procedure",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-emergency-procedure",
+      "entrypoint": "skills/speech-therapy-emergency-procedure/SKILL.md",
+      "purpose": "Respond to emergencies in clinics, schools, hospital wards and homes calmly, in role and in the right order. TRIGGERS - Use when a speech and language therapist needs a emergency response procedure for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-emergency-procedure/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-incident-report",
+      "display_name": "Speech Therapy Incident Report",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-incident-report",
+      "entrypoint": "skills/speech-therapy-incident-report/SKILL.md",
+      "purpose": "Respond to, record and learn from incidents involving children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a incident reporting & response for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-incident-report/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-intake-assessment",
+      "display_name": "Speech Therapy Intake Assessment",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-intake-assessment",
+      "entrypoint": "skills/speech-therapy-intake-assessment/SKILL.md",
+      "purpose": "Run a structured intake and initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a intake & initial assessment for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-intake-assessment/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-new-client-onboarding",
+      "display_name": "Speech Therapy New Client Onboarding",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-new-client-onboarding",
+      "entrypoint": "skills/speech-therapy-new-client-onboarding/SKILL.md",
+      "purpose": "Onboard children and adults with communication or swallowing difficulties smoothly into a speech and language therapist's service in clinics, schools, hospital wards and homes. TRIGGERS - Use when a speech and language therapist needs a new client onboarding pack for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-new-client-onboarding/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-referral-coordination",
+      "display_name": "Speech Therapy Referral Coordination",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-referral-coordination",
+      "entrypoint": "skills/speech-therapy-referral-coordination/SKILL.md",
+      "purpose": "Refer children and adults with communication or swallowing difficulties onward and coordinate with other professionals and services. TRIGGERS - Use when a speech and language therapist needs a referral & coordination for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-referral-coordination/SKILL.md"
+    },
+    {
+      "id": "speech-therapy-safety-protocol",
+      "display_name": "Speech Therapy Safety Protocol",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "1.0.0",
+      "path": "skills/speech-therapy-safety-protocol",
+      "entrypoint": "skills/speech-therapy-safety-protocol/SKILL.md",
+      "purpose": "Work safely in clinics, schools, hospital wards and homes: a practical safety protocol for a speech and language therapist and children and adults with communication or swallowing difficulties. TRIGGERS - Use when a speech and language therapist needs a safety protocol for children and adults with communication or swallowing difficulties in clinics, schools, hospital wards and homes.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/speech-therapy-safety-protocol/SKILL.md"
+    },
+    {
+      "id": "sql-pro",
+      "display_name": "Sql Pro",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/sql-pro",
+      "entrypoint": "skills/sql-pro/SKILL.md",
+      "purpose": "Optimizes SQL queries, designs database schemas, and troubleshoots performance issues. Use when a user asks why their query is slow, needs help writing complex joins or aggregations, mentions database performance issues, or wants to design or migrate a schema. Invoke for complex queries, window functions, CTEs, indexing strategies, query plan analysis, covering index creation, recursive queries, EXPLAIN/ANALYZE interpretation, before/after query benchmarking, or migrating queries between database dialects (PostgreSQL, MySQL, SQL Server, Oracle).",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": "MIT",
+      "source_ref": "skills/sql-pro/SKILL.md"
+    },
+    {
+      "id": "swift-speechanalyzer-framework-expert",
+      "display_name": "Swift SpeechAnalyzer Framework Expert",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swift-SpeechAnalyzer-Framework-Expert",
+      "entrypoint": "skills/swift-SpeechAnalyzer-Framework-Expert/SKILL.md",
+      "purpose": "Implement, migrate, debug, and review on-device transcription with Apple SpeechAnalyzer, SpeechTranscriber, DictationTranscriber, AssetInventory, AnalyzerInput, live microphone audio, and audio-file analysis on iOS 26, macOS 26, visionOS 26, and tvOS 26 where supported. Use for SpeechAnalyzer setup, locale assets and reservations, volatile/final results, AttributedString transcripts, audio conversion, permissions, lifecycle, and migration from SFSpeechRecognizer or Whisper-based solutions. Do not invent beta or later-SDK APIs, assume locale/device support, iterate Foundation Progress as an AsyncSequence, or use SpeechAnalyzer on watchOS.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swift-SpeechAnalyzer-Framework-Expert/SKILL.md"
+    },
+    {
+      "id": "swift-concurrency-migration",
+      "display_name": "Swift Concurrency Migration",
+      "ownership": "candidate",
+      "maturity": "candidate",
+      "version": "0.0.0",
+      "path": "skills/swift-concurrency-migration",
+      "entrypoint": "skills/swift-concurrency-migration/SKILL.md",
+      "purpose": "Plan, implement, debug, and verify migrations from callback-, delegate-, Dispatch-, or permissive-concurrency Swift code to Swift 6 strict concurrency, including target-specific build settings, approachable concurrency, default actor isolation, @concurrent work, actors, Sendable boundaries, cancellation, and structured tasks. Use for Swift 6 compiler diagnostics, concurrency adoption plans, legacy async bridges, or migration-focused tests in Apple-platform apps and Swift packages. Do not use for general Swift syntax, performance work without a concurrency finding, framework-specific threading rules without a Swift migration, or requests that merely contain an already-correct async function.",
+      "input_contract": [
+        "Task mandate and project context defined by source skill"
+      ],
+      "output_contract": [
+        "Source skill deliverables; operational capability requires separate validation"
+      ],
+      "local_validation": [
+        "Not independently validated; registration records source presence only"
+      ],
+      "does_not_own": [
+        "Readiness promotion or production capability without implementation and behavioral evidence"
+      ],
+      "activation_policy": "implementation_and_behavioral_evidence_required",
+      "source_license": null,
+      "source_ref": "skills/swift-concurrency-migration/SKILL.md"
     }
   ]
 }
