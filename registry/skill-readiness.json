@@ -25201,7 +25201,7 @@
       "id": "workflow-skill-creator",
       "layer": "skill",
       "ready": false,
-      "state": "implementation_unverified",
+      "state": "archived_candidate",
       "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
@@ -25216,7 +25216,8 @@
       "structural_tests": [],
       "reasons": [
         "Package is preserved under skills/_arc/workflow-skill-creator; the former active path skills/workflow-skill-creator does not exist.",
-        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified."
+        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified.",
+        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
       ]
     },
     {
@@ -25340,7 +25341,7 @@
       "id": "writing-skills",
       "layer": "skill",
       "ready": false,
-      "state": "implementation_unverified",
+      "state": "archived_candidate",
       "declared_maturity": "candidate",
       "instruction_ready": true,
       "real_implementation_files": [],
@@ -25355,7 +25356,8 @@
       "structural_tests": [],
       "reasons": [
         "Package is preserved under skills/_arc/writing-skills; the former active path skills/writing-skills does not exist.",
-        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified."
+        "Only SKILL.md and compatibility adapters are verified; no real execution implementation or current package test path is verified. Readiness is therefore downgraded to candidate/implementation_unverified.",
+        "Package is preserved under skills/_arc; it must remain candidate and not be routed as active."
       ]
     },
     {
