@@ -70,6 +70,7 @@ class EvidenceSelectorTest(unittest.TestCase):
                 entry("diagnosing-bugs", description="diagnosing bugs quickly"),
                 entry("software-development-guide", description="development notes without executable checks"),
                 entry("autonomous-software-engineering", description="ship verified software changes"),
+                entry("elite-kanban-team", description="elite kanban team management"),
             ]
         }
         (registry / "skills.json").write_text(json.dumps(skills), encoding="utf-8")
@@ -86,6 +87,7 @@ class EvidenceSelectorTest(unittest.TestCase):
                 assay("software-development-guide", "instruction_ready"),
                 assay("systematic-debugging", "instruction_ready"),
                 assay("autonomous-software-engineering", "behavior_verified"),
+                assay("elite-kanban-team", "instruction_ready", ready=False, instruction_ready=True),
             ],
             "combos": [assay("genius-epistemic-engineering", "composition_ready", layer="combo")],
             "megas": [],
@@ -97,6 +99,7 @@ class EvidenceSelectorTest(unittest.TestCase):
             "systematic-debugging",
             "software-development-guide",
             "autonomous-software-engineering",
+            "elite-kanban-team",
         ):
             path = self.root / "skills" / identifier / "SKILL.md"
             path.parent.mkdir(parents=True)
@@ -128,6 +131,24 @@ class EvidenceSelectorTest(unittest.TestCase):
         self.assertIn("diagnosing-bugs", [item["id"] for item in lexical["capability_packets"]])
         evidence = SELECTOR.select_evidence_aware(self.root, "diagnosing bugs", limit=5, runtime=RUNTIME)
         self.assertNotIn("diagnosing-bugs", evidence["selected_ids"])
+
+    def test_instruction_ready_but_ready_false_is_never_broadly_admitted(self):
+        broad = SELECTOR.select_evidence_aware(
+            self.root, "elite kanban", limit=5, runtime=RUNTIME
+        )
+        self.assertNotIn("elite-kanban-team", broad["selected_ids"])
+        exact = SELECTOR.select_evidence_aware(
+            self.root, "elite-kanban-team", limit=5, runtime=RUNTIME
+        )
+        self.assertEqual(exact["selected_ids"], ["elite-kanban-team"])
+        self.assertTrue(exact["selected"][0]["operator_exact_override"])
+        report = SELECTOR.compare_tasks(
+            self.root,
+            [{"id": "kanban", "query": "elite kanban", "forbidden_ids": ["elite-kanban-team"]}],
+            limit=5,
+            runtime=RUNTIME,
+        )
+        self.assertIn("elite-kanban-team", report["tasks"][0]["lexical_forbidden"])
 
     def test_exact_id_override_is_flagged_not_hidden(self):
         evidence = SELECTOR.select_evidence_aware(self.root, "diagnosing-bugs", limit=5, runtime=RUNTIME)
