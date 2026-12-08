@@ -1,6 +1,12 @@
 from __future__ import annotations
 
 import unittest
+import sys
+from pathlib import Path
+
+_REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
 
 from scripts.supermemory_v5_contract import build_search_request
 
@@ -39,6 +45,14 @@ class SupermemoryV5ContractTests(unittest.TestCase):
         self.assertNotIn("api.supermemory.ai/v4/", source)
         self.assertNotIn('"containerTag": container_tag', source)
         self.assertNotIn('"q": query', source)
+
+    def test_namespace_rejects_values_over_v5_limit(self):
+        with self.assertRaises(ValueError):
+            build_search_request("n" * 101, "memory")
+
+    def test_consumer_uses_versioned_v5_cache_key(self):
+        source = (Path(__file__).resolve().parents[1] / "scripts" / "unified_memory_mcp.py").read_text()
+        self.assertIn('cache_key = f"sm:v5:{container_tag}:', source)
 
     def test_query_must_not_be_blank(self):
         with self.assertRaises(ValueError):
