@@ -4726,28 +4726,6 @@
       ]
     },
     {
-      "id": "docx-official",
-      "display_name": "Docx Official",
-      "ownership": "glaciereq",
-      "maturity": "active",
-      "version": "0.1.0",
-      "path": "skills/docx-official",
-      "entrypoint": "skills/docx-official/SKILL.md",
-      "purpose": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
-      "input_contract": [
-        "Domain mandate and parameters"
-      ],
-      "output_contract": [
-        "Verified task execution receipt and output payload"
-      ],
-      "local_validation": [
-        "100% test assertions pass in tests/test_docx_official.py"
-      ],
-      "does_not_own": [
-        "Unbounded operations outside declared domain scope"
-      ]
-    },
-    {
       "id": "dotenvx",
       "display_name": "Dotenvx",
       "ownership": "glaciereq",
