@@ -29,6 +29,17 @@ class SupermemoryV5ContractTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     build_search_request(namespace, "memory")
 
+    def test_mcp_consumer_uses_v5_contract_without_legacy_route(self):
+        from pathlib import Path
+
+        source = (Path(__file__).resolve().parents[1] / "scripts" / "unified_memory_mcp.py").read_text()
+        self.assertIn("from supermemory_v5_contract import build_search_request", source)
+        self.assertIn("build_search_request(container_tag, query)", source)
+        self.assertIn("session.post(\n            url,\n            json=payload,", source)
+        self.assertNotIn("api.supermemory.ai/v4/", source)
+        self.assertNotIn('"containerTag": container_tag', source)
+        self.assertNotIn('"q": query', source)
+
     def test_query_must_not_be_blank(self):
         with self.assertRaises(ValueError):
             build_search_request("default", "  ")
