@@ -13,6 +13,7 @@ if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
 import apex_memory_cache
+from supermemory_v5_contract import build_search_request
 import aiohttp
 from dotenv import load_dotenv
 from mcp.server.fastmcp import FastMCP
@@ -100,7 +101,13 @@ async def search_mem0_facts(query: str, account: str = "pro", user_id: str = "op
 
 @mcp.tool()
 async def search_supermemory(query: str, container_tag: str = "default") -> str:
-    cache_key = f"sm:{container_tag}:{apex_memory_cache.query_hash(query)}"
+    # Keep the existing MCP argument name for caller compatibility; upstream v5
+    # receives this value only as the namespace path segment.
+    try:
+        url, payload = build_search_request(container_tag, query)
+    except ValueError as exc:
+        return f"Error: {exc}"
+    cache_key = f"sm:v5:{container_tag}:{apex_memory_cache.query_hash(query)}"
     cached = _cache_get(cache_key)
     if cached:
         return f"[CACHE HIT] {cached}"
@@ -109,8 +116,8 @@ async def search_supermemory(query: str, container_tag: str = "default") -> str:
         return "Error: SUPERMEMORY_API_KEY missing"
     async with aiohttp.ClientSession() as session:
         async with session.post(
-            "https://api.supermemory.ai/v4/memories/search",
-            json={"q": query, "containerTag": container_tag, "limit": 10},
+            url,
+            json=payload,
             headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
         ) as response:
             if response.status != 200:

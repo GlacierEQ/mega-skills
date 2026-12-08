@@ -116,7 +116,18 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         source = (
             ROOT / "scripts" / "sync_runtime_skills.py"
         )
-        git = __import__("subprocess").check_output(
+        subprocess = __import__("subprocess")
+        available = subprocess.run(
+            ["git", "cat-file", "-e", f"{SELECTOR.B1_FROZEN_GIT_REV}^{{commit}}"],
+            cwd=ROOT,
+            capture_output=True,
+        )
+        if available.returncode:
+            self.skipTest(
+                "frozen PR #51 commit is not present in this shallow checkout; "
+                "full-history checkouts continue to verify the frozen coalition"
+            )
+        git = subprocess.check_output(
             ["git", "show", f"{SELECTOR.B1_FROZEN_GIT_REV}:scripts/sync_runtime_skills.py"],
             cwd=ROOT,
             text=True,
@@ -138,6 +149,41 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         """B1/B2 numbers compare static bundles to per-task gold; they are not pass-rate claims."""
         self.assertIn("not_proven", json.loads((ROOT / "ops/receipts/evidence-aware-skill-selector-omp.json").read_text()))
         self.assertGreater(self.registry.resolve("mega-gcp-data-engineering", "atomic").cost_bytes, 100_000)
+
+    def test_registry_rejects_outer_packages_borrowing_nested_contracts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            outer = root / "skills" / "outer"
+            nested = outer / "nested"
+            nested.mkdir(parents=True)
+            nested_contract = nested / "SKILL.md"
+            nested_contract.write_text("# nested contract\n", encoding="utf-8")
+            (outer / "SKILL.md").symlink_to(nested_contract)
+
+            registry = {
+                "entries": [
+                    {
+                        "id": "outer-nested-path",
+                        "path": "skills/outer",
+                        "entrypoint": "skills/outer/nested/SKILL.md",
+                    },
+                    {
+                        "id": "outer-symlink",
+                        "path": "skills/outer",
+                        "entrypoint": "skills/outer/SKILL.md",
+                    },
+                    {
+                        "id": "inner",
+                        "path": "skills/outer/nested",
+                        "entrypoint": "skills/outer/nested/SKILL.md",
+                    },
+                ]
+            }
+            (root / "registry" / "skills.json").write_text(json.dumps(registry), encoding="utf-8")
+
+            loaded = SELECTOR.load_registry(root)
+            self.assertEqual({record.id for record in loaded.records}, {"inner"})
 
     def test_duplicate_task_id_is_not_reported_as_missing(self):
         task = {
@@ -176,8 +222,11 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
         b1 = set(SELECTOR.b1_ids())
         b2 = set(static_ids(SYNC.OMP_POWER_SELECTION))
         self.assertEqual(len(b1), 30)
-        self.assertEqual(len(b2), 38)
-        self.assertEqual(b2 - b1, APPLE)
+        self.assertEqual(len(b2), 31)
+        self.assertTrue(APPLE.issubset(b2))
+        self.assertEqual(len(b2), len(SYNC.OMP_POWER_SELECTION["atomic"]) +
+                         len(SYNC.OMP_POWER_SELECTION["compound"]) +
+                         len(SYNC.OMP_POWER_SELECTION["mega"]))
         totals = {name: [0, 0, 0] for name in ("B1", "T1", "B2")}
         scored = 0
         generic = self.receipts["py-repair-generic"]["skill_ids"]
@@ -506,7 +555,23 @@ class SkillEvidenceSelectorTests(unittest.TestCase):
             self.assertEqual(evidence["selector"]["baseline_id"], "B1")
             self.assertEqual(evidence["selector"]["skill_ids"], SELECTOR.b1_ids())
             self.assertEqual(evidence["selector"]["coalition"], SELECTOR.b1_coalition())
-            self.assertEqual(evidence["counts"].get("planned"), 30)
+            self.assertEqual(evidence["selected"], 30)
+            self.assertEqual(evidence["counts"].get("planned"), 21)
+            self.assertEqual(evidence["counts"].get("not_ready"), 9)
+            self.assertEqual(
+                [item["name"] for item in evidence["items"] if item["status"] == "not_ready"],
+                [
+                    "apex-aspen-grove-bootup",
+                    "strong-smart-execution-stack",
+                    "cross-cloud-memory-synthesis",
+                    "apex-genius-mastery",
+                    "apex-strong-smart-execution-engine",
+                    "apex-dev-fork-orchestrator",
+                    "apex-orchestrator-mesh",
+                    "far-away-party",
+                    "apex-self-healing-forge",
+                ],
+            )
             self.assertFalse(evidence_dir.exists())
             with self.assertRaises(SystemExit), redirect_stderr(io.StringIO()):
                 SYNC.main(["--select", "evidence", "--task-json", str(FIXTURE_PATH), "--task-id", "evidence-insufficient"])

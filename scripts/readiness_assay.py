@@ -182,6 +182,18 @@ def inspect_skill(entry: dict[str, Any]) -> dict[str, Any]:
         state, ready = "instruction_ready", True
     else:
         state, ready = "contract_incomplete", False
+    # Explicitly imported candidate packages require implementation plus behavioral tests.
+    # Instruction quality alone is not execution evidence and must not activate imported adapters.
+    if entry.get("activation_policy") == "implementation_and_behavioral_evidence_required" and not (real_impl and behavioral):
+        state, ready = "implementation_unverified", False
+        reasons.append("candidate import requires substantive implementation and behavioral tests before ready")
+
+    # Archived packages are retained for provenance/discovery, not active routing.
+    # Pass 2 consumes this readiness result, so archive state must fail closed.
+    if "_arc" in Path(entry.get("path", "")).parts:
+        state, ready = "archived_candidate", False
+        reasons.append("package is preserved under skills/_arc; readiness reconciliation must not reactivate archived candidates")
+
     return {
         "id": entry["id"], "layer":"skill", "ready":ready, "state":state,
         "declared_maturity":entry.get("maturity"), "instruction_ready":instruction_ok,

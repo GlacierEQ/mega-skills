@@ -31,6 +31,20 @@ def expect(condition: bool, message: str) -> None:
         raise ValueError(message)
 
 
+def layer_relative_path(layer_dir: Path, repo_relative: str, context: str) -> str:
+    raw = Path(repo_relative)
+    expect(not raw.is_absolute(), f"{context}: path must be repository-relative")
+    expect(".." not in raw.parts, f"{context}: path must not contain traversal")
+    candidate = (ROOT / raw).resolve()
+    layer_root = layer_dir.resolve()
+    try:
+        relative = candidate.relative_to(layer_root)
+    except ValueError as exc:
+        raise ValueError(f"{context}: path escapes {layer_root}") from exc
+    expect(bool(relative.parts), f"{context}: path must identify a package")
+    return relative.as_posix()
+
+
 def nonempty_strings(value: object) -> bool:
     return isinstance(value, list) and bool(value) and all(isinstance(item, str) and item.strip() for item in value)
 
@@ -41,16 +55,59 @@ def validate_common(entry: dict, expected_layer: str) -> None:
     expect(bool(ID_PATTERN.fullmatch(entry["id"])), f"{expected_layer}: invalid ID {entry['id']}")
     expect(entry["ownership"] in OWNERSHIP, f"{entry['id']}: invalid ownership")
     expect(bool(re.fullmatch(r"\d+\.\d+\.\d+", entry["version"])), f"{entry['id']}: invalid semantic version")
-    expect((ROOT / entry["path"]).is_dir(), f"{entry['id']}: missing package directory")
-    expect((ROOT / entry["entrypoint"]).is_file(), f"{entry['id']}: missing entrypoint")
+    layer_names = {"skill": "skills", "combo skill": "combo-skills", "mega skill": "mega-skills"}
+    layer_name = layer_names.get(expected_layer)
+    expect(layer_name is not None, f"{entry['id']}: unknown layer {expected_layer}")
+    layer_root = ROOT / layer_name
+    package_relative = layer_relative_path(layer_root, entry["path"], entry["id"])
+    entrypoint_relative = layer_relative_path(layer_root, entry["entrypoint"], entry["id"])
+    expect(Path(entrypoint_relative).parent.as_posix() == package_relative,
+           f"{entry['id']}: entrypoint must be inside its registered package directory")
+    expect((layer_root / package_relative).is_dir(), f"{entry['id']}: missing package directory")
+    expect((layer_root / entrypoint_relative).is_file(), f"{entry['id']}: missing entrypoint")
 
 
 def unregistered_packages(layer_dir: Path, registered: set[str], manifest: str) -> list[str]:
-    return sorted(
-        path.parent.name
-        for path in layer_dir.glob(f"*/{manifest}")
-        if path.parent.name != "_template" and path.parent.name not in registered
-    )
+    unregistered = []
+    for path in layer_dir.rglob(manifest):
+        if not path.is_file():
+            continue
+        relative = path.parent.relative_to(layer_dir).as_posix()
+        parts = Path(relative).parts
+        if not parts or "_template" in parts:
+            continue
+        if relative not in registered:
+            unregistered.append(relative)
+    return sorted(unregistered)
+
+
+
+def _relative_path_within(candidate: str, parent: str) -> bool:
+    return candidate == parent or candidate.startswith(parent.rstrip("/") + "/")
+
+
+def copied_combo_skill_methods(layer_dir: Path, archived_dirs: set[str]) -> list[str]:
+    copied = []
+    for path in layer_dir.rglob("SKILL.md"):
+        if not path.is_file():
+            continue
+        relative = path.parent.relative_to(layer_dir).as_posix()
+        if any(_relative_path_within(relative, archived) for archived in archived_dirs):
+            continue
+        copied.append(relative)
+    return sorted(copied)
+
+
+def copied_mega_skill_methods(layer_dir: Path) -> list[str]:
+    copied = []
+    for path in layer_dir.rglob("SKILL.md"):
+        if not path.is_file():
+            continue
+        relative = path.parent.relative_to(layer_dir)
+        if "_template" in relative.parts:
+            continue
+        copied.append(relative.as_posix())
+    return sorted(copied)
 
 
 def expect_all_registered(layer_dir: Path, registered: set[str], manifest: str, registry_name: str) -> None:
@@ -86,7 +143,12 @@ def validate_skills(data: dict) -> set[str]:
         expect(skill_frontmatter_name(text) == entry["id"], f"{entry['id']}: registry and SKILL.md name differ")
         resolved.add(entry["id"])
     expect(len(resolved) >= 2, "skills.json: the initial graph needs more than one atomic Skill")
-    expect_all_registered(ROOT / "skills", resolved, "SKILL.md", "skills.json")
+    registered_dirs = {
+        layer_relative_path(ROOT / "skills", entry["path"], entry["id"])
+        for entry in data.get("entries", [])
+    }
+    expect(len(registered_dirs) == len(resolved), "skills.json: multiple IDs map to the same package directory")
+    expect_all_registered(ROOT / "skills", registered_dirs, "SKILL.md", "skills.json")
     readiness_path = REGISTRY / "skill-readiness.json"
     if readiness_path.is_file():
         readiness = json.loads(readiness_path.read_text(encoding="utf-8"))
@@ -172,6 +234,42 @@ def validate_composition_graph(data: dict, skill_ids: set[str], external: set[st
     return combo_ids
 
 
+def validate_archived_entries(data: dict, combo_ids: set[str], registered_combo_dirs: set[str]) -> set[str]:
+    archived_combo_dirs: set[str] = set()
+    archived_ids: set[str] = set()
+    for archived in data.get("archived_entries", []):
+        archive_id = archived.get("id")
+        expect(isinstance(archive_id, str) and ID_PATTERN.fullmatch(archive_id),
+               "combo-skills.json: invalid archived combo ID")
+        expect(archive_id not in combo_ids and archive_id not in archived_ids,
+               f"combo-skills.json: archived combo ID collides: {archive_id}")
+        expect(archived.get("status") == "non_routable_legacy",
+               f"{archive_id}: archived combo must be explicitly non-routable")
+        relative_path = layer_relative_path(ROOT / "combo-skills", archived.get("path", ""), archive_id)
+        expect(relative_path not in archived_combo_dirs,
+               f"combo-skills.json: multiple archived IDs point to the same combo directory: {relative_path}")
+        expect(Path(relative_path).parent == Path("."),
+               f"{archive_id}: archived combo path must be a direct child of combo-skills")
+        expect(Path(relative_path).name == archive_id,
+               f"{archive_id}: archived combo directory name must match its ID")
+        entrypoint_relative = layer_relative_path(
+            ROOT / "combo-skills", archived.get("entrypoint", ""), archive_id
+        )
+        expect(entrypoint_relative == f"{relative_path}/COMBO.md",
+               f"{archive_id}: archived entrypoint must be its direct COMBO.md")
+        expect((ROOT / "combo-skills" / relative_path).is_dir(),
+               f"{archive_id}: archived combo directory is missing")
+        expect((ROOT / "combo-skills" / entrypoint_relative).is_file(),
+               f"{archive_id}: archived COMBO.md is missing")
+        expect(bool(archived.get("archive_reason")) and bool(archived.get("original_source_refs")),
+               f"{archive_id}: archive provenance is incomplete")
+        archived_ids.add(archive_id)
+        archived_combo_dirs.add(relative_path)
+    expect(not (registered_combo_dirs & archived_combo_dirs),
+           "combo-skills.json: a combo directory cannot be both active and archived")
+    return archived_combo_dirs
+
+
 def validate_combos(data: dict, skill_ids: set[str], external: set[str]) -> set[str]:
     expect(data.get("schema_version") == 2, "combo-skills.json: unsupported schema version")
     expect(data.get("layer") == "combo-skills", "combo-skills.json: invalid layer")
@@ -217,7 +315,12 @@ def validate_combos(data: dict, skill_ids: set[str], external: set[str]) -> set[
         expect(nonempty_strings(compounding.get("inherits")) and bool(compounding.get("adds")) and bool(compounding.get("compound_artifact")) and nonempty_strings(compounding.get("next_layer_ready_when")), f"{entry['id']}: compounding contract is incomplete")
         combo_ids.add(entry["id"])
     expect(combo_ids, "combo-skills.json: at least one Combo Skill is required")
-    expect_all_registered(ROOT / "combo-skills", combo_ids, "COMBO.md", "combo-skills.json")
+    registered_combo_dirs = {
+        layer_relative_path(ROOT / "combo-skills", entry["path"], entry["id"])
+        for entry in data.get("entries", [])
+    }
+    archived_combo_dirs = validate_archived_entries(data, combo_ids, registered_combo_dirs)
+    expect_all_registered(ROOT / "combo-skills", registered_combo_dirs | archived_combo_dirs, "COMBO.md", "combo-skills.json")
     return combo_ids
 
 
@@ -235,9 +338,22 @@ def validate_mega(data: dict, combo_ids: set[str]) -> None:
     expect(data.get("layer") == "mega-skills", "mega-skills.json: invalid layer")
     entries = data.get("entries", [])
     expect(entries, "mega-skills.json: at least one Mega Skill is required")
-    expect(not list((ROOT / "combo-skills").glob("*/SKILL.md")), "combo layer contains copied SKILL.md methods")
-    expect(not list((ROOT / "mega-skills").glob("*/SKILL.md")), "mega layer contains copied SKILL.md methods")
+    archived_combo_dirs = {
+        layer_relative_path(ROOT / "combo-skills", entry.get("path", ""), entry.get("id", "archived combo"))
+        for entry in load_registry("combo-skills.json").get("archived_entries", [])
+    }
+    copied_combo_methods = copied_combo_skill_methods(ROOT / "combo-skills", archived_combo_dirs)
+    expect(
+        not copied_combo_methods,
+        "combo layer contains copied SKILL.md methods outside explicit legacy archives: " + ", ".join(copied_combo_methods),
+    )
+    copied_mega_methods = copied_mega_skill_methods(ROOT / "mega-skills")
+    expect(
+        not copied_mega_methods,
+        "mega layer contains copied SKILL.md methods: " + ", ".join(copied_mega_methods),
+    )
     seen: set[str] = set()
+    registered_mega_dirs: set[str] = set()
     for entry in entries:
         validate_common(entry, "mega skill")
         validate_firewall_contract(entry.get("firewall"), entry["id"])
@@ -253,7 +369,8 @@ def validate_mega(data: dict, combo_ids: set[str]) -> None:
         expect(len(entry.get("durable_state", [])) >= 5, f"{entry['id']}: durable state contract is incomplete")
         expect(bool(entry.get("mission_output")) and bool(entry.get("adds")), f"{entry['id']}: mission integration contract is incomplete")
         seen.add(entry["id"])
-    expect_all_registered(ROOT / "mega-skills", seen, "MEGA.md", "mega-skills.json")
+        registered_mega_dirs.add(layer_relative_path(ROOT / "mega-skills", entry["path"], entry["id"]))
+    expect_all_registered(ROOT / "mega-skills", registered_mega_dirs, "MEGA.md", "mega-skills.json")
 
 
 def main() -> int:

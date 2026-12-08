@@ -2,8 +2,11 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+
+from scripts import validate_hierarchy as hierarchy
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,6 +14,45 @@ REGISTRY = ROOT / "registry"
 
 
 class HierarchyFoundationTests(unittest.TestCase):
+    def test_archived_combo_descendant_skill_is_excluded_but_current_copy_is_detected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "combo-skills"
+            archived = layer / "_arc" / "legacy"
+            current = layer / "current"
+            (archived / "nested").mkdir(parents=True)
+            current.mkdir(parents=True)
+            (archived / "nested" / "SKILL.md").write_text("# legacy\n", encoding="utf-8")
+            (current / "SKILL.md").write_text("# copied\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.copied_combo_skill_methods(layer, {"_arc/legacy"}),
+                ["current"],
+            )
+
+    def test_nested_mega_copied_skill_is_detected_recursively(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "mega-skills"
+            nested = layer / "group" / "package"
+            template = layer / "_template"
+            nested.mkdir(parents=True)
+            template.mkdir(parents=True)
+            (nested / "SKILL.md").write_text("# copied\n", encoding="utf-8")
+            (template / "SKILL.md").write_text("# template\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.copied_mega_skill_methods(layer),
+                ["group/package"],
+            )
+
+    def test_unregistered_dot_prefixed_package_is_not_exempted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            layer = Path(directory) / "skills"
+            package = layer / ".orphan"
+            package.mkdir(parents=True)
+            (package / "SKILL.md").write_text("# unregistered package\n", encoding="utf-8")
+            self.assertEqual(
+                hierarchy.unregistered_packages(layer, set(), "SKILL.md"),
+                [".orphan"],
+            )
+
     def test_validator_passes_for_the_expanded_graph(self):
         result = subprocess.run(
             [sys.executable, "scripts/validate_hierarchy.py"],
@@ -20,6 +62,22 @@ class HierarchyFoundationTests(unittest.TestCase):
             check=False,
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_canonical_skill_id_can_preserve_source_directory_identity(self):
+        skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
+        entry = next(item for item in skills if item["id"] == "swift-speechanalyzer-framework-expert")
+        self.assertEqual(Path(entry["path"]).name, "swift-SpeechAnalyzer-Framework-Expert")
+        source = (ROOT / entry["entrypoint"]).read_text(encoding="utf-8")
+        self.assertIn("name: swift-speechanalyzer-framework-expert", source)
+
+    def test_private_genius_engineer_combo_is_preserved_but_not_routable(self):
+        data = json.loads((REGISTRY / "combo-skills.json").read_text(encoding="utf-8"))
+        self.assertNotIn("genius-engineer", {entry["id"] for entry in data["entries"]})
+        archived = next(entry for entry in data["archived_entries"] if entry["id"] == "genius-engineer")
+        self.assertEqual(archived["status"], "non_routable_legacy")
+        self.assertTrue((ROOT / archived["entrypoint"]).is_file())
+        self.assertIn("elite-code-quality", archived["required_members"])
+        self.assertIsNone(archived["installed_version_ids"])
 
     def test_initial_atomic_skill_set_is_independent_and_complete(self):
         skills = json.loads((REGISTRY / "skills.json").read_text(encoding="utf-8"))["entries"]
