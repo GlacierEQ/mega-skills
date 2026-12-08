@@ -107,7 +107,7 @@ async def search_supermemory(query: str, container_tag: str = "default") -> str:
         url, payload = build_search_request(container_tag, query)
     except ValueError as exc:
         return f"Error: {exc}"
-    cache_key = f"sm:{container_tag}:{apex_memory_cache.query_hash(query)}"
+    cache_key = f"sm:v5:{container_tag}:{apex_memory_cache.query_hash(query)}"
     cached = _cache_get(cache_key)
     if cached:
         return f"[CACHE HIT] {cached}"
